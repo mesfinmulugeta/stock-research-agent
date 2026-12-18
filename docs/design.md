@@ -168,7 +168,73 @@ from the same inputs:
 - COF: bear-case weighted target $124 vs stock-valuation $154.
 
 The memo spec must decide whether the agent emits one reconciled view or keeps
-the separate perspectives and explains the disagreement.
+the separate perspectives and explains the disagreement. Part of this is now
+decided: the agent emits a valuation view, not a signal or an action (§3.8).
+
+### 3.8 A valuation view, not a buy/hold/sell call
+
+**Decision.** A memo ends with one valuation view (undervalued, about fair or
+overvalued), its reason, and the range of values it rests on. It gives no
+buy, hold or sell call, action, signal, score or price target. The spec checks
+this automatically (`spec/memo-spec.md`, check C6).
+
+**Why.**
+- The project is educational, not financial advice (§1 non-goals). A buy, hold or sell call is exactly what advice looks like.
+- A call can't be traced to the filing. Whether to buy depends on the reader's horizon, cost basis, position size, taxes and risk tolerance, none of which is in the inputs. A view can be traced to sourced numbers.
+- It removes the false precision noted in §3.7 (scores such as 4.8 vs 3.2).
+
+**Trade-offs.**
+- The memo is less directly actionable. The README's "Reading a valuation view" section explains how a reader can turn a view into their own decision.
+- Comparing runs gets harder without a numeric score. The three-level view is still machine-readable, and the reasoning is in the prose.
+
+### 3.9 Staleness cutoff: 130 days, tied to filing deadlines
+
+**Decision.** Every memo states the gap in days between the 10-K period end and
+the price date. A staleness warning is required when the gap is more than
+**130 days**.
+
+**Why 130.** The warning exists to tell the reader that newer results exist
+that the memo can't see. Large filers must file a 10-Q within 40 days of
+quarter end, so the first unseen filing appears about one quarter plus 40 days
+(about 130 days) after the 10-K period ends. Before that, the memo is as
+current as public data allows.
+
+**Options considered** (gap at the 2026-12-16 price date):
+
+| Ticker | Days | Newer 10-Q already filed? | 90-day rule | 130-day rule |
+|---|---|---|---|---|
+| AAPL | 81 | No | not flagged | not flagged |
+| MU | 104 | No (Q1 FY2027 10-Q due mid-January) | **flagged wrongly** | not flagged |
+| NVDA | 325 | Yes, three | flagged | flagged |
+| COF | 350 | Yes, three | flagged | flagged |
+
+A round 90-day cutoff flags MU, whose data is as fresh as possible. The 130-day
+rule matches the filing reality for all four.
+
+**Trade-offs.**
+- It approximates the deadlines for large filers. Smaller companies get 45 days for a 10-Q, so the rule is a few days early for them. That's acceptable for this project.
+- It is a date rule, not a check of EDGAR for newer filings. Checking EDGAR would be exact but would break the frozen-inputs rule (§3.2). If the inputs later add the latest 10-Q (§3.2 open question), most memos stop being stale and the rule rarely fires.
+
+### 3.10 Scoring: verifier rules gate, rubric items score
+
+**Decision.** The 10 verifier rules are pass/fail gates, and all must pass. The
+5 rubric items are scored 2, 1 or 0 each. The rubric passes with no 0 and a
+total of at least 8 of 10. A memo passes only if both pass. Results are
+recorded in parts (e.g. `verifier 10/10 · rubric 8/10 · partial: C11, C13`).
+
+**Why.**
+- Verifier rules test the project's core promise (§3.5). Averaging them with judgment items would let a memo with an invented number pass on good writing.
+- Rubric items are judgment calls. Scoring them with partial credit avoids failing memos on small labeling issues.
+- Recording the parts shows whether an agent version improved, which one pass/fail hides.
+
+**Options considered.**
+- *One weighted score over all checks.* Rejected: it lets sourcing failures be offset.
+- *All checks pass/fail, no partials.* Rejected: almost every memo would fail on minor issues, and the results would carry little information.
+- *No 0s and at least 8 of 10.* Chosen as a starting point.
+
+**Trade-offs.**
+- The 8-of-10 bar is a guess until real agent memos are graded. It is to be revisited then.
+- An LLM judge for the rubric can drift or be lenient. The mitigation is to grade the four baseline memos by hand first and use the judge only once it agrees. From the notes, expect COF to be weak on C12 and C14 (card charge-off rate), MU partial on C13 (inventory level) and AAPL partial on C11 (buyback basis).
 
 ## 4. Known limitations of the baseline
 
@@ -187,7 +253,7 @@ the separate perspectives and explains the disagreement.
 ## 6. Next steps
 
 1. Finish `notes/<TICKER>.md` (right, wrong, missing, UNSOURCED) for all 16 baselines.
-2. Write `spec/memo-spec.md`. It should cover required sections, sourcing rules, a reconciliation step for structured data, numbers computed in code, sector modules, and how disagreeing signals are reported.
+2. Finish `spec/memo-spec.md`. Drafted 2026-12-18 with required sections, sourcing rules, common failures, 15 checks and scoring (§3.8–3.10). Still to add: the reconciliation step for structured data and numbers computed in code.
 3. Decide whether the inputs add the latest 10-Q (§3.2).
 4. Build the agent with `setting_sources=[]`, adapting prompts into `prompts/` with attribution and InvestSkill's `LICENSE`.
 5. Evaluate the agent against the spec and against the baselines on the same frozen inputs.

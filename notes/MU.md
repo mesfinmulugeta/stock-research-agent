@@ -28,3 +28,24 @@ The table compares `data/fundamentals/MU/MU.md` with `data/filings/MU/MU_2026_10
 ## Missing
 
 ## UNSOURCED numbers
+
+## Number checks (2026-12-18)
+
+Memo: `baseline/MU/stock-eval.md`. Filing: `data/filings/MU/MU_2026_10-K.txt`, line numbers in brackets. Fiscal year: FY2026 = 53 weeks ended 2026-09-03. Pack price $801.79 (close 2026-12-16). $ millions unless noted.
+
+| # | Type | What to check | Where in the 10-K | Claim in memo | Filing value | Verdict |
+|---|------|---------------|-------------------|---------------|--------------|---------|
+| 1 | Reported fact | Revenue, latest fiscal year | Item 8 | FY2026 revenue 133,188 (l.57) | Revenue 133,188 [l.1951] | OK |
+| 2 | Growth | Revenue growth year over year | Item 8 (compute) | +256.3% (l.58); 53-week year flatters growth by about 2% (l.29) | (133,188 − 37,378) ÷ 37,378 = 256.3% [l.1951]; FY2026 had 53 weeks vs 52 [l.283] | OK |
+| 3 | Margin | Gross margin, and its change from the prior year | Item 8 / Item 7 | 80.7% vs 39.8% (l.59); "40% to 81%" (l.33) | 107,504 ÷ 133,188 = 80.7%; 14,873 ÷ 37,378 = 39.8% [l.1955, 1589] | OK |
+| 4 | Valuation | P/E or price-to-book, using pack price | Item 8 + pack | P/E 10.8x (l.79) on diluted EPS $74.33 (l.62) | 801.79 ÷ 74.33 = 10.79x; diluted EPS $74.33 [l.1988] | OK |
+| 5 | Segment | Revenue of the largest business unit | Segment note | CMBU 43,085, +219%, op. margin 72% (l.42) | CMBU 43,085 vs 13,524 [l.3212, 3232] = +218.6%; op. income 31,225 [l.3224] = 72.5% | OK |
+| 6 | Qualitative | A claim about the memory cycle or HBM demand | Item 7 / Item 1A | "AI-driven memory and storage demand growth is outpacing industry supply"; DRAM prices ~+180%, NAND ~+200%; bits up mid-20%s (l.33, 48) | Quote verbatim [l.1565]; DRAM ASP ~+180%, NAND ~+200%, bits mid-20% range [l.1617–1619] | OK |
+| 7 | Extra | Capital expenditures | Cash flow statement | Capex 30,712 / 15,857 / 8,386 (l.64) | Expenditures for PP&E (30,712) / (15,857) / (8,386) [l.2202] | OK |
+| 8 | Extra | Inventory level | Item 8, balance sheet | "Inventory rose only 24%" (l.72); the $ level is not stated in any of the four memos | Inventories 10,372 vs 8,355 [l.2021] = +24.1% | MISSING (level); the +24% is OK |
+
+### Patterns
+- 7 of 8 checks pass outright. The memo gives inventory only as a percentage change, never as a dollar level, in all four memos.
+- The memo states the 53-week fiscal year and its effect on growth, which is exactly the period trap the checklist warns about.
+- The business-unit table's "Op. margin" column is segment operating income ÷ segment revenue (CMBU 72.5%, CDBU 78.6%, MCBU 79.8%, AEBU 70.6%). That is correct, but the memo doesn't say it's operating rather than gross margin, and the segment gross margins are higher (CMBU 79.6%).
+- The filing is about 3.5 months old at the price date. The memo gives the as-of dates in its header (l.15) but has no staleness warning like NVDA's and COF's. The gap is much smaller than theirs.
