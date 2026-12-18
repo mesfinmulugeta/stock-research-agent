@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python virtualenv (recreate with: pipenv install)
+.venv/
+__pycache__/
+*.pyc
+
+# Node (in case fetch scripts or tooling get installed here later)
+node_modules/
+
+# Environment / secrets. EDGAR_USER_AGENT lives in the shell, never in the repo.
+.env
+.env.*
+
+# Claude Code: per-machine settings (local plugin enablement). Shared
+# settings, if any, go in .claude/settings.json, which is committed.
+.claude/settings.local.json
+
+# Raw 10-K HTML from fetch-edgar.js (~15 MB for 4 tickers; COF alone 9 MB).
+# Not committed: the skills read the extracted .txt, which IS committed along
+# with the .json metadata, so baselines stay reproducible from the repo.
+# To get the .htm back, run: scripts/fetch.sh <TICKER>
+# Caution: that fetches the *latest* 10-K, which may be newer than the one the
+# committed .txt came from; check the accession number in the .json first.
+data/filings/**/*.htm

@@ -1,0 +1,18 @@
+{
+  "ticker": "MU",
+  "entity": "MICRON TECHNOLOGY INC",
+  "cik": "0000723125",
+  "form": "10-K",
+  "period_end": "2026-09-03",
+  "filed": "2026-10-09",
+  "accession": "0000723125-26-000023",
+  "document_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/0000723125-26-000023-index.htm",
+  "retrieved": "2026-12-17",
+  "data_and_sources": {
+    "As of": "2026-09-03",
+    "Source": "SEC EDGAR 10-K (MICRON TECHNOLOGY INC), filed 2026-10-09, accession 0000723125-26-000023",
+    "Retrieval": "pasted by user (downloaded with scripts/fetch-edgar.js)",
+    "Confidence": "HIGH"
+  }
+}
