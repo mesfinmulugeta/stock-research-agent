@@ -46,5 +46,5 @@ Memo: `baseline/NVDA/stock-eval.md`. Filing: `data/filings/NVDA/NVDA_2026_10-K.t
 
 ### Patterns
 - All 8 checks pass, and fiscal-year labels are right: FY2026 is the year ended January 2026.
-- **The filing is old relative to the price.** The period ended 2026-01-25, about 11 months before the 2026-12-16 price, and no 10-Q is in `data/`. The P/E of 25x divides a December 2026 price by EPS for a year ended January 2026. The memo says the inputs can't explain the price drop (l.234), but it doesn't warn that the multiple is stale. The memo spec should require stating the gap between the period end and the price date next to every multiple.
+- **The filing is old relative to the price.** The period ended 2026-01-25, about 11 months before the 2026-12-16 price, and no 10-Q is in `data/`. The P/E of 25x divides a December 2026 price by EPS for a year ended January 2026. The memo handles this well: a "Stale fundamentals" warning at the top (l.23) gives the 325-day gap and says "every multiple below compares a December 2026 price with January 2026 earnings." (Corrected 2026-12-18: an earlier version of this note said the memo didn't warn.) The memo spec should require this warning whenever the gap is large.
 - Growth is given as 65.5% in the table and "65%" in the prose. Both are correct; the difference is rounding, not an error.

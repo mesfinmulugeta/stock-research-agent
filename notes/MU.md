@@ -48,4 +48,4 @@ Memo: `baseline/MU/stock-eval.md`. Filing: `data/filings/MU/MU_2026_10-K.txt`, l
 - 7 of 8 checks pass outright. The memo gives inventory only as a percentage change, never as a dollar level, in all four memos.
 - The memo states the 53-week fiscal year and its effect on growth, which is exactly the period trap the checklist warns about.
 - The business-unit table's "Op. margin" column is segment operating income ÷ segment revenue (CMBU 72.5%, CDBU 78.6%, MCBU 79.8%, AEBU 70.6%). That is correct, but the memo doesn't say it's operating rather than gross margin, and the segment gross margins are higher (CMBU 79.6%).
-- The filing is about 3.5 months old at the price date. The memo has no warning that the P/E uses stale earnings, but the gap is much smaller than for NVDA or COF.
+- The filing is about 3.5 months old at the price date. The memo gives the as-of dates in its header (l.15) but has no staleness warning like NVDA's and COF's. The gap is much smaller than theirs.

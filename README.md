@@ -111,6 +111,43 @@ Mark any number without a source as **UNSOURCED**.
 - COF is a bank, and the fundamentals script reads standard company statement lines. Gaps in its pack are noted, not worked around.
 - Never change InvestSkill files.
 
+## Reading a valuation view
+
+The memos end with a **valuation view** (undervalued, about fair or
+overvalued), not a buy, hold or sell call. A view judges the price against
+the evidence. A call is advice about what *you* should do, and that depends
+on things a memo can't know: your time horizon, what you paid, how big the
+position is in your portfolio, your taxes and how much risk you can take.
+
+To turn a view into your own decision, look for these in the memo:
+
+1. **What the price assumes.** A reverse DCF shows the growth the price needs.
+   Compare it with the company's history and its cycle. AAPL's price needs
+   about 15% FCF growth for five years, which is FY2026's growth rate, and
+   that year was helped by an iPhone cycle and one-off tariff refunds.
+2. **A range, not one number.** Bear, base and bull values tell you how much
+   the answer depends on assumptions. A price far below the bear case
+   leaves a margin of safety. A price above the bull case needs everything
+   to go right.
+3. **The quality of the earnings the valuation starts from.** Peak-cycle or
+   one-off profits flatter multiples. MU looks cheap at 10.8x trailing
+   earnings, but they are record-peak earnings. Its cycle-aware DCF gives
+   about $527 against a price of $801.79.
+4. **How old the data is.** NVDA's and COF's financials are 325 and 350
+   days older than the price, so their multiples compare today's price with
+   last year's business.
+5. **The size and balance of the risks.** What does the downside look like
+   if the main risk happens, compared with the upside if it doesn't?
+6. **What would change the view.** Good memos give measurable triggers,
+   such as a margin floor, a growth rate or a price level. These are what
+   you would watch after deciding.
+
+As a rough frame for learning, not advice: a price well below the range of
+values, on sound earnings, leans toward buying. A price inside the range
+leans toward holding if you own the stock. A price above the range, or one
+that needs implausible assumptions, leans toward selling or staying away.
+Your own circumstances then decide.
+
 ## Credits and license
 
 [InvestSkill](https://github.com/yennanliu/InvestSkill) by yennanliu (MIT
