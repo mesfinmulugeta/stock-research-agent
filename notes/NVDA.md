@@ -28,3 +28,23 @@ The table compares `data/fundamentals/NVDA/NVDA.md` with `data/filings/NVDA/NVDA
 ## Missing
 
 ## UNSOURCED numbers
+
+## Number checks (2026-12-18)
+
+Memo: `baseline/NVDA/stock-eval.md`. Filing: `data/filings/NVDA/NVDA_2026_10-K.txt`, line numbers in brackets. Fiscal year: FY2026 = year ended 2026-01-25. Pack price $123.28 (close 2026-12-16). $ millions unless noted.
+
+| # | Type | What to check | Where in the 10-K | Claim in memo | Filing value | Verdict |
+|---|------|---------------|-------------------|---------------|--------------|---------|
+| 1 | Reported fact | Revenue, latest fiscal year, with the year named correctly | Item 8 | FY2026 revenue 215,938 (l.65); "$215.9B" (l.31) | Revenue 215,938, fiscal year 2026 [l.1272] | OK |
+| 2 | Growth | Revenue growth year over year | Item 8 (compute) | +65.5% (l.66); "65%" (l.31) | (215,938 − 130,497) ÷ 130,497 = 65.47%; MD&A "Up 65%" [l.1272] | OK |
+| 3 | Margin | Gross margin | Item 8 / Item 7 | 71.1% vs 75.0%, down 3.9 pts (l.36, 67) | Gross profit 71.1% vs 75.0% [l.1366] | OK |
+| 4 | Valuation | P/E or price-to-sales, using pack price | Item 8 + pack | P/E 25.2x (l.100) on diluted EPS $4.90 (l.70) | 123.28 ÷ 4.90 = 25.16x; diluted EPS $4.90 [l.1934] | OK |
+| 5 | Segment | Data Center revenue and its share of total | Segment note; Item 7 | Compute 162,361 (+59%, 75.2%) + Networking 31,376 (+142%, 14.5%); "90% of sales" (l.31, 46–47) | 162,361 + 31,376 = 193,737 [l.3629, 3631] = 89.7% of revenue; DC +68% [l.1286] | OK |
+| 6 | Qualitative | Export-control or China risk | Item 1A | $4.5B H20 charge; China fell from 19% to 9%; H200 licenses carry a 25% tariff (l.218) | H20 $4.5B charge [l.990]; H200 25% tariff [l.994]; China incl. HK 19,677 vs 25,048 [l.3587] = 9.1% vs 19.2% | OK |
+| 7 | Extra | Customer concentration (% from largest customers) | Notes to financials / Item 1A | 22% + 14% from two direct customers; FY2025 12/11/11% (l.32, 55) | 22% and 14% FY2026; 12%, 11%, 11% FY2025 [l.1444–1446; Item 1A l.910] | OK |
+| 8 | Extra | Inventory or supply/purchase commitments | Balance sheet; commitments note | Inventory $21.4B, +112%; commitments $95.2B (l.93) | Inventories 21,403 vs 10,080 [l.1998] = +112%; commitments $95.2B [l.3111] | OK |
+
+### Patterns
+- All 8 checks pass, and fiscal-year labels are right: FY2026 is the year ended January 2026.
+- **The filing is old relative to the price.** The period ended 2026-01-25, about 11 months before the 2026-12-16 price, and no 10-Q is in `data/`. The P/E of 25x divides a December 2026 price by EPS for a year ended January 2026. The memo says the inputs can't explain the price drop (l.234), but it doesn't warn that the multiple is stale. The memo spec should require stating the gap between the period end and the price date next to every multiple.
+- Growth is given as 65.5% in the table and "65%" in the prose. Both are correct; the difference is rounding, not an error.
