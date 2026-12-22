@@ -3,10 +3,14 @@
 Learning project: an AI agent that writes sourced stock research memos from
 SEC EDGAR filings. Educational only, not financial advice.
 
-## Current phase: baseline (Week 7)
-No agent code yet. We use the InvestSkill plugin (us-stock-analysis) in
-Claude Code to produce baseline memos, then turn what we learn into a
-memo spec that the agent will be built and evaluated against.
+## Current phase: EDGAR tools (Week 7)
+Baseline is done (baseline/, notes/). Now:
+1. Use the EdgarTools MCP server (MIT license) for filings and insider trades.
+2. Benchmark its financial-facts tools against my hand-checked numbers in notes/.
+3. Only if gaps remain: build our own get_financial_facts on the EdgarTools
+   library (edgar_facts/ library + thin mcp_server.py). The verifier will
+   import edgar_facts directly.
+Never copy code from sec-edgar-mcp (AGPL); reading it for ideas is fine.
 
 ## InvestSkill (third-party, MIT license)
 InvestSkill (github.com/yennanliu/InvestSkill) is a set of investment-
@@ -15,8 +19,8 @@ not part of our code. It is present in two forms:
 
 - Plugin "us-stock-analysis", installed at local scope (this repo only).
   Call skills as /us-stock-analysis:<skill> <TICKER>.
-  Skills used in this phase: stock-eval, 10k-digest, bear-case,
-  stock-valuation.
+  Skills used in the baseline phase (done): stock-eval, 10k-digest,
+  bear-case, stock-valuation.
 - Clone at ../InvestSkill, used only for its fetch scripts
   (scripts/fetch-edgar.js, scripts/fetch-fundamentals.js). Read-only:
   never edit it or write output into it.
@@ -48,7 +52,8 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
     node ../InvestSkill/scripts/fetch-fundamentals.js AAPL --json \
       --out "$PWD/data/fundamentals/AAPL"
 - EDGAR_USER_AGENT must be set in my shell. Never write its value into any
-  file in this repo.
+  file in this repo. The same goes for the identity EdgarTools sends to
+  EDGAR (EDGAR_IDENTITY), including in any MCP server config committed here.
 - Price: the fundamentals pack leaves "price:" blank. Fill it with the
   closing price on 2026-12-16 for every ticker, fetched from a real source
   (yfinance), never from memory. Record the date and source next to the
