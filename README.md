@@ -7,11 +7,12 @@ from SEC EDGAR filings.
 
 ## Status
 
-**Phase: baseline (Week 7).** There is no agent code yet.
+**Phase: EDGAR tools (Week 7).** The baseline is done. There is no agent yet,
+but `edgar_facts/` can look up reported figures with their sources.
 
-This phase produces baseline memos with a third-party prompt library
-([InvestSkill](https://github.com/yennanliu/InvestSkill)), reviews them, and
-turns what we learn into a memo spec (`spec/memo-spec.md`). The agent will
+The baseline phase produced baseline memos with a third-party prompt library
+([InvestSkill](https://github.com/yennanliu/InvestSkill)), reviewed them, and
+turned what we learned into a memo spec (`spec/memo-spec.md`). The agent will
 later be built and evaluated against that spec.
 
 | Done | In progress |
@@ -19,6 +20,7 @@ later be built and evaluated against that spec.
 | Inputs fetched for 4 tickers | Reviewing baselines (`notes/<TICKER>.md`) |
 | Data packs checked against the 10-K, gaps recorded | Writing the memo spec |
 | 16 baseline outputs (4 skills × 4 tickers) | |
+| `edgar_facts` library and MCP server | |
 
 See [docs/design.md](docs/design.md) for the design decisions and trade-offs.
 
@@ -41,7 +43,11 @@ baseline/<TICKER>/           InvestSkill outputs, one file per skill:
                                stock-eval.md (main baseline), 10k-digest.md,
                                bear-case.md, stock-valuation.md
 notes/<TICKER>.md            review of each baseline: right, wrong, missing, UNSOURCED
-spec/memo-spec.md            the memo spec (main deliverable of this phase)
+notes/edgartools-benchmark.md  EdgarTools' MCP server vs the hand-checked numbers
+spec/memo-spec.md            the memo spec
+edgar_facts/                 looks up reported figures, each with its source
+mcp_server.py                offers edgar_facts to an AI agent as a tool
+tests/                       checks edgar_facts against the values in notes/
 scripts/fetch.sh             fetches all inputs for one ticker
 docs/design.md               design decisions and trade-offs
 CLAUDE.md                    working rules for Claude Code in this repo
@@ -52,10 +58,10 @@ CLAUDE.md                    working rules for Claude Code in this repo
 You need:
 
 - **Node 18+** for the fetch scripts. Node 16 does not work.
-- **Python 3.12** (`Pipfile`). Only used for fetching prices.
+- **Python 3.12.** Run `pipenv install --dev` for `edgar_facts` and its tests.
 - **The InvestSkill clone** at `../InvestSkill`, next to this repo. It is read-only: never edit it or write into it.
 - **The InvestSkill Claude Code plugin** `us-stock-analysis`, installed at local scope (this repo only). It is enabled in `.claude/settings.local.json`, which is gitignored, so after cloning install and enable the plugin yourself.
-- **`EDGAR_USER_AGENT`** set in your shell. The SEC requires a name and contact email. Never write its value into any file in this repo.
+- **`EDGAR_USER_AGENT`** and **`EDGAR_IDENTITY`** set in your shell, for the fetch scripts and for `edgar_facts`. Both hold the name and contact email the SEC requires. Never write their values into any file in this repo.
 
 No paid services and no API keys are used.
 
@@ -103,6 +109,28 @@ Rules for each run:
 
 Record what each baseline got right, wrong and missing in `notes/<TICKER>.md`.
 Mark any number without a source as **UNSOURCED**.
+
+### 5. Look up reported figures
+
+```python
+from edgar_facts import get_facts
+
+[debt] = get_facts("AAPL", "total_debt", as_of="2026-12-16")
+debt.value       # 80111000000
+debt.accession   # '0000320193-26-000026'
+debt.lines       # the three XBRL lines that were added up
+```
+
+A figure that can't be found comes back as a record with `status="missing"`
+and a reason, never as a similar number. `edgar_facts/concepts.py` lists what
+can be looked up, and [docs/design.md](docs/design.md) §3.11 explains XBRL and
+the choices behind it.
+
+```bash
+pytest                  # offline, about a second
+pytest -m integration   # the same values, live from the SEC
+python mcp_server.py    # the MCP server, for an AI agent to connect to
+```
 
 ## Rules
 

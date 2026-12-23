@@ -1,0 +1,3558 @@
+{
+ "sic": 3674,
+ "filings": [
+  {
+   "accession": "0000723125-26-000023",
+   "form": "10-K",
+   "filed": "2026-10-09",
+   "period_end": "2026-09-03",
+   "fiscal_year": 2026,
+   "facts": [
+    {
+     "name": "dei:EntityCommonStockSharesOutstanding",
+     "value": 1131423212,
+     "unit": "shares",
+     "end": "2026-10-02",
+     "decimals": 0
+    },
+    {
+     "name": "us-gaap:InterestExpenseNonoperating",
+     "value": 106000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InterestExpenseNonoperating",
+     "value": 477000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InterestExpenseNonoperating",
+     "value": 562000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1277000000,
+     "unit": "shares",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 1131000000,
+     "unit": "shares",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1266000000,
+     "unit": "shares",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 1122000000,
+     "unit": "shares",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1239000000,
+     "unit": "shares",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 778000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 778000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1253000000,
+     "unit": "shares",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 8539000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 8539000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1266000000,
+     "unit": "shares",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 84969000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 84969000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1277000000,
+     "unit": "shares",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 89675000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 17525000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 8507000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 30712000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 15857000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 8386000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 650000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 300000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 8656000000,
+     "unit": "USD",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 9646000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 7052000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 26288000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 7875000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 216000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 410000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 9814000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 1292000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 97000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 23000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 0,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 0,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 1674000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 33000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 275000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 9000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 38364000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 9642000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 38391000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InventoryNet",
+     "value": 10372000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InventoryNet",
+     "value": 8355000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebtCurrent",
+     "value": 0,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 997000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 997000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtCurrent",
+     "value": 0,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 996000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 996000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 70000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 70000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 496000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 496000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 175000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 175000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 746000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 746000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 213000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 213000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 892000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 892000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 135000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 135000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 992000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 992000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 219000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 219000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 1241000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1241000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 497000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 497000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 497000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 497000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 486000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 486000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 0,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 0,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 540000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 540000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 982000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 982000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 698000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 698000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 1168000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1168000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 794000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 794000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 995000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 995000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:DebtCurrent",
+     "value": 491000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+     "value": 4688000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtAndCapitalLeaseObligations",
+     "value": 5179000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtCurrent",
+     "value": 560000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+     "value": 14017000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtAndCapitalLeaseObligations",
+     "value": 14577000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 0,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 2792000000,
+     "unit": "USD",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 650000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 7840000000,
+     "unit": "USD",
+     "start": "2018-05-01",
+     "end": "2026-09-03",
+     "decimals": -7,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 100679000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 28578000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 17603000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 31785000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 8503000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 7227000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 724000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 297000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 281000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 133188000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 37378000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 25111000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 74.33,
+     "unit": "USD/shares",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 7.59,
+     "unit": "USD/shares",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 0.7,
+     "unit": "USD/shares",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 43085000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 37592000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 36601000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 15886000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 24000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 34283000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 31561000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 30188000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 11995000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 5000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": -528000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 107504000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 31225000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 29539000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 29208000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 11217000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 2000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -1851000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 99340000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 13524000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 7229000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 11859000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4753000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 13000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 7657000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 3234000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 3209000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1187000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": -413000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 14873000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 6129000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 2180000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 1981000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 557000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -1076000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 9770000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 3792000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4984000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 11667000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4631000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 37000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1115000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1346000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1445000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1033000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 17000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 657000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 5613000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 244000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 255000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 432000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 18000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 356000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 1304000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 91323000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 24113000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 13168000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 16950000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5672000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4708000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 8338000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2639000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 3045000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 6289000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1138000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1071000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5777000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1913000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1330000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2066000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 895000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 840000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1716000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 625000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 818000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 729000000,
+     "unit": "USD",
+     "start": "2025-08-29",
+     "end": "2026-09-03",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 383000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 131000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    }
+   ]
+  },
+  {
+   "accession": "0000723125-25-000028",
+   "form": "10-K",
+   "filed": "2025-10-03",
+   "period_end": "2025-08-28",
+   "fiscal_year": 2025,
+   "facts": [
+    {
+     "name": "dei:EntityCommonStockSharesOutstanding",
+     "value": 1122466035,
+     "unit": "shares",
+     "end": "2025-09-26",
+     "decimals": 0
+    },
+    {
+     "name": "us-gaap:InterestExpenseNonoperating",
+     "value": 477000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InterestExpenseNonoperating",
+     "value": 562000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InterestExpenseNonoperating",
+     "value": 388000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 8539000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 778000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -5833000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1266000000,
+     "unit": "shares",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 1122000000,
+     "unit": "shares",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1253000000,
+     "unit": "shares",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 1109000000,
+     "unit": "shares",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1226000000,
+     "unit": "shares",
+     "end": "2022-09-01",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -5833000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1239000000,
+     "unit": "shares",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 778000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1253000000,
+     "unit": "shares",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 8539000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1266000000,
+     "unit": "shares",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 17525000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 8507000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 1559000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 15857000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 8386000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 7676000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 300000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 425000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 8339000000,
+     "unit": "USD",
+     "end": "2022-09-01",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 7052000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 8656000000,
+     "unit": "USD",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 7875000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 6654000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 410000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 20000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 1292000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 316000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 23000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 0,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 9000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 35000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 33000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 16000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 9642000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+     "value": 7041000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 9646000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InventoryNet",
+     "value": 8355000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InventoryNet",
+     "value": 8875000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebtCurrent",
+     "value": 0,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 540000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 540000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtCurrent",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 597000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 597000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 982000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 982000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 698000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 698000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 698000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 698000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 1168000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1168000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 1261000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1261000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 794000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 794000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 847000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 847000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 995000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 995000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 994000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 994000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 996000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 996000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 996000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 996000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 496000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 496000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 746000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 746000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 745000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 745000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 892000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 892000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 891000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 891000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 992000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 992000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 1241000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1241000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 497000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 497000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 497000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 497000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 496000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 496000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 0,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 0,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtCurrent",
+     "value": 49000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 872000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 921000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 499000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 499000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtCurrent",
+     "value": 57000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 1006000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1063000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtNoncurrent",
+     "value": 838000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 838000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:DebtCurrent",
+     "value": 560000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+     "value": 14017000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtAndCapitalLeaseObligations",
+     "value": 14577000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtCurrent",
+     "value": 431000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+     "value": 12966000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtAndCapitalLeaseObligations",
+     "value": 13397000000,
+     "unit": "USD",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 0,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 11533000000,
+     "unit": "USD",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 300000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 7190000000,
+     "unit": "USD",
+     "start": "2018-05-01",
+     "end": "2025-08-28",
+     "decimals": -7,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 28578000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 17603000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 10978000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 8503000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 7227000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4206000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 297000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 281000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 356000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 37378000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 25111000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 15540000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 186000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 7.59,
+     "unit": "USD/shares",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 0.7,
+     "unit": "USD/shares",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": -5.34,
+     "unit": "USD/shares",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 13524000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 7229000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 11859000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4753000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 13000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 7657000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 3234000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 3209000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1187000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": -413000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 14873000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 6129000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 2180000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 1981000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 557000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 9770000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 3792000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4984000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 11667000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4631000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 37000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1115000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1346000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1445000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1033000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 17000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 657000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 5613000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 244000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 255000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 432000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 18000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 1304000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1872000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2124000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 7394000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4139000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 11000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 71000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 157000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": -1678000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 1234000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": 7000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": -1207000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:GrossProfit",
+     "value": -1416000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -768000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -563000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -3189000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 680000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 8000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -5745000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -1076000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": 356000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:OperatingIncomeLoss",
+     "value": -1913000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 24113000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 13168000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 7805000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5672000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4708000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2697000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2639000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 3045000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2181000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1913000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1330000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 752000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1138000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1071000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 340000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 895000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 840000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 987000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 625000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 818000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 682000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 383000000,
+     "unit": "USD",
+     "start": "2024-08-30",
+     "end": "2025-08-28",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 131000000,
+     "unit": "USD",
+     "start": "2023-09-01",
+     "end": "2024-08-29",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 96000000,
+     "unit": "USD",
+     "start": "2022-09-02",
+     "end": "2023-08-31",
+     "decimals": -6,
+     "dimensioned": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,4283 @@
+{
+ "sic": 6021,
+ "filings": [
+  {
+   "accession": "0000927628-26-000024",
+   "form": "10-K",
+   "filed": "2026-02-19",
+   "period_end": "2025-12-31",
+   "fiscal_year": 2025,
+   "facts": [
+    {
+     "name": "dei:EntityCommonStockSharesOutstanding",
+     "value": 621931593,
+     "unit": "shares",
+     "end": "2026-01-31"
+    },
+    {
+     "name": "us-gaap:InterestExpenseOperating",
+     "value": 15818000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InterestExpenseOperating",
+     "value": 14826000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InterestExpenseOperating",
+     "value": 12697000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 2453000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 4750000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 4887000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsAndFederalFundsSold",
+     "value": 57434000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsAndFederalFundsSold",
+     "value": 43230000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 708546381,
+     "unit": "shares",
+     "end": "2025-12-31"
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 702224674,
+     "unit": "shares",
+     "end": "2024-12-31"
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 625102271,
+     "unit": "shares",
+     "end": "2025-12-31"
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 381230343,
+     "unit": "shares",
+     "end": "2024-12-31"
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 20655000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 11716000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 10426000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 27718000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 18159000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 20575000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 1578000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 1204000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 961000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 4099000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 734000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 718000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 31256000000,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 62093000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 43671000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 43755000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 1.0192,
+     "unit": "shares",
+     "end": "2025-05-18",
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 251679740,
+     "unit": "shares",
+     "end": "2025-05-18",
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 251679740,
+     "unit": "shares",
+     "end": "2025-05-18",
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 48908000000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 45475000000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 11515000000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 10946000000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 8651000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1169000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 665000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 10485000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 0,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -60000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 10272000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1435000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 23000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 11730000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -15000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -19066000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -1302000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -288000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -20656000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 0,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 750000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -100000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1436000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 475771000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 362707000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 562000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 500000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 1087000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 562000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 14264000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 31335000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 26930000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 4666000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 3766000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 30696000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1037000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 22000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 29000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1059000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+     "value": 49913000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+     "value": 44989000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtAndCapitalLeaseObligations",
+     "value": 51000000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtAndCapitalLeaseObligations",
+     "value": 45551000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 12853000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 587000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 36001000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 1559000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 0,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -26000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -26000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -931000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -1207000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -1205000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 13000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 11000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 11000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": 6000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": -3000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -783000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -802000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -957000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -28000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 1000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -811000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -828000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -982000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "cof:CommonEquityTierOneCapitaltoRiskWeightedAssets",
+     "value": 0.143,
+     "unit": "pure",
+     "end": "2025-12-31",
+     "decimals": 3
+    },
+    {
+     "name": "cof:CommonEquityTierOneCapitaltoRiskWeightedAssets",
+     "value": 0.135,
+     "unit": "pure",
+     "end": "2024-12-31",
+     "decimals": 3
+    },
+    {
+     "name": "cof:CommonEquityTierOneCapitaltoRiskWeightedAssets",
+     "value": 0.134,
+     "unit": "pure",
+     "end": "2025-12-31",
+     "decimals": 3,
+     "dimensioned": true
+    },
+    {
+     "name": "cof:CommonEquityTierOneCapitaltoRiskWeightedAssets",
+     "value": 0.136,
+     "unit": "pure",
+     "end": "2024-12-31",
+     "decimals": 3,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare",
+     "value": 3.36,
+     "unit": "USD/shares",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare",
+     "value": 11.58,
+     "unit": "USD/shares",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare",
+     "value": 11.95,
+     "unit": "USD/shares",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 4.03,
+     "unit": "USD/shares",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 11.59,
+     "unit": "USD/shares",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 11.95,
+     "unit": "USD/shares",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 31822000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 8758000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 2334000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -36000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 42878000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 10556000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 39560000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 10433000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 3655000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": -214000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 53434000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 19066000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1302000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 287000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 0,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 423932000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 31250000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 20589000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 22088000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 8023000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 2391000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -1294000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 31208000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 7904000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 28164000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 8718000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 3601000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": -1371000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 39112000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 8000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 318329000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 31691000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 12687000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 19729000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 8713000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 2518000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -1719000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 29241000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 7546000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 25669000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 9302000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 3520000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": -1704000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 36787000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 605000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 0,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 296171000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 32712000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 19530000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 348413000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5319000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1035000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 89000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 6443000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 81000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 394000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 378000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 857000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 543000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 213000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 6000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 762000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5943000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 1642000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 473000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 8062000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 7738000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 1675000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 1321000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": -178000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4340000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 434000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 106000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4882000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 88000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 372000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 460000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 413000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 142000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 18000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 573000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4753000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 664000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 496000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5915000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 6076000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 695000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 1210000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": -77000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4333000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 367000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 91000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4793000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 86000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 222000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": -2000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 306000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 413000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 102000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 31000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 546000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4746000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 555000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 344000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5645000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 5940000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 589000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 1002000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 15000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 27000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 100000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 91000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 9152000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 3362000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 5106000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": 2079000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": 2303000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": 2160000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsAndFederalFundsSold",
+     "value": 28853000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsAndFederalFundsSold",
+     "value": 22630000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 2453000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 4750000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 4887000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 8020000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 1540000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 3574000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 4099000000,
+     "unit": "USD",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 734000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 718000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 22006000000,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 28853000000,
+     "unit": "USD",
+     "end": "2025-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 22630000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 25647000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    }
+   ]
+  },
+  {
+   "accession": "0000927628-25-000092",
+   "form": "10-K",
+   "filed": "2025-02-20",
+   "period_end": "2024-12-31",
+   "fiscal_year": 2024,
+   "facts": [
+    {
+     "name": "dei:EntityCommonStockSharesOutstanding",
+     "value": 381327698,
+     "unit": "shares",
+     "end": "2025-01-31"
+    },
+    {
+     "name": "us-gaap:InterestExpenseOperating",
+     "value": 14826000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InterestExpenseOperating",
+     "value": 12697000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:InterestExpenseOperating",
+     "value": 4123000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 4750000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 4887000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 7360000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsAndFederalFundsSold",
+     "value": 43230000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsAndFederalFundsSold",
+     "value": 43297000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 702224674,
+     "unit": "shares",
+     "end": "2024-12-31"
+    },
+    {
+     "name": "us-gaap:CommonStockSharesIssued",
+     "value": 696242668,
+     "unit": "shares",
+     "end": "2023-12-31"
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 381230343,
+     "unit": "shares",
+     "end": "2024-12-31"
+    },
+    {
+     "name": "us-gaap:CommonStockSharesOutstanding",
+     "value": 380389609,
+     "unit": "shares",
+     "end": "2023-12-31"
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 11716000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 10426000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 5847000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 18159000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 20575000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 13809000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 1204000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 961000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+     "value": 934000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 734000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 718000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 4948000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 22054000000,
+     "unit": "USD",
+     "end": "2021-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 43671000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 43755000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 31256000000,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 4265000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1173000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 362000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 5800000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 0,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 53000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 8651000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1169000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 665000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 10485000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 0,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -60000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 10272000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1435000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 23000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 11730000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -15000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -100000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1436000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 623000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 362707000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 348413000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 538000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 562000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 538000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 18043000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 26930000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 27168000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 349000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 27517000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 3766000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 3731000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 31248000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 29000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 27000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+     "value": 44989000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebtAndCapitalLeaseObligations",
+     "value": 49318000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtAndCapitalLeaseObligations",
+     "value": 45551000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:DebtAndCapitalLeaseObligations",
+     "value": 49856000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 14264000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ShortTermBorrowings",
+     "value": 562000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:LongTermDebt",
+     "value": 30696000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -26000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -26000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -7000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -1207000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -1205000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -121000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 11000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 11000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 3000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": 6000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": -3000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": -3000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -802000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -957000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -104000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 1000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 1000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -828000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -982000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": -110000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "cof:CommonEquityTierOneCapitaltoRiskWeightedAssets",
+     "value": 0.135,
+     "unit": "pure",
+     "end": "2024-12-31",
+     "decimals": 3
+    },
+    {
+     "name": "cof:CommonEquityTierOneCapitaltoRiskWeightedAssets",
+     "value": 0.129,
+     "unit": "pure",
+     "end": "2023-12-31",
+     "decimals": 3
+    },
+    {
+     "name": "cof:CommonEquityTierOneCapitaltoRiskWeightedAssets",
+     "value": 0.136,
+     "unit": "pure",
+     "end": "2024-12-31",
+     "decimals": 3,
+     "dimensioned": true
+    },
+    {
+     "name": "cof:CommonEquityTierOneCapitaltoRiskWeightedAssets",
+     "value": 0.131,
+     "unit": "pure",
+     "end": "2023-12-31",
+     "decimals": 3,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare",
+     "value": 11.58,
+     "unit": "USD/shares",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare",
+     "value": 11.95,
+     "unit": "USD/shares",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:IncomeLossFromContinuingOperationsPerDilutedShare",
+     "value": 17.91,
+     "unit": "USD/shares",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 11.59,
+     "unit": "USD/shares",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 11.95,
+     "unit": "USD/shares",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:EarningsPerShareDiluted",
+     "value": 17.91,
+     "unit": "USD/shares",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": 2
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 22088000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 8023000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 2391000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -1294000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 31208000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 7904000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 28164000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 8718000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 3601000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": -1371000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 39112000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 8000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 0,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 318329000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 31691000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 12687000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 19729000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 8713000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 2518000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -1719000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 29241000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 7546000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 25669000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 9302000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 3520000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": -1704000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 36787000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 605000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 1000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 0,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 296171000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 32712000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 19530000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 16584000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 8965000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 2461000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": -896000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestIncomeExpenseNet",
+     "value": 27114000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 7136000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 22355000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 9434000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 3590000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": -1129000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Revenues",
+     "value": 34250000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": 415000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -6000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 0,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 270592000000,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 40808000000,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 21592000000,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:Deposits",
+     "value": 332992000000,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4340000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 434000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 106000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4882000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 88000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 372000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 460000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 413000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 142000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 18000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 573000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4753000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 664000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 496000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5915000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 6076000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 695000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 1210000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": -77000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4333000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 367000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 91000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 2000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4793000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 86000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 222000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": -2000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 306000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 413000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 102000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 31000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 546000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4746000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 555000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 344000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5645000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 5940000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 589000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 1002000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 15000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4178000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 320000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 109000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4606000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 0,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 91000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 236000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 327000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 395000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 74000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 16000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 484000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 4573000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 485000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 361000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": -2000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+     "value": 5417000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 5771000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 469000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 1129000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": -233000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": 2303000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": 2160000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:InterestExpense",
+     "value": 969000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:ProvisionForLoanLossesExpensed",
+     "value": -1000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 100000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": 91000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NoninterestIncome",
+     "value": -15000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsAndFederalFundsSold",
+     "value": 22630000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsAndFederalFundsSold",
+     "value": 25647000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 4750000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 4887000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetIncomeLoss",
+     "value": 7360000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 1540000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 3574000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+     "value": 1681000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 734000000,
+     "unit": "USD",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 718000000,
+     "unit": "USD",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+     "value": 4948000000,
+     "unit": "USD",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 16910000000,
+     "unit": "USD",
+     "end": "2021-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 22630000000,
+     "unit": "USD",
+     "end": "2024-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 25647000000,
+     "unit": "USD",
+     "end": "2023-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    },
+    {
+     "name": "us-gaap:CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents",
+     "value": 22006000000,
+     "unit": "USD",
+     "end": "2022-12-31",
+     "decimals": -6,
+     "dimensioned": true
+    }
+   ]
+  }
+ ]
+}

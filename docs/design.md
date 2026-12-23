@@ -1,6 +1,7 @@
 # Design: stock-research-agent
 
 Status: draft, written at the end of the baseline phase (Week 7), 2026-12-18.
+Updated 2026-12-23 with the `edgar_facts` library (§3.11).
 Educational project; not financial advice.
 
 ## 1. Goal
@@ -236,6 +237,104 @@ recorded in parts (e.g. `verifier 10/10 · rubric 8/10 · partial: C11, C13`).
 - The 8-of-10 bar is a guess until real agent memos are graded. It is to be revisited then.
 - An LLM judge for the rubric can drift or be lenient. The mitigation is to grade the four baseline memos by hand first and use the judge only once it agrees. From the notes, expect COF to be weak on C12 and C14 (card charge-off rate), MU partial on C13 (inventory level) and AAPL partial on C11 (buyback basis).
 
+### 3.11 `edgar_facts`: our own lookup for reported figures
+
+**Decision.** We wrote a small library, `edgar_facts/`, on top of the
+EdgarTools Python library. Its one public function, `get_facts(ticker,
+concept, periods)`, returns either a figure with its full source or an explicit
+"missing" record with the reason. The verifier will import it directly.
+`mcp_server.py` offers the same function to the agent as a tool.
+
+#### Background: what XBRL is
+
+Since about 2009, US public companies have had to file their financial
+statements in a form software can read, as well as in prose and tables. The
+format is **XBRL** (eXtensible Business Reporting Language). In today's
+version, *Inline* XBRL, the machine-readable tags sit invisibly inside the same
+web page people read. Where Apple's 10-K shows "478,834", the tag around it says:
+
+| Part | Value | Why it's needed |
+|---|---|---|
+| Line name | `us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax` | Says what the number measures |
+| Period | 2025-09-28 to 2026-09-26 | The same line appears for three years |
+| Unit and scale | US dollars, in millions | 478,834 alone could be anything |
+| Breakdown | none, so the whole company | The same line is also reported for iPhone, Services and so on |
+
+XBRL calls such a tagged value a **fact**. It calls the breakdown a *dimension*.
+
+Line names come from shared dictionaries called **taxonomies**. `us-gaap` covers
+accounting lines, and `dei` covers facts about the filing itself, such as the
+share count on the cover. A company can also define its own lines: Capital
+One's CET1 ratio is tagged with the prefix `cof`.
+
+#### Why we have a fact model
+
+`Fact` in `edgar_facts/models.py` mirrors that idea: a number is never passed
+around without its unit, exact period, filing ID (**accession number**) and line
+names. There are two reasons:
+
+- **Checking.** §3.5 says every number needs a source. The EdgarTools MCP server returned mostly correct numbers but no filing ID or line name for any of them, so code couldn't check them (`notes/edgartools-benchmark.md`, answers 2 and 4).
+- **Honest gaps.** `MissingFact` is a separate record because silent gaps caused most of the errors we found. The data pack left Apple's commercial paper out of "total debt" without a flag on the number itself. A missing record names the lines tried and the reason, so nothing can be filled in quietly.
+
+Network failures raise an error instead. "The SEC didn't answer" must never be
+read as "the company didn't report it".
+
+#### Why we have concepts
+
+A **concept** is our own name for a measure, such as `revenue` or `total_debt`.
+XBRL also uses the word "concept", for a single tag; in our code those are
+called *lines*. We need our own layer because the shared dictionary has
+thousands of lines and companies choose among them differently:
+
+| Question | AAPL | NVDA | MU | COF |
+|---|---|---|---|---|
+| Revenue | `RevenueFromContract...` | `Revenues` | `RevenueFromContract...` | `InterestIncomeExpenseNet` + `NoninterestIncome` |
+| Total debt | commercial paper + current + long-term debt | `DebtCurrent` + `LongTermDebtNoncurrent` | `DebtAndCapitalLeaseObligations` | `DebtAndCapitalLeaseObligations` |
+
+The same line can also mean different things. For Apple,
+`RevenueFromContractWithCustomerExcludingAssessedTax` is all revenue. For
+Capital One it is only fees: 8,062 of 53,434 ($M). Using it for both is exactly
+the data pack's COF error.
+
+`edgar_facts/concepts.py` records these choices as data. Each concept has an
+ordered list of recipes, where a recipe is one line or a sum of lines. Banks
+have their own map with no fallback to the general one, because a bank earns
+interest on loans rather than selling goods.
+
+#### Rules that keep a figure safe to use
+
+- **Sums must be complete.** If one part is absent, the result is "missing", not a total that is too low.
+- **Whole company only, exact period only.** A segment's or a nearby period's value is never used instead.
+- **One filing per figure,** the newest 10-K that has it. Balance sheets cover only two years, so a third year comes from the previous 10-K, and the record says so.
+- **Disagreement is reported.** If a filing gives two different values, or a bank's sum differs from its own tagged total, neither is returned. Copies that differ only by rounding count as equal.
+
+**Options considered.**
+- *Use the EdgarTools MCP server as is.* Rejected: no provenance, and basic EPS and later share counts were returned without a warning.
+- *Use EdgarTools' standardized statements in Python.* Rejected: the mapping is outside our control, and we would have to check it for every company anyway.
+- *Let the model pick the XBRL line.* Rejected: the choice would vary between runs and couldn't be tested.
+
+**Trade-offs.**
+- The map is built by hand and tested on four companies. Another company may get "missing" until its lines are added. That is the intended failure: visible, not wrong.
+- The bank map comes from COF alone, and its CET1 line is COF's own.
+- "Total debt" isn't defined identically everywhere: MU's and COF's line may include finance leases, while Apple's sum doesn't. `lines` shows which was used.
+- It reads from the SEC, not from `data/`, which bends §3.2. Passing `as_of` fixes which filings are visible, and the accession number shows which one was used.
+
+**Not covered yet:** quarters (10-Qs), segments, and figures that appear only in
+the text. Net interest margin, charge-off rates and tangible book value per
+share still need a check against the filing's text.
+
+**Tests.** 51 hand-checked values from `notes/` are run both against saved
+filings (offline) and live. They were read from the 10-Ks by hand, so they check
+the library independently.
+
+#### Further reading
+
+- XBRL International: [An introduction to XBRL](https://www.xbrl.org/the-standard/what/an-introduction-to-xbrl/), [Inline XBRL](https://www.xbrl.org/the-standard/what/ixbrl/) and the [glossary](https://www.xbrl.org/guidance/xbrl-glossary/)
+- SEC: [Structured data](https://www.sec.gov/data-research/structured-data), [Inline XBRL](https://www.sec.gov/data-research/structured-data/inline-xbrl) and the [standard taxonomies](https://www.sec.gov/data-research/standard-taxonomies)
+- SEC: [EDGAR data APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) and [industry (SIC) codes](https://www.sec.gov/search-filings/standard-industrial-classification-sic-code-list), which we use to recognize banks
+- Investor.gov: [How to read a 10-K](https://www.investor.gov/introduction-investing/getting-started/researching-investments/how-read-10-k)
+- [EdgarTools documentation](https://edgartools.readthedocs.io/en/latest/) and the [Model Context Protocol](https://modelcontextprotocol.io/)
+
 ## 4. Known limitations of the baseline
 
 - **Discount rates are assumed.** No risk-free rate, beta or equity risk premium is in the inputs, so every valuation verdict depends on an assumed WACC or cost of equity. Sensitivity grids show how much.
@@ -247,8 +346,9 @@ recorded in parts (e.g. `verifier 10/10 · rubric 8/10 · partial: C11, C13`).
 ## 5. Environment notes
 
 - Node 16 on the dev machine is broken (a missing ICU library), so the fetch scripts need Node 18+.
-- yfinance was run from a temporary virtual environment outside the repo. `Pipfile` declares Python 3.12 but no packages yet. If price fetching becomes a repo script, yfinance belongs in `Pipfile`.
+- yfinance was run from a temporary virtual environment outside the repo. `Pipfile` declares Python 3.12 and the packages `edgar_facts` needs. If price fetching becomes a repo script, yfinance belongs in `Pipfile`.
 - `EDGAR_USER_AGENT` lives only in the shell environment. `scripts/fetch.sh` refuses to run without it.
+- `EDGAR_IDENTITY` is the same thing for EdgarTools, and `edgar_facts` refuses to run without it. It also stays out of the repo.
 
 ## 6. Next steps
 
