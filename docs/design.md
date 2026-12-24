@@ -273,7 +273,7 @@ One's CET1 ratio is tagged with the prefix `cof`.
 around without its unit, exact period, filing ID (**accession number**) and line
 names. There are two reasons:
 
-- **Checking.** §3.5 says every number needs a source. The EdgarTools MCP server returned mostly correct numbers but no filing ID or line name for any of them, so code couldn't check them (`notes/edgartools-benchmark.md`, answers 2 and 4).
+- **Checking.** §3.5 says every number needs a source. The EdgarTools MCP server returned mostly correct numbers, but none carried its own filing ID or line name, so code couldn't check them (`notes/edgartools-benchmark.md`, answers 2 and 4). At best, `edgar_read` gives one filing ID for a whole response.
 - **Honest gaps.** `MissingFact` is a separate record because silent gaps caused most of the errors we found. The data pack left Apple's commercial paper out of "total debt" without a flag on the number itself. A missing record names the lines tried and the reason, so nothing can be filled in quietly.
 
 Network failures raise an error instead. "The SEC didn't answer" must never be
@@ -309,7 +309,7 @@ interest on loans rather than selling goods.
 - **Disagreement is reported.** If a filing gives two different values, or a bank's sum differs from its own tagged total, neither is returned. Copies that differ only by rounding count as equal.
 
 **Options considered.**
-- *Use the EdgarTools MCP server as is.* Rejected: no provenance, and basic EPS and later share counts were returned without a warning.
+- *Use the EdgarTools MCP server as is.* Rejected: no provenance for each value, and basic EPS and later share counts were returned without a warning. Its text tools (`edgar_read`, `edgar_notes`) do show most values, including segments and bank metrics, but only as text that code would have to parse.
 - *Use EdgarTools' standardized statements in Python.* Rejected: the mapping is outside our control, and we would have to check it for every company anyway.
 - *Let the model pick the XBRL line.* Rejected: the choice would vary between runs and couldn't be tested.
 
