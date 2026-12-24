@@ -3,14 +3,28 @@
 Learning project: an AI agent that writes sourced stock research memos from
 SEC EDGAR filings. Educational only, not financial advice.
 
-## Current phase: EDGAR tools (Week 7)
-Baseline is done (baseline/, notes/). Now:
-1. Use the EdgarTools MCP server (MIT license) for filings and insider trades.
-2. Benchmark its financial-facts tools against my hand-checked numbers in notes/.
-3. Only if gaps remain: build our own get_financial_facts on the EdgarTools
-   library (edgar_facts/ library + thin mcp_server.py). The verifier will
-   import edgar_facts directly.
-Never copy code from sec-edgar-mcp (AGPL); reading it for ideas is fine.
+## Status
+Done: baseline (baseline/, notes/) and EDGAR tools (Week 7). The benchmark
+(notes/edgartools-benchmark.md) found gaps in the EdgarTools MCP server, so we
+built our own lookup, edgar_facts/, on the EdgarTools library (MIT license).
+Next: the verifier (spec/memo-spec.md, section 5), then the agent.
+
+## edgar_facts
+- get_facts(ticker, concept, periods, as_of=...) returns a Fact with its
+  source, or a MissingFact with the reason. Never return a substitute value.
+- Reported figures come from edgar_facts, not from the EdgarTools MCP server.
+  The verifier imports edgar_facts directly.
+- Pass as_of="2026-12-16" whenever a result must be repeatable.
+- mcp_server.py stays thin: no logic of its own.
+- To support a new line or company, add a recipe in edgar_facts/concepts.py
+  with a test. If a new XBRL line is added, rerun tests/make_fixtures.py.
+- tests/expected.py holds my hand-checked values. Never change one to make a
+  test pass.
+- Tests: `pytest` (offline); `pytest -m integration` (calls the SEC, needs
+  EDGAR_IDENTITY). Run both after changing edgar_facts.
+- Not covered yet: quarters, segments, and MD&A-only figures such as NIM and
+  charge-off rates. Background and decisions: docs/design.md section 3.11.
+- Never copy code from sec-edgar-mcp (AGPL); reading it for ideas is fine.
 
 ## InvestSkill (third-party, MIT license)
 InvestSkill (github.com/yennanliu/InvestSkill) is a set of investment-
@@ -40,7 +54,12 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
                                stock-eval.md (main baseline), 10k-digest.md,
                                bear-case.md, stock-valuation.md
 - notes/<TICKER>.md            my review: right, wrong, missing, unsourced
-- spec/memo-spec.md            the memo spec (main deliverable of this phase)
+- notes/edgartools-benchmark.md  EdgarTools MCP server vs my numbers
+- spec/memo-spec.md            the memo spec
+- edgar_facts/                 sourced 10-K figures (library)
+- mcp_server.py                edgar_facts as an MCP tool
+- tests/                       tests and saved filing facts (fixtures/)
+- docs/design.md               design decisions and trade-offs
 - scripts/fetch.sh             fetches all inputs for one ticker
 
 ## Fetching inputs
@@ -53,7 +72,8 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
       --out "$PWD/data/fundamentals/AAPL"
 - EDGAR_USER_AGENT must be set in my shell. Never write its value into any
   file in this repo. The same goes for the identity EdgarTools sends to
-  EDGAR (EDGAR_IDENTITY), including in any MCP server config committed here.
+  EDGAR (EDGAR_IDENTITY, needed by edgar_facts), including in any MCP server
+  config committed here.
 - Price: the fundamentals pack leaves "price:" blank. Fill it with the
   closing price on 2026-12-16 for every ticker, fetched from a real source
   (yfinance), never from memory. Record the date and source next to the
