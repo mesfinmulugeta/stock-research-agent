@@ -1,9 +1,7 @@
 # stock-research-agent
 
 A learning project: an AI agent that writes **sourced** stock research memos
-from SEC EDGAR filings.
-
-> Educational only. Nothing here is financial advice.
+from SEC EDGAR filings. Educational only. Nothing here is financial advice.
 
 ## Status
 
