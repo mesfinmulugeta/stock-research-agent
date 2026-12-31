@@ -24,3 +24,7 @@ node_modules/
 # Caution: that fetches the *latest* 10-K, which may be newer than the one the
 # committed .txt came from; check the accession number in the .json first.
 data/filings/**/*.htm
+
+# Downloaded embedding model and search indexes. Rebuild with:
+# python -m filing_search.build
+.cache/

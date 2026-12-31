@@ -7,6 +7,10 @@ name = "pypi"
 edgartools = "~=6.7"
 mcp = ">=1.30,<2"
 pydantic = "~=2.14"
+llama-index-core = "~=0.14.26"
+llama-index-embeddings-fastembed = "~=0.8.0"
+fastembed = "~=0.10.1"
+tokenizers = "~=1.0"
 
 [dev-packages]
 pytest = "~=9.2"
