@@ -64,9 +64,9 @@ Judgments such as "the moat is wide" or "fairly valued" need no source of their 
 
 | Source | Counts when | Citation form |
 |---|---|---|
-| The 10-K in `data/filings/` | Always; it is the primary source | `[10-K FY2026, Item 8 income statement, l.1135]`: form, fiscal year, Item or Note, line in the `.txt` |
-| A 10-Q in `data/filings/` | Always; unaudited | `[10-Q 2026-09-30, Item 2 Table 25, l.2345]`: form, period end, Item or Note, line in the `.txt` |
-| An earnings release in `data/filings/` | No 10-K or 10-Q in `data/` has the figure. The memo says it is unaudited, and non-GAAP where it is | `[release 2026-09-26, l.9]`: period end, line in the `.txt` |
+| The 10-K in `data/filings/` | Always; it is the primary source | `[10-K FY2026, Item 8 income statement, l.1135]`: form, fiscal year, Item or Note, line or lines (`l.1135-1140`) in the `.txt` |
+| A 10-Q in `data/filings/` | Always; unaudited | `[10-Q 2026-09-30, Part I Item 2 Table 25, l.2345]`: form, period end, Part and Item (both Parts have an Item 1 and 2) or Note, line or lines in the `.txt` |
+| An earnings release in `data/filings/` | No 10-K or 10-Q in `data/` has the figure. The memo says it is unaudited, and non-GAAP where it is | `[release 2026-09-26, l.9]`: period end, line or lines in the `.txt`. A release has no Items |
 | The data pack | The field was checked against the 10-K, or the memo says it wasn't. Never for a field the notes found wrong (see F1–F4) | `[pack: total_debt_m]` |
 | The pack price | Always, for market figures | `[price: $326.57, close 2026-12-16, yfinance]` |
 | A calculation | Its formula and every input are shown, and each input is cited | `[calc: (478,834 − 416,161) ÷ 416,161]` |

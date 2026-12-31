@@ -290,6 +290,16 @@ def split(document: Document) -> list[Passage]:
     return passages
 
 
+def split_without_label(document: Document) -> list[Passage]:
+    """The same passages without the line that names the company, period and
+    section. Only for scoring: it separates what the line adds from what the
+    cuts add. Headings repeated on a long table's parts stay."""
+    return [
+        p.model_copy(update={"heading": "\n".join(p.heading.split("\n")[1:])})
+        for p in split(document)
+    ]
+
+
 def _pack(source: Source, unit: _Unit) -> Iterator[Passage]:
     """Fill passages up to the limit, cutting between blocks."""
     where = _where(source, unit)

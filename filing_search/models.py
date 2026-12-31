@@ -75,3 +75,12 @@ class Passage(_Record):
         if self.source.form == "10-Q":
             return f"[10-Q {self.source.period_end}, {self.section}, {lines}]"
         return f"[release {self.source.period_end}, {lines}]"
+
+
+class Result(_Record):
+    """One passage a search returned."""
+
+    passage: Passage
+    score: float
+    """Cosine similarity to the question. It ranks passages; it isn't the
+    chance that one holds the answer."""

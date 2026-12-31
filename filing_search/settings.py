@@ -23,3 +23,6 @@ CACHE = ROOT / ".cache"
 """Git-ignored. Holds the downloaded model and the indexes."""
 MODEL_CACHE = CACHE / "models"
 INDEXES = CACHE / "indexes"
+
+SPLITTER = "structured"
+TOP_K = 5
