@@ -72,7 +72,7 @@
   {
     "id": "nvda-cloud-commitments",
     "ticker": "NVDA",
-    "question": "How much has Nvidia promised to spend on renting cloud computing, and what does it need it for?",
+    "question": "At the end of fiscal 2026, how much had Nvidia promised to spend on renting cloud computing, and what did it need it for?",
     "type": "text",
     "form": "10-K",
     "accession": "0001045810-26-000021",
@@ -166,6 +166,92 @@
         "line_end": 7073
       }
     ]
+  },
+  {
+    "id": "nvda-china-h200",
+    "ticker": "NVDA",
+    "question": "Is Nvidia still selling its H200 data center chips in China?",
+    "type": "text",
+    "form": "10-Q",
+    "accession": "0001045810-26-000101",
+    "file": "data/filings/NVDA/NVDA_10-Q_2026-10-25.txt",
+    "section": "Part I, Item 2, Recent Developments, Future Objectives, and Challenges",
+    "line_start": 1559,
+    "line_end": 1559,
+    "answer": "No. In November 2026 it announced it had stopped shipping the H200 into China, and it isn't seeking licenses to ship a successor there. The Chinese government had restricted the sales, and Nvidia took a $0.4 billion charge for excess H200 inventory and purchase obligations in the first nine months of fiscal 2027.",
+    "answerable": true,
+    "also_at": [
+      {
+        "file": "data/filings/NVDA/NVDA_10-Q_2026-10-25.txt",
+        "section": "Part II, Item 1A, Risk Factors",
+        "line_start": 2245,
+        "line_end": 2245
+      }
+    ]
+  },
+  {
+    "id": "nvda-ai-cloud-backstop",
+    "ticker": "NVDA",
+    "question": "As of July 2026, how much computing capacity had Nvidia agreed to pay for at the AI cloud companies that buy its systems, and what would bring that amount down?",
+    "type": "text",
+    "form": "10-Q",
+    "accession": "0001045810-26-000075",
+    "file": "data/filings/NVDA/NVDA_10-Q_2026-07-26.txt",
+    "section": "Part I, Item 2, Recent Developments, Future Objectives, and Challenges",
+    "line_start": 1451,
+    "line_end": 1451,
+    "answer": "$36 billion, in agreements that typically last six years. It falls as the capacity is used by third-party customers or by Nvidia's own research and development.",
+    "answerable": true,
+    "also_at": [
+      {
+        "file": "data/filings/NVDA/NVDA_10-Q_2026-07-26.txt",
+        "section": "Part I, Item 1, Note 10, Additional Commitments",
+        "line_start": 1095,
+        "line_end": 1117
+      }
+    ]
+  },
+  {
+    "id": "cof-card-nco-q3",
+    "ticker": "COF",
+    "question": "What was the loss rate on Capital One's credit card segment in the third quarter of 2026, and was it better or worse than a year earlier?",
+    "type": "table",
+    "form": "10-Q",
+    "accession": "0000927628-26-000152",
+    "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+    "section": "Part I, Item 2, Table 25: Net Charge-Offs (Recoveries)",
+    "line_start": 2329,
+    "line_end": 2345,
+    "answer": "4.01% net charge-off rate, better than 4.61% a year earlier. (Not 4.59%, which covers the first nine months, or 3.98%, which is Domestic Card only.)",
+    "answerable": true,
+    "also_at": [
+      {
+        "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+        "section": "Part I, Item 2, Table 9: Credit Card Business Results",
+        "line_start": 1129,
+        "line_end": 1171
+      },
+      {
+        "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+        "section": "Part I, Item 2, Credit Card, Net Charge-Off and Delinquency Metrics",
+        "line_start": 1235,
+        "line_end": 1235
+      }
+    ]
+  },
+  {
+    "id": "aapl-tariff-refunds-q4",
+    "ticker": "AAPL",
+    "question": "How much did tariff refunds flatter Apple's earnings per share and gross margin in the September 2026 quarter?",
+    "type": "text",
+    "form": "8-K EX-99.1",
+    "accession": "0000320193-26-000024",
+    "file": "data/filings/AAPL/AAPL_earnings-release_2026-09-26.txt",
+    "section": "Earnings release, opening paragraph",
+    "line_start": 9,
+    "line_end": 9,
+    "answer": "By $0.05 of the $2.10 diluted earnings per share, and by about 1 percentage point of the 47.9% gross margin.",
+    "answerable": true
   },
   {
     "id": "aapl-iphone-units",
