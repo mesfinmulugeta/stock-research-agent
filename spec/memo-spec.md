@@ -26,7 +26,7 @@ In this order. The baseline `stock-eval` memos are the reference layout. The ban
    - The as-of date of every figure that doesn't come from the 10-K period, such as a share count.
 2. **Data caveats.**
    - Every place the data pack disagrees with the filing, and which value the memo uses.
-   - A **staleness warning** when the period end is more than **130 days** before the price date. By then the next quarter's 10-Q is out (one quarter plus the SEC's 40-day 10-Q deadline for large filers) and the memo can't see it. The warning gives the gap in days and says that the multiples compare the current price with figures from that period.
+   - A **staleness warning** when the period end is more than **130 days** before the price date. By then the next quarter's 10-Q is out (one quarter plus the SEC's 40-day 10-Q deadline for large filers) but the memo's valuation figures still come from the 10-K. The warning gives the gap in days and says that the multiples compare the current price with figures from that period.
    - A **not-in-inputs** list.
 3. **Thesis summary.** At most five sentences: what the business is, what the latest year showed, what the price implies, the main risk, and the **valuation view** (see 7).
 4. **Business overview.**

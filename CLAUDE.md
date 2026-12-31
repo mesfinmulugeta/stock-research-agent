@@ -7,6 +7,8 @@ SEC EDGAR filings. Educational only, not financial advice.
 Done: baseline (baseline/, notes/) and EDGAR tools (Week 7). The benchmark
 (notes/edgartools-benchmark.md) found gaps in the EdgarTools MCP server, so we
 built our own lookup, edgar_facts/, on the EdgarTools library (MIT license).
+Filing search (Week 8): filing_search/, scored in notes/filing-search.md. It
+finds too few answers to rely on yet.
 Next: the verifier (spec/memo-spec.md, section 5), then the agent.
 
 ## edgar_facts
@@ -25,6 +27,17 @@ Next: the verifier (spec/memo-spec.md, section 5), then the agent.
 - Not covered yet: quarters, segments, and MD&A-only figures such as NIM and
   charge-off rates. Background and decisions: docs/design.md section 3.11.
 - Never copy code from sec-edgar-mcp (AGPL); reading it for ideas is fine.
+
+## filing_search
+- search_filings(ticker, question, top_k, only_10k=...) returns passages with
+  citations. It always returns something, so read a passage before using it.
+- Rebuild the indexes after changing a filing, a splitter or a setting:
+  `python -m filing_search.build` (about 3 minutes). They live in .cache/.
+- `python -m filing_search.score` scores the splitters. Don't tune settings to
+  its questions, and don't change its hit rule to improve a result. Keep past
+  runs in evals/results/.
+- Tests: `pytest` uses a fake embedding; `pytest -m model` uses the real one.
+- No LLM and no API key. Background and decisions: docs/design.md section 3.12.
 
 ## InvestSkill (third-party, MIT license)
 InvestSkill (github.com/yennanliu/InvestSkill) is a set of investment-
@@ -64,7 +77,10 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
 - docs/design.md               design decisions and trade-offs
 - scripts/fetch.sh             fetches the 10-K and data pack for one ticker
 - scripts/fetch_filings.py     fetches the 10-Qs and earnings release
+- filing_search/               finds passages in the filings for a question
+- notes/filing-search.md       search results, and why it missed
 - evals/filing_questions.json  test questions for filing search
+- evals/results/               saved scoring runs
 
 ## Fetching inputs
 - Never write into ../InvestSkill. Always pass --out with an absolute path:

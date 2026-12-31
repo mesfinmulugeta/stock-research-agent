@@ -208,8 +208,8 @@ the price date. A staleness warning is required when the gap is more than
 **130 days**.
 
 **Why 130.** The warning exists to tell the reader that newer results exist
-that the memo can't see. Large filers must file a 10-Q within 40 days of
-quarter end, so the first unseen filing appears about one quarter plus 40 days
+than the 10-K figures its multiples use. Large filers must file a 10-Q within
+40 days of quarter end, so the first newer filing appears about one quarter plus 40 days
 (about 130 days) after the 10-K period ends. Before that, the memo is as
 current as public data allows.
 
@@ -348,6 +348,42 @@ the library independently.
 - Investor.gov: [How to read a 10-K](https://www.investor.gov/introduction-investing/getting-started/researching-investments/how-read-10-k)
 - [EdgarTools documentation](https://edgartools.readthedocs.io/en/latest/) and the [Model Context Protocol](https://modelcontextprotocol.io/)
 
+### 3.12 `filing_search`: finding passages in the filings
+
+`edgar_facts` answers "what was the figure?". It can't answer "why did the
+margin rise?". For that, the agent needs the right passage out of thousands,
+because whole filings don't fit in a prompt.
+
+**How it works.** Each filing is cut into passages. An embedding model turns each
+passage into a list of numbers, so that similar meanings lie close together. A
+question gets the same treatment, and the search returns the closest passages.
+
+**Decisions.**
+
+| Decision | Why | Cost |
+|---|---|---|
+| Two splitters, compared | Tests whether structure is worth the extra code | The structured one relies on guesses about headings that hold for these filings |
+| Read the .txt files, not the HTML | Citations are line numbers in the .txt, and the raw HTML isn't in the repo | Headings and tables must be recognized from their shape |
+| bge-small-en-v1.5, through FastEmbed | Runs locally with no API key, and needs no PyTorch | A small model; a larger one may rank better |
+| A copy of the model's tokenizer in the repo (MIT license) | Passages are measured exactly as the model will, offline | 0.7 MB, and it must match the model. A test marked `model` checks this |
+| 512 tokens at most, added text included | The model ignores anything beyond that without a warning | Long tables and paragraphs are split |
+| A line with company, form, period and section before each structured passage | A passage rarely says whose it is or when | It uses some of the 512 tokens. Added text never counts as finding an answer |
+| One index per company | A question is about one company, and others can't crowd it out | No search across companies |
+| LlamaIndex, with a stand-in LLM | Handles storage, search and filters. The stand-in makes sure no paid model is called | A large dependency for what is used |
+| An index stores a fingerprint of its passages | A search refuses an index that no longer matches the filings or code | Loading takes a moment longer |
+
+**Questions are embedded as plain text.** We use the integration's separate method
+for questions, but for this model FastEmbed adds nothing to them. A test marked
+`model` fails if a new version starts to.
+
+**NVDA's Item 8** only points to Item 15, where the statements are. Passages from
+there are labelled "Item 15 Financial Statements".
+
+**Result.** No clear winner: structured found 5 of 13 answers in the top 5, naive
+4 of 13. Ranking is the weak point, above all for tables. Structured is the
+default because its passages keep tables whole and name the right Item. Details
+and next ideas are in [notes/filing-search.md](../notes/filing-search.md).
+
 ## 4. Known limitations of the baseline
 
 - **Discount rates are assumed.** No risk-free rate, beta or equity risk premium is in the inputs, so every valuation verdict depends on an assumed WACC or cost of equity. Sensitivity grids show how much.
@@ -367,6 +403,6 @@ the library independently.
 
 1. Finish `notes/<TICKER>.md` (right, wrong, missing, UNSOURCED) for all 16 baselines.
 2. Finish `spec/memo-spec.md`. Drafted 2026-12-18 with required sections, sourcing rules, common failures, 15 checks and scoring (§3.8–3.10). Still to add: the reconciliation step for structured data and numbers computed in code.
-3. Done 2026-12-31: the inputs add 10-Qs and earnings releases (§3.2).
+3. Done 2026-12-31: the inputs add 10-Qs and earnings releases (§3.2), and `filing_search` finds passages in them (§3.12). Its ranking needs work before the agent can rely on it.
 4. Build the agent with `setting_sources=[]`, adapting prompts into `prompts/` with attribution and InvestSkill's `LICENSE`.
 5. Evaluate the agent against the spec and against the baselines on the same frozen inputs.
