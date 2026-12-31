@@ -1,0 +1,18 @@
+{
+  "ticker": "AAPL",
+  "entity": "Apple Inc.",
+  "cik": "0000320193",
+  "form": "8-K EX-99.1",
+  "period_end": "2026-09-26",
+  "filed": "2026-11-02",
+  "accession": "0000320193-26-000024",
+  "document_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/a8-kex991q4202609262026.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000024/0000320193-26-000024-index.htm",
+  "retrieved": "2026-12-31",
+  "data_and_sources": {
+    "As of": "2026-09-26",
+    "Source": "SEC EDGAR 8-K EX-99.1 (Apple Inc.), filed 2026-11-02, accession 0000320193-26-000024",
+    "Retrieval": "downloaded with scripts/fetch_filings.py",
+    "Confidence": "HIGH"
+  }
+}

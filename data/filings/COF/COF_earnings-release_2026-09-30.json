@@ -1,0 +1,18 @@
+{
+  "ticker": "COF",
+  "entity": "CAPITAL ONE FINANCIAL CORP",
+  "cik": "0000927628",
+  "form": "8-K EX-99.1",
+  "period_end": "2026-09-30",
+  "filed": "2026-10-20",
+  "accession": "0000927628-26-000142",
+  "document_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000142/ex991q32026earningsrelease.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000142/0000927628-26-000142-index.htm",
+  "retrieved": "2026-12-31",
+  "data_and_sources": {
+    "As of": "2026-09-30",
+    "Source": "SEC EDGAR 8-K EX-99.1 (CAPITAL ONE FINANCIAL CORP), filed 2026-10-20, accession 0000927628-26-000142",
+    "Retrieval": "downloaded with scripts/fetch_filings.py",
+    "Confidence": "HIGH"
+  }
+}

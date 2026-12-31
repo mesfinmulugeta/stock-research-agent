@@ -1,0 +1,18 @@
+{
+  "ticker": "MU",
+  "entity": "MICRON TECHNOLOGY INC",
+  "cik": "0000723125",
+  "form": "8-K EX-99.1",
+  "period_end": "2026-09-03",
+  "filed": "2026-09-30",
+  "accession": "0000723125-26-000018",
+  "document_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/0000723125-26-000018-index.htm",
+  "retrieved": "2026-12-31",
+  "data_and_sources": {
+    "As of": "2026-09-03",
+    "Source": "SEC EDGAR 8-K EX-99.1 (MICRON TECHNOLOGY INC), filed 2026-09-30, accession 0000723125-26-000018",
+    "Retrieval": "downloaded with scripts/fetch_filings.py",
+    "Confidence": "HIGH"
+  }
+}
