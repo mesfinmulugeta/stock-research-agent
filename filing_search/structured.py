@@ -45,6 +45,8 @@ _FURNITURE = re.compile(
 )
 _PAGE_NUMBER = re.compile(r"\d{1,3}")
 _DATA = re.compile(r"[$(]*[\d,]*\.?\d+[)%]*(bps|x)?|[—–-]|N/A|\*\*", re.I)
+_STARTS_HEADING = re.compile(r"[a-z]?[^\W\d_a-z]")
+"""A capital, after a small letter in names such as iPhone."""
 _VALUE = re.compile(r"\(?\$?[\d,]*\.?\d+\)?%?|[—–-]")
 _YEAR = re.compile(r"(19|20)\d\d")
 _UNITS_OR_PERIOD = re.compile(
@@ -66,8 +68,8 @@ def _is_sentence(text: str) -> bool:
 
 
 def _is_heading(text: str) -> bool:
-    return (
-        text[0].isupper()
+    return bool(
+        _STARTS_HEADING.match(text)
         and not text.endswith((":", ","))
         and not _is_sentence(text)
         and not _UNITS_OR_PERIOD.match(text)

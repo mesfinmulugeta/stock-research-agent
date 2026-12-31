@@ -193,6 +193,13 @@ def test_notes_listed_in_a_table_of_contents_are_not_headings():
     assert not any("Subsequent Events" in s for s in subheadings)
 
 
+@pytest.mark.parametrize("line, product", [(894, "iPhone"), (902, "iPad")])
+def test_a_heading_may_start_with_a_small_letter(line, product):
+    [p] = containing("AAPL_2026_10-K", line)
+    assert p.text.startswith(f"{product}\n{product} net sales")
+    assert p.subheading == product  # Not the heading before it.
+
+
 def test_page_numbers_without_a_page_header_are_dropped():
     # NVDA's 10-Qs print only the number at the bottom of a page.
     assert document("NVDA_10-Q_2026-10-25").lines[2014] == "40"
