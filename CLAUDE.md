@@ -48,7 +48,9 @@ The agent itself must never load the plugin (setting_sources=[]).
 AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
 
 ## Layout
-- data/filings/<TICKER>/       filings from fetch-edgar.js (inputs)
+- data/filings/<TICKER>/       inputs: the 10-K (from fetch-edgar.js), newer
+                               10-Qs and the latest earnings release (from
+                               scripts/fetch_filings.py)
 - data/fundamentals/<TICKER>/  data pack from fetch-fundamentals.js (inputs)
 - baseline/<TICKER>/           skill outputs, one file per skill:
                                stock-eval.md (main baseline), 10k-digest.md,
@@ -60,7 +62,9 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
 - mcp_server.py                edgar_facts as an MCP tool
 - tests/                       tests and saved filing facts (fixtures/)
 - docs/design.md               design decisions and trade-offs
-- scripts/fetch.sh             fetches all inputs for one ticker
+- scripts/fetch.sh             fetches the 10-K and data pack for one ticker
+- scripts/fetch_filings.py     fetches the 10-Qs and earnings release
+- evals/filing_questions.json  test questions for filing search
 
 ## Fetching inputs
 - Never write into ../InvestSkill. Always pass --out with an absolute path:
@@ -70,6 +74,8 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
   - fetch-fundamentals.js: --out is the target folder itself
     node ../InvestSkill/scripts/fetch-fundamentals.js AAPL --json \
       --out "$PWD/data/fundamentals/AAPL"
+- 10-Qs and earnings releases: python scripts/fetch_filings.py AAPL
+  Only filings made by 2026-12-16. Needs EDGAR_IDENTITY.
 - EDGAR_USER_AGENT must be set in my shell. Never write its value into any
   file in this repo. The same goes for the identity EdgarTools sends to
   EDGAR (EDGAR_IDENTITY, needed by edgar_facts), including in any MCP server
@@ -81,6 +87,10 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
 
 ## Rules
 - Run skills only on the files in data/, so every run uses the same inputs.
+- Earnings releases and 10-Qs are unaudited. Prefer a 10-K or 10-Q figure over
+  a release.
+- The baselines saw only 10-Ks. Compare the agent with them only in a
+  10-K-only setting.
 - Save every skill output to a file, starting with the date, the skill
   name and the input files used.
 - Never change InvestSkill files.

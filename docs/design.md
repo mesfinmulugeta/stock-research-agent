@@ -1,7 +1,8 @@
 # Design: stock-research-agent
 
 Status: draft, written at the end of the baseline phase (Week 7), 2026-12-18.
-Updated 2026-12-23 with the `edgar_facts` library (§3.11).
+Updated 2026-12-23 with the `edgar_facts` library (§3.11) and 2026-12-31
+with 10-Qs and earnings releases as inputs (§3.2).
 Educational project; not financial advice.
 
 ## 1. Goal
@@ -66,13 +67,25 @@ search and no fetching during a run.
 - It removes a class of errors: model-memory figures passed off as fetched data.
 
 **Trade-offs.**
-- **Staleness.** The newest 10-K can be old. At the 2026-12-16 price date, NVDA's 10-K period had ended 325 days earlier and COF's 350 days earlier. Several outputs had to lower their confidence for this reason.
-- **Missing context.** Things a human analyst would use are absent: peers, beta, consensus, the 52-week range and 10-Qs. Skills marked these "not in inputs". As a result, comparable-company analysis was skipped and every discount rate is an assumption.
-- **Share counts.** Data packs sometimes cite share counts from a 10-Q that is not in the inputs (NVDA, COF). That breaks the "everything traceable to `data/`" rule in a subtle way.
+- **Staleness (baselines).** The newest 10-K can be old. At the 2026-12-16 price date, NVDA's 10-K period had ended 325 days earlier and COF's 350 days earlier. Several outputs had to lower their confidence for this reason.
+- **Missing context.** Things a human analyst would use are absent: peers, beta, consensus and the 52-week range (and, for the baselines, 10-Qs). Skills marked these "not in inputs". As a result, comparable-company analysis was skipped and every discount rate is an assumption.
+- **Share counts.** Data packs sometimes cite share counts from a 10-Q that was not in the baseline inputs (NVDA, COF). That breaks the "everything traceable to `data/`" rule in a subtle way.
 
-**Open question.** Should the input set include the latest 10-Q? It would fix
-most staleness at the cost of a second filing type to parse. It is the
-likeliest change for the agent phase.
+**Decided 2026-12-31: add 10-Qs and earnings releases.** The inputs now include
+every 10-Q filed after each 10-K, plus each company's latest earnings release,
+all filed by 2026-12-16 (`scripts/fetch_filings.py`).
+
+| Ticker | 10-Qs (period end) | Earnings release (period end) |
+|---|---|---|
+| AAPL | none | 2026-09-26 |
+| NVDA | 2026-04-26, 2026-07-26, 2026-10-25 | 2026-10-25 |
+| MU | none | 2026-09-03 |
+| COF | 2026-03-31, 2026-06-30, 2026-09-30 | 2026-09-30 |
+
+- **Why.** It fixes most of the staleness above: the newest 10-K or 10-Q is now at most 104 days older than the price.
+- **Unaudited.** 10-Qs and releases are not audited, and releases mix in non-GAAP figures. A 10-K or 10-Q wins over a release.
+- **Baselines stay as they are.** They saw only 10-Ks, so a fair comparison runs the agent in a 10-K-only setting.
+- **Trade-off.** The same measure now appears for several periods, so finding the right one is harder. A newer filing can also overtake an older one: NVDA's 10-K describes a new license to sell H200 chips in China, and its latest 10-Q says those sales have stopped.
 
 ### 3.3 One price date for every ticker
 
@@ -190,9 +203,9 @@ this automatically (`spec/memo-spec.md`, check C6).
 
 ### 3.9 Staleness cutoff: 130 days, tied to filing deadlines
 
-**Decision.** Every memo states the gap in days between the 10-K period end and
-the price date. A staleness warning is required when the gap is more than
-**130 days**.
+**Decision.** Every memo states the gap in days between the period end of its
+newest 10-K or 10-Q and the price date. A staleness warning is required when
+the gap is more than **130 days**.
 
 **Why 130.** The warning exists to tell the reader that newer results exist
 that the memo can't see. Large filers must file a 10-Q within 40 days of
@@ -200,7 +213,8 @@ quarter end, so the first unseen filing appears about one quarter plus 40 days
 (about 130 days) after the 10-K period ends. Before that, the memo is as
 current as public data allows.
 
-**Options considered** (gap at the 2026-12-16 price date):
+**Options considered** (10-K gap at the 2026-12-16 price date, before 10-Qs were
+inputs):
 
 | Ticker | Days | Newer 10-Q already filed? | 90-day rule | 130-day rule |
 |---|---|---|---|---|
@@ -214,7 +228,7 @@ rule matches the filing reality for all four.
 
 **Trade-offs.**
 - It approximates the deadlines for large filers. Smaller companies get 45 days for a 10-Q, so the rule is a few days early for them. That's acceptable for this project.
-- It is a date rule, not a check of EDGAR for newer filings. Checking EDGAR would be exact but would break the frozen-inputs rule (§3.2). If the inputs later add the latest 10-Q (§3.2 open question), most memos stop being stale and the rule rarely fires.
+- It is a date rule, not a check of EDGAR for newer filings. Checking EDGAR would be exact but would break the frozen-inputs rule (§3.2). With 10-Qs in the inputs (§3.2), the gaps are AAPL 81, MU 104, NVDA 52 and COF 77 days, so the rule fires only in the 10-K-only setting.
 
 ### 3.10 Scoring: verifier rules gate, rubric items score
 
@@ -354,6 +368,6 @@ the library independently.
 
 1. Finish `notes/<TICKER>.md` (right, wrong, missing, UNSOURCED) for all 16 baselines.
 2. Finish `spec/memo-spec.md`. Drafted 2026-12-18 with required sections, sourcing rules, common failures, 15 checks and scoring (§3.8–3.10). Still to add: the reconciliation step for structured data and numbers computed in code.
-3. Decide whether the inputs add the latest 10-Q (§3.2).
+3. Done 2026-12-31: the inputs add 10-Qs and earnings releases (§3.2).
 4. Build the agent with `setting_sources=[]`, adapting prompts into `prompts/` with attribution and InvestSkill's `LICENSE`.
 5. Evaluate the agent against the spec and against the baselines on the same frozen inputs.
