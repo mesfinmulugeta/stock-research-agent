@@ -1,0 +1,2199 @@
+{
+ "settings": {
+  "model": "BAAI/bge-small-en-v1.5",
+  "naive_words": 300,
+  "naive_overlap": 50,
+  "passages": {
+   "naive": {
+    "AAPL": 155,
+    "COF": 1404,
+    "MU": 244,
+    "NVDA": 570
+   },
+   "structured": {
+    "AAPL": 294,
+    "COF": 2029,
+    "MU": 352,
+    "NVDA": 872
+   },
+   "structured-no-label": {
+    "AAPL": 294,
+    "COF": 2029,
+    "MU": 352,
+    "NVDA": 872
+   }
+  }
+ },
+ "all_filings": {
+  "naive": [
+   {
+    "id": "aapl-products-margin",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.795,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.906-952]",
+      "score": 0.795
+     },
+     {
+      "citation": "[10-K FY2026, Item 6, l.773-823]",
+      "score": 0.766
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.946-984]",
+      "score": 0.761
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.863-916]",
+      "score": 0.76
+     },
+     {
+      "citation": "[release 2026-09-26, l.1-13]",
+      "score": 0.729
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   },
+   {
+    "id": "aapl-google-search",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.793,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1A, l.604-610]",
+      "score": 0.793
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.568-572]",
+      "score": 0.728
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.432-438]",
+      "score": 0.722
+     },
+     {
+      "citation": "[10-K FY2026, Item 3, l.688-698]",
+      "score": 0.721
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.468-476]",
+      "score": 0.713
+     }
+    ],
+    "rank": null,
+    "touch_rank": 1
+   },
+   {
+    "id": "mu-contract-floor",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.785,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-03, l.105-155]",
+      "score": 0.785
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.781-789]",
+      "score": 0.78
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1567-1583]",
+      "score": 0.779
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+      "score": 0.768
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.423-431]",
+      "score": 0.766
+     }
+    ],
+    "rank": 3,
+    "touch_rank": 3
+   },
+   {
+    "id": "mu-mcbu-op-margin",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.793,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-03, l.73-113]",
+      "score": 0.793
+     },
+     {
+      "citation": "[release 2026-09-03, l.105-155]",
+      "score": 0.788
+     },
+     {
+      "citation": "[release 2026-09-03, l.1-49]",
+      "score": 0.785
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+      "score": 0.767
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+      "score": 0.745
+     }
+    ],
+    "rank": 26,
+    "touch_rank": 26
+   },
+   {
+    "id": "nvda-networking",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.81,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.1400-1442]",
+      "score": 0.81
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 2, l.1431-1443]",
+      "score": 0.793
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 1, l.813-867]",
+      "score": 0.791
+     },
+     {
+      "citation": "[release 2026-10-25, l.51-81]",
+      "score": 0.787
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1220-1236]",
+      "score": 0.786
+     }
+    ],
+    "rank": 45,
+    "touch_rank": 45
+   },
+   {
+    "id": "nvda-cloud-commitments",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.789,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-04-26, Part I Item 1, l.981-1015]",
+      "score": 0.789
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 1, l.1105-1125]",
+      "score": 0.782
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3113-3155]",
+      "score": 0.767
+     },
+     {
+      "citation": "[release 2026-10-25, l.51-81]",
+      "score": 0.767
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 2, l.1719-1733]",
+      "score": 0.766
+     }
+    ],
+    "rank": null,
+    "touch_rank": 3
+   },
+   {
+    "id": "cof-nim",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.795,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 7, l.2394-2413]",
+      "score": 0.795
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2515-2541]",
+      "score": 0.783
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.781-805]",
+      "score": 0.781
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2356-2378]",
+      "score": 0.779
+     },
+     {
+      "citation": "[10-K FY2025, Item 5, l.2010-2071]",
+      "score": 0.774
+     }
+    ],
+    "rank": 2,
+    "touch_rank": 2
+   },
+   {
+    "id": "cof-card-nco",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.754,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 8, l.8436-8479]",
+      "score": 0.754
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7566-7602]",
+      "score": 0.751
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7804-7856]",
+      "score": 0.749
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 1, l.5031-5061]",
+      "score": 0.747
+     },
+     {
+      "citation": "[10-K FY2025, Cover and contents, l.582-685]",
+      "score": 0.744
+     }
+    ],
+    "rank": 11,
+    "touch_rank": 11
+   },
+   {
+    "id": "cof-integration-cost",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.8,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 1, l.3921-3939]",
+      "score": 0.8
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 1, l.3997-4015]",
+      "score": 0.784
+     },
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 1, l.3673-3685]",
+      "score": 0.776
+     },
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 1, l.3683-3699]",
+      "score": 0.773
+     },
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 2, l.835-855]",
+      "score": 0.756
+     }
+    ],
+    "rank": null,
+    "touch_rank": 34
+   },
+   {
+    "id": "nvda-china-h200",
+    "type": "text",
+    "form": "10-Q",
+    "top_score": 0.795,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-07-26, Part II Item 1A, l.1895-1897]",
+      "score": 0.795
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.994-1002]",
+      "score": 0.792
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part II Item 1A, l.2239-2245]",
+      "score": 0.764
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 2, l.1559-1561]",
+      "score": 0.749
+     },
+     {
+      "citation": "[10-Q 2026-04-26, Part II Item 1A, l.1785-1793]",
+      "score": 0.742
+     }
+    ],
+    "rank": null,
+    "touch_rank": 3
+   },
+   {
+    "id": "nvda-ai-cloud-backstop",
+    "type": "text",
+    "form": "10-Q",
+    "top_score": 0.804,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-04-26, Part I Item 2, l.1285-1297]",
+      "score": 0.804
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 1, l.1105-1125]",
+      "score": 0.804
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 1, l.1113-1137]",
+      "score": 0.797
+     },
+     {
+      "citation": "[10-Q 2026-04-26, Part I Item 1, l.981-1015]",
+      "score": 0.793
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 1, l.1101-1123]",
+      "score": 0.792
+     }
+    ],
+    "rank": null,
+    "touch_rank": 5
+   },
+   {
+    "id": "cof-card-nco-q3",
+    "type": "table",
+    "form": "10-Q",
+    "top_score": 0.758,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.1235-1261]",
+      "score": 0.758
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.1311-1341]",
+      "score": 0.75
+     },
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 1, l.6729-6773]",
+      "score": 0.748
+     },
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 2, l.1095-1127]",
+      "score": 0.748
+     },
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 1, l.6701-6739]",
+      "score": 0.744
+     }
+    ],
+    "rank": null,
+    "touch_rank": 1
+   },
+   {
+    "id": "aapl-tariff-refunds-q4",
+    "type": "text",
+    "form": "8-K EX-99.1",
+    "top_score": 0.804,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 8, l.1165-1238]",
+      "score": 0.804
+     },
+     {
+      "citation": "[release 2026-09-26, l.1-13]",
+      "score": 0.795
+     },
+     {
+      "citation": "[10-K FY2026, Item 5, l.756-779]",
+      "score": 0.783
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.1709-1739]",
+      "score": 0.78
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.906-952]",
+      "score": 0.779
+     }
+    ],
+    "rank": 2,
+    "touch_rank": 2
+   }
+  ],
+  "structured": [
+   {
+    "id": "aapl-products-margin",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.737,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-26, l.1-15]",
+      "score": 0.737
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.896-898]",
+      "score": 0.727
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.871-888]",
+      "score": 0.719
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.900-902]",
+      "score": 0.717
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.849-851]",
+      "score": 0.716
+     }
+    ],
+    "rank": 9,
+    "touch_rank": 9
+   },
+   {
+    "id": "aapl-google-search",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.731,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1A, l.610-612]",
+      "score": 0.731
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.570-572]",
+      "score": 0.709
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.606]",
+      "score": 0.704
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.600]",
+      "score": 0.692
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.482-488]",
+      "score": 0.688
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   },
+   {
+    "id": "mu-contract-floor",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.801,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1, l.415-427]",
+      "score": 0.801
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.717-747]",
+      "score": 0.776
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.779-787]",
+      "score": 0.772
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.841-843]",
+      "score": 0.768
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.429-433]",
+      "score": 0.759
+     }
+    ],
+    "rank": 6,
+    "touch_rank": 6
+   },
+   {
+    "id": "mu-mcbu-op-margin",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.814,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-03, l.31-41]",
+      "score": 0.814
+     },
+     {
+      "citation": "[release 2026-09-03, l.89]",
+      "score": 0.773
+     },
+     {
+      "citation": "[release 2026-09-03, l.13-19]",
+      "score": 0.767
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+      "score": 0.751
+     },
+     {
+      "citation": "[release 2026-09-03, l.243]",
+      "score": 0.736
+     }
+    ],
+    "rank": null,
+    "touch_rank": null
+   },
+   {
+    "id": "nvda-networking",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.82,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1, l.330-344]",
+      "score": 0.82
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+      "score": 0.802
+     },
+     {
+      "citation": "[10-Q 2026-04-26, Part I Item 2, l.1365-1375]",
+      "score": 0.801
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.789
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+      "score": 0.779
+     }
+    ],
+    "rank": null,
+    "touch_rank": null
+   },
+   {
+    "id": "nvda-cloud-commitments",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.769,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.769
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+      "score": 0.763
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 2, l.1451-1455]",
+      "score": 0.747
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 2, l.1543]",
+      "score": 0.745
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 2, l.1547-1553]",
+      "score": 0.745
+     }
+    ],
+    "rank": 13,
+    "touch_rank": 13
+   },
+   {
+    "id": "cof-nim",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.778,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-30, l.13-23]",
+      "score": 0.778
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+      "score": 0.762
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.10500-10502]",
+      "score": 0.761
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2360-2370]",
+      "score": 0.757
+     },
+     {
+      "citation": "[10-K FY2025, Item 5, l.2012-2020]",
+      "score": 0.755
+     }
+    ],
+    "rank": 11,
+    "touch_rank": 11
+   },
+   {
+    "id": "cof-card-nco",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.734,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.289-297]",
+      "score": 0.734
+     },
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 1, l.3903-3913]",
+      "score": 0.731
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 1, l.3979-3989]",
+      "score": 0.73
+     },
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 1, l.3619-3629]",
+      "score": 0.729
+     },
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 2, l.285-293]",
+      "score": 0.725
+     }
+    ],
+    "rank": 23,
+    "touch_rank": 23
+   },
+   {
+    "id": "cof-integration-cost",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.765,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 1, l.3679-3687]",
+      "score": 0.765
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+      "score": 0.765
+     },
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+      "score": 0.761
+     },
+     {
+      "citation": "[10-K FY2025, Item 1, l.702-706]",
+      "score": 0.739
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.10500-10502]",
+      "score": 0.739
+     }
+    ],
+    "rank": 14,
+    "touch_rank": 14
+   },
+   {
+    "id": "nvda-china-h200",
+    "type": "text",
+    "form": "10-Q",
+    "top_score": 0.783,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1A, l.994-1004]",
+      "score": 0.783
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part II Item 1A, l.1895-1897]",
+      "score": 0.779
+     },
+     {
+      "citation": "[10-Q 2026-04-26, Part II Item 1A, l.1789-1795]",
+      "score": 0.772
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.476-484]",
+      "score": 0.77
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part II Item 1A, l.2245-2253]",
+      "score": 0.743
+     }
+    ],
+    "rank": 5,
+    "touch_rank": 5
+   },
+   {
+    "id": "nvda-ai-cloud-backstop",
+    "type": "text",
+    "form": "10-Q",
+    "top_score": 0.81,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 2, l.1451-1455]",
+      "score": 0.81
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 2, l.1547-1553]",
+      "score": 0.793
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.786
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+      "score": 0.768
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 1, l.1079-1087]",
+      "score": 0.763
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   },
+   {
+    "id": "cof-card-nco-q3",
+    "type": "table",
+    "form": "10-Q",
+    "top_score": 0.725,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.1223-1225]",
+      "score": 0.725
+     },
+     {
+      "citation": "[release 2026-09-30, l.13-23]",
+      "score": 0.718
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+      "score": 0.717
+     },
+     {
+      "citation": "[release 2026-09-30, l.35-39]",
+      "score": 0.716
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.1233-1237]",
+      "score": 0.705
+     }
+    ],
+    "rank": 5,
+    "touch_rank": 5
+   },
+   {
+    "id": "aapl-tariff-refunds-q4",
+    "type": "text",
+    "form": "8-K EX-99.1",
+    "top_score": 0.788,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-26, l.1-15]",
+      "score": 0.788
+     },
+     {
+      "citation": "[10-K FY2026, Item 5, l.764-771]",
+      "score": 0.774
+     },
+     {
+      "citation": "[release 2026-09-26, l.101-133]",
+      "score": 0.764
+     },
+     {
+      "citation": "[release 2026-09-26, l.215]",
+      "score": 0.752
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.936-938]",
+      "score": 0.752
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   }
+  ],
+  "structured-no-label": [
+   {
+    "id": "aapl-products-margin",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.732,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-26, l.1-15]",
+      "score": 0.732
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.871-888]",
+      "score": 0.726
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.785-791]",
+      "score": 0.718
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.896-898]",
+      "score": 0.711
+     },
+     {
+      "citation": "[10-K FY2026, Item 5, l.764-771]",
+      "score": 0.7
+     }
+    ],
+    "rank": 17,
+    "touch_rank": 17
+   },
+   {
+    "id": "aapl-google-search",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.732,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1A, l.610-612]",
+      "score": 0.732
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.570-572]",
+      "score": 0.712
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.606]",
+      "score": 0.706
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.600]",
+      "score": 0.702
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.482-488]",
+      "score": 0.691
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   },
+   {
+    "id": "mu-contract-floor",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.798,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1, l.415-427]",
+      "score": 0.798
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.779-787]",
+      "score": 0.778
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+      "score": 0.772
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.717-747]",
+      "score": 0.772
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.841-843]",
+      "score": 0.77
+     }
+    ],
+    "rank": 9,
+    "touch_rank": 9
+   },
+   {
+    "id": "mu-mcbu-op-margin",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.838,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-03, l.31-41]",
+      "score": 0.838
+     },
+     {
+      "citation": "[release 2026-09-03, l.13-19]",
+      "score": 0.787
+     },
+     {
+      "citation": "[release 2026-09-03, l.89]",
+      "score": 0.766
+     },
+     {
+      "citation": "[release 2026-09-03, l.317]",
+      "score": 0.764
+     },
+     {
+      "citation": "[release 2026-09-03, l.397]",
+      "score": 0.764
+     }
+    ],
+    "rank": 50,
+    "touch_rank": 50
+   },
+   {
+    "id": "nvda-networking",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.8,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1, l.330-344]",
+      "score": 0.8
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+      "score": 0.789
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+      "score": 0.785
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part II Item 6, l.2063-2067]",
+      "score": 0.785
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part II Item 6, l.2393-2397]",
+      "score": 0.783
+     }
+    ],
+    "rank": null,
+    "touch_rank": null
+   },
+   {
+    "id": "nvda-cloud-commitments",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.773,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.773
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+      "score": 0.763
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 1, l.1061-1077]",
+      "score": 0.763
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 1, l.1087-1103]",
+      "score": 0.759
+     },
+     {
+      "citation": "[10-Q 2026-04-26, Part II Item 6, l.1935-1939]",
+      "score": 0.75
+     }
+    ],
+    "rank": 31,
+    "touch_rank": 31
+   },
+   {
+    "id": "cof-nim",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.786,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-30, l.13-23]",
+      "score": 0.786
+     },
+     {
+      "citation": "[10-K FY2025, Item 5, l.2012-2020]",
+      "score": 0.785
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+      "score": 0.769
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2637-2641]",
+      "score": 0.756
+     },
+     {
+      "citation": "[release 2026-09-30, l.35-39]",
+      "score": 0.753
+     }
+    ],
+    "rank": 11,
+    "touch_rank": 11
+   },
+   {
+    "id": "cof-card-nco",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.732,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.991-993]",
+      "score": 0.732
+     },
+     {
+      "citation": "[release 2026-09-30, l.113-115]",
+      "score": 0.723
+     },
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 1, l.3619-3629]",
+      "score": 0.718
+     },
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 1, l.3903-3913]",
+      "score": 0.718
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 1, l.3979-3989]",
+      "score": 0.718
+     }
+    ],
+    "rank": null,
+    "touch_rank": null
+   },
+   {
+    "id": "cof-integration-cost",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.775,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 1, l.3679-3687]",
+      "score": 0.775
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+      "score": 0.775
+     },
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+      "score": 0.773
+     },
+     {
+      "citation": "[10-K FY2025, Item 1, l.702-706]",
+      "score": 0.742
+     },
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.319-323]",
+      "score": 0.741
+     }
+    ],
+    "rank": 13,
+    "touch_rank": 13
+   },
+   {
+    "id": "nvda-china-h200",
+    "type": "text",
+    "form": "10-Q",
+    "top_score": 0.792,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-04-26, Part II Item 1A, l.1789-1795]",
+      "score": 0.792
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part II Item 1A, l.1895-1897]",
+      "score": 0.789
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.994-1004]",
+      "score": 0.784
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.476-484]",
+      "score": 0.764
+     },
+     {
+      "citation": "[10-K FY2026, Item 16, l.4000-4002]",
+      "score": 0.763
+     }
+    ],
+    "rank": 6,
+    "touch_rank": 6
+   },
+   {
+    "id": "nvda-ai-cloud-backstop",
+    "type": "text",
+    "form": "10-Q",
+    "top_score": 0.815,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 2, l.1451-1455]",
+      "score": 0.815
+     },
+     {
+      "citation": "[10-Q 2026-10-25, Part I Item 2, l.1547-1553]",
+      "score": 0.802
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.793
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+      "score": 0.776
+     },
+     {
+      "citation": "[10-Q 2026-07-26, Part II Item 6, l.2063-2067]",
+      "score": 0.772
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   },
+   {
+    "id": "cof-card-nco-q3",
+    "type": "table",
+    "form": "10-Q",
+    "top_score": 0.734,
+    "top_5": [
+     {
+      "citation": "[10-Q 2026-09-30, Part I Item 2, l.2475-2505]",
+      "score": 0.734
+     },
+     {
+      "citation": "[10-Q 2026-03-31, Part I Item 2, l.2279-2307]",
+      "score": 0.731
+     },
+     {
+      "citation": "[release 2026-09-30, l.35-39]",
+      "score": 0.729
+     },
+     {
+      "citation": "[release 2026-09-30, l.13-23]",
+      "score": 0.726
+     },
+     {
+      "citation": "[10-Q 2026-06-30, Part I Item 2, l.2435-2461]",
+      "score": 0.722
+     }
+    ],
+    "rank": 28,
+    "touch_rank": 28
+   },
+   {
+    "id": "aapl-tariff-refunds-q4",
+    "type": "text",
+    "form": "8-K EX-99.1",
+    "top_score": 0.798,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-26, l.1-15]",
+      "score": 0.798
+     },
+     {
+      "citation": "[10-K FY2026, Item 5, l.764-771]",
+      "score": 0.788
+     },
+     {
+      "citation": "[release 2026-09-26, l.101-133]",
+      "score": 0.739
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.1455-1461]",
+      "score": 0.723
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2431-2435]",
+      "score": 0.722
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   }
+  ]
+ },
+ "only_10k": {
+  "naive": [
+   {
+    "id": "aapl-products-margin",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.795,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.906-952]",
+      "score": 0.795
+     },
+     {
+      "citation": "[10-K FY2026, Item 6, l.773-823]",
+      "score": 0.766
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.946-984]",
+      "score": 0.761
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.863-916]",
+      "score": 0.76
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2275-2313]",
+      "score": 0.728
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   },
+   {
+    "id": "aapl-google-search",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.793,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1A, l.604-610]",
+      "score": 0.793
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.568-572]",
+      "score": 0.728
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.432-438]",
+      "score": 0.722
+     },
+     {
+      "citation": "[10-K FY2026, Item 3, l.688-698]",
+      "score": 0.721
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.468-476]",
+      "score": 0.713
+     }
+    ],
+    "rank": null,
+    "touch_rank": 1
+   },
+   {
+    "id": "mu-contract-floor",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.78,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1A, l.781-789]",
+      "score": 0.78
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1567-1583]",
+      "score": 0.779
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+      "score": 0.768
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.423-431]",
+      "score": 0.766
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.431-435]",
+      "score": 0.761
+     }
+    ],
+    "rank": 2,
+    "touch_rank": 2
+   },
+   {
+    "id": "mu-mcbu-op-margin",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.767,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+      "score": 0.767
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+      "score": 0.745
+     },
+     {
+      "citation": "[10-K FY2026, Cover and contents, l.273-291]",
+      "score": 0.73
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+      "score": 0.724
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+      "score": 0.723
+     }
+    ],
+    "rank": 18,
+    "touch_rank": 18
+   },
+   {
+    "id": "nvda-networking",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.81,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.1400-1442]",
+      "score": 0.81
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1220-1236]",
+      "score": 0.786
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.334-348]",
+      "score": 0.765
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.314-336]",
+      "score": 0.764
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1260-1294]",
+      "score": 0.749
+     }
+    ],
+    "rank": 14,
+    "touch_rank": 14
+   },
+   {
+    "id": "nvda-cloud-commitments",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.767,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3113-3155]",
+      "score": 0.767
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1400-1442]",
+      "score": 0.759
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+      "score": 0.737
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3466-3494]",
+      "score": 0.734
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1220-1236]",
+      "score": 0.731
+     }
+    ],
+    "rank": 23,
+    "touch_rank": 1
+   },
+   {
+    "id": "cof-nim",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.795,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 7, l.2394-2413]",
+      "score": 0.795
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2515-2541]",
+      "score": 0.783
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2356-2378]",
+      "score": 0.779
+     },
+     {
+      "citation": "[10-K FY2025, Item 5, l.2010-2071]",
+      "score": 0.774
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.10497-10515]",
+      "score": 0.771
+     }
+    ],
+    "rank": 2,
+    "touch_rank": 2
+   },
+   {
+    "id": "cof-card-nco",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.754,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 8, l.8436-8479]",
+      "score": 0.754
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7566-7602]",
+      "score": 0.751
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7804-7856]",
+      "score": 0.749
+     },
+     {
+      "citation": "[10-K FY2025, Cover and contents, l.582-685]",
+      "score": 0.744
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2993-3034]",
+      "score": 0.734
+     }
+    ],
+    "rank": 7,
+    "touch_rank": 7
+   },
+   {
+    "id": "cof-integration-cost",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.731,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 8, l.10497-10515]",
+      "score": 0.731
+     },
+     {
+      "citation": "[10-K FY2025, Item 1, l.695-706]",
+      "score": 0.724
+     },
+     {
+      "citation": "[10-K FY2025, Item 1, l.704-714]",
+      "score": 0.718
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7303-7336]",
+      "score": 0.717
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.10221-10240]",
+      "score": 0.708
+     }
+    ],
+    "rank": 26,
+    "touch_rank": 8
+   }
+  ],
+  "structured": [
+   {
+    "id": "aapl-products-margin",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.727,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.896-898]",
+      "score": 0.727
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.871-888]",
+      "score": 0.719
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.900-902]",
+      "score": 0.717
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.849-851]",
+      "score": 0.716
+     },
+     {
+      "citation": "[10-K FY2026, Item 5, l.764-771]",
+      "score": 0.712
+     }
+    ],
+    "rank": 8,
+    "touch_rank": 8
+   },
+   {
+    "id": "aapl-google-search",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.731,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1A, l.610-612]",
+      "score": 0.731
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.570-572]",
+      "score": 0.709
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.606]",
+      "score": 0.704
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.600]",
+      "score": 0.692
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.482-488]",
+      "score": 0.688
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   },
+   {
+    "id": "mu-contract-floor",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.801,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1, l.415-427]",
+      "score": 0.801
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.717-747]",
+      "score": 0.776
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.779-787]",
+      "score": 0.772
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.841-843]",
+      "score": 0.768
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.429-433]",
+      "score": 0.759
+     }
+    ],
+    "rank": 6,
+    "touch_rank": 6
+   },
+   {
+    "id": "mu-mcbu-op-margin",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.751,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+      "score": 0.751
+     },
+     {
+      "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+      "score": 0.734
+     },
+     {
+      "citation": "[10-K FY2026, Item 5, l.1536-1545]",
+      "score": 0.725
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1699-1715]",
+      "score": 0.708
+     },
+     {
+      "citation": "[10-K FY2026, Item 15, l.3651-3736]",
+      "score": 0.704
+     }
+    ],
+    "rank": null,
+    "touch_rank": null
+   },
+   {
+    "id": "nvda-networking",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.82,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1, l.330-344]",
+      "score": 0.82
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+      "score": 0.802
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.789
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+      "score": 0.779
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.346-354]",
+      "score": 0.769
+     }
+    ],
+    "rank": 16,
+    "touch_rank": 16
+   },
+   {
+    "id": "nvda-cloud-commitments",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.769,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.769
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+      "score": 0.763
+     },
+     {
+      "citation": "[10-K FY2026, Item 1, l.346-354]",
+      "score": 0.734
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3107-3117]",
+      "score": 0.726
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1430-1434]",
+      "score": 0.719
+     }
+    ],
+    "rank": 4,
+    "touch_rank": 4
+   },
+   {
+    "id": "cof-nim",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.761,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 8, l.10500-10502]",
+      "score": 0.761
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2360-2370]",
+      "score": 0.757
+     },
+     {
+      "citation": "[10-K FY2025, Item 5, l.2012-2020]",
+      "score": 0.755
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.5953-5972]",
+      "score": 0.749
+     },
+     {
+      "citation": "[10-K FY2025, Item 1, l.675-685]",
+      "score": 0.743
+     }
+    ],
+    "rank": 6,
+    "touch_rank": 6
+   },
+   {
+    "id": "cof-card-nco",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.721,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 1, l.675-685]",
+      "score": 0.721
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7600-7604]",
+      "score": 0.72
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.5953-5972]",
+      "score": 0.705
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.6687-6689]",
+      "score": 0.69
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.6586-6592]",
+      "score": 0.688
+     }
+    ],
+    "rank": 9,
+    "touch_rank": 9
+   },
+   {
+    "id": "cof-integration-cost",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.739,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 1, l.702-706]",
+      "score": 0.739
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.10500-10502]",
+      "score": 0.739
+     },
+     {
+      "citation": "[10-K FY2025, Item 1, l.675-685]",
+      "score": 0.739
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7041-7047]",
+      "score": 0.731
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7299-7303]",
+      "score": 0.725
+     }
+    ],
+    "rank": 7,
+    "touch_rank": 7
+   }
+  ],
+  "structured-no-label": [
+   {
+    "id": "aapl-products-margin",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.726,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.871-888]",
+      "score": 0.726
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.785-791]",
+      "score": 0.718
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.896-898]",
+      "score": 0.711
+     },
+     {
+      "citation": "[10-K FY2026, Item 5, l.764-771]",
+      "score": 0.7
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+      "score": 0.694
+     }
+    ],
+    "rank": 13,
+    "touch_rank": 13
+   },
+   {
+    "id": "aapl-google-search",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.732,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1A, l.610-612]",
+      "score": 0.732
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.570-572]",
+      "score": 0.712
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.606]",
+      "score": 0.706
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.600]",
+      "score": 0.702
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.482-488]",
+      "score": 0.691
+     }
+    ],
+    "rank": 1,
+    "touch_rank": 1
+   },
+   {
+    "id": "mu-contract-floor",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.798,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1, l.415-427]",
+      "score": 0.798
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.779-787]",
+      "score": 0.778
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+      "score": 0.772
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.717-747]",
+      "score": 0.772
+     },
+     {
+      "citation": "[10-K FY2026, Item 1A, l.841-843]",
+      "score": 0.77
+     }
+    ],
+    "rank": 8,
+    "touch_rank": 8
+   },
+   {
+    "id": "mu-mcbu-op-margin",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.746,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+      "score": 0.746
+     },
+     {
+      "citation": "[10-K FY2026, Item 5, l.1536-1545]",
+      "score": 0.73
+     },
+     {
+      "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+      "score": 0.719
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1635-1654]",
+      "score": 0.714
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2921-2934]",
+      "score": 0.708
+     }
+    ],
+    "rank": 40,
+    "touch_rank": 40
+   },
+   {
+    "id": "nvda-networking",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.8,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 1, l.330-344]",
+      "score": 0.8
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+      "score": 0.789
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+      "score": 0.785
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.781
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1430-1434]",
+      "score": 0.764
+     }
+    ],
+    "rank": 15,
+    "touch_rank": 15
+   },
+   {
+    "id": "nvda-cloud-commitments",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.773,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.1232-1240]",
+      "score": 0.773
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+      "score": 0.763
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.2969-2971]",
+      "score": 0.742
+     },
+     {
+      "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+      "score": 0.735
+     },
+     {
+      "citation": "[10-K FY2026, Item 16, l.4000-4002]",
+      "score": 0.727
+     }
+    ],
+    "rank": 10,
+    "touch_rank": 10
+   },
+   {
+    "id": "cof-nim",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.785,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 5, l.2012-2020]",
+      "score": 0.785
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2637-2641]",
+      "score": 0.756
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.10500-10502]",
+      "score": 0.751
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2360-2370]",
+      "score": 0.742
+     },
+     {
+      "citation": "[10-K FY2025, Item 7, l.2200-2245]",
+      "score": 0.738
+     }
+    ],
+    "rank": 5,
+    "touch_rank": 5
+   },
+   {
+    "id": "cof-card-nco",
+    "type": "table",
+    "form": "10-K",
+    "top_score": 0.715,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 5, l.2012-2020]",
+      "score": 0.715
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7600-7604]",
+      "score": 0.715
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.8130-8153]",
+      "score": 0.71
+     },
+     {
+      "citation": "[10-K FY2025, Item 1, l.675-685]",
+      "score": 0.707
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.8434-8462]",
+      "score": 0.706
+     }
+    ],
+    "rank": 36,
+    "touch_rank": 36
+   },
+   {
+    "id": "cof-integration-cost",
+    "type": "text",
+    "form": "10-K",
+    "top_score": 0.742,
+    "top_5": [
+     {
+      "citation": "[10-K FY2025, Item 1, l.702-706]",
+      "score": 0.742
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7041-7047]",
+      "score": 0.74
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.10500-10502]",
+      "score": 0.73
+     },
+     {
+      "citation": "[10-K FY2025, Item 1, l.675-685]",
+      "score": 0.729
+     },
+     {
+      "citation": "[10-K FY2025, Item 8, l.7069-7075]",
+      "score": 0.722
+     }
+    ],
+    "rank": 5,
+    "touch_rank": 5
+   }
+  ]
+ },
+ "unanswerable": {
+  "naive": [
+   {
+    "id": "aapl-iphone-units",
+    "type": "table",
+    "form": null,
+    "top_score": 0.791,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 6, l.773-823]",
+      "score": 0.791
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.863-916]",
+      "score": 0.769
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+      "score": 0.766
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.835-873]",
+      "score": 0.765
+     },
+     {
+      "citation": "[release 2026-09-26, l.119-191]",
+      "score": 0.764
+     }
+    ]
+   },
+   {
+    "id": "mu-hbm-revenue",
+    "type": "table",
+    "form": null,
+    "top_score": 0.821,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-03, l.105-155]",
+      "score": 0.821
+     },
+     {
+      "citation": "[release 2026-09-03, l.1-49]",
+      "score": 0.816
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+      "score": 0.786
+     },
+     {
+      "citation": "[release 2026-09-03, l.149-175]",
+      "score": 0.782
+     },
+     {
+      "citation": "[release 2026-09-03, l.73-113]",
+      "score": 0.777
+     }
+    ]
+   }
+  ],
+  "structured": [
+   {
+    "id": "aapl-iphone-units",
+    "type": "table",
+    "form": null,
+    "top_score": 0.807,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.892-894]",
+      "score": 0.807
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.849-851]",
+      "score": 0.775
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.793-801]",
+      "score": 0.757
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.809-817]",
+      "score": 0.752
+     },
+     {
+      "citation": "[release 2026-09-26, l.1-15]",
+      "score": 0.746
+     }
+    ]
+   },
+   {
+    "id": "mu-hbm-revenue",
+    "type": "table",
+    "form": null,
+    "top_score": 0.853,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-03, l.31-41]",
+      "score": 0.853
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+      "score": 0.805
+     },
+     {
+      "citation": "[release 2026-09-03, l.13-19]",
+      "score": 0.797
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1613-1629]",
+      "score": 0.786
+     },
+     {
+      "citation": "[release 2026-09-03, l.165-175]",
+      "score": 0.785
+     }
+    ]
+   }
+  ],
+  "structured-no-label": [
+   {
+    "id": "aapl-iphone-units",
+    "type": "table",
+    "form": null,
+    "top_score": 0.771,
+    "top_5": [
+     {
+      "citation": "[10-K FY2026, Item 7, l.892-894]",
+      "score": 0.771
+     },
+     {
+      "citation": "[release 2026-09-26, l.1-15]",
+      "score": 0.745
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.793-801]",
+      "score": 0.74
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.871-888]",
+      "score": 0.74
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.849-851]",
+      "score": 0.735
+     }
+    ]
+   },
+   {
+    "id": "mu-hbm-revenue",
+    "type": "table",
+    "form": null,
+    "top_score": 0.865,
+    "top_5": [
+     {
+      "citation": "[release 2026-09-03, l.31-41]",
+      "score": 0.865
+     },
+     {
+      "citation": "[release 2026-09-03, l.13-19]",
+      "score": 0.81
+     },
+     {
+      "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+      "score": 0.809
+     },
+     {
+      "citation": "[10-K FY2026, Item 7, l.1613-1629]",
+      "score": 0.775
+     },
+     {
+      "citation": "[release 2026-09-03, l.165-175]",
+      "score": 0.775
+     }
+    ]
+   }
+  ]
+ }
+}
