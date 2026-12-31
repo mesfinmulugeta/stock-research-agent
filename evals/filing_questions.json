@@ -1,0 +1,214 @@
+[
+  {
+    "id": "aapl-products-margin",
+    "ticker": "AAPL",
+    "question": "Why did Apple earn a better margin on hardware in fiscal 2026 than the year before?",
+    "type": "text",
+    "form": "10-K",
+    "accession": "0000320193-26-000026",
+    "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+    "section": "Item 7, Products Gross Margin",
+    "line_start": 936,
+    "line_end": 938,
+    "answer": "Product mix and tariff refunds, partly offset by higher costs, including memory.",
+    "answerable": true
+  },
+  {
+    "id": "aapl-google-search",
+    "ticker": "AAPL",
+    "question": "How could the antitrust case against Google hurt Apple's own income?",
+    "type": "text",
+    "form": "10-K",
+    "accession": "0000320193-26-000026",
+    "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+    "section": "Item 1A, Risk Factors",
+    "line_start": 610,
+    "line_end": 610,
+    "answer": "Apple earns licensing revenue from Google for offering its search on Apple's platforms. The remedies order of September 2, 2025 is under appeal; a reversal could bring back remedies the DOJ first proposed, such as barring Google from offering Apple commercial terms for search distribution.",
+    "answerable": true
+  },
+  {
+    "id": "mu-contract-floor",
+    "ticker": "MU",
+    "question": "If memory prices fall, how much protection do Micron's long-term customer contracts give its margins?",
+    "type": "text",
+    "form": "10-K",
+    "accession": "0000723125-26-000023",
+    "file": "data/filings/MU/MU_2026_10-K.txt",
+    "section": "Item 7, Strategic Customer Agreements",
+    "line_start": 1573,
+    "line_end": 1573,
+    "answer": "The contracts are multi-year take-or-pay agreements with committed volumes, and most have minimum and maximum prices. Micron expects those with price bands to earn gross margins meaningfully above its best quarterly margins in any past cycle, even at the floor price.",
+    "answerable": true
+  },
+  {
+    "id": "mu-mcbu-op-margin",
+    "ticker": "MU",
+    "question": "How profitable was Micron's mobile and client unit at the operating level in fiscal 2026, compared with fiscal 2025?",
+    "type": "table",
+    "form": "10-K",
+    "accession": "0000723125-26-000023",
+    "file": "data/filings/MU/MU_2026_10-K.txt",
+    "section": "Item 7, Operating Income (Loss) by Business Unit",
+    "line_start": 1678,
+    "line_end": 1689,
+    "answer": "80% operating margin (MCBU operating income $29,208 million), up from 17% ($1,981 million).",
+    "answerable": true
+  },
+  {
+    "id": "nvda-networking",
+    "ticker": "NVDA",
+    "question": "How big was Nvidia's data center networking business in fiscal 2026, and what was it a year earlier?",
+    "type": "table",
+    "form": "10-K",
+    "accession": "0001045810-26-000021",
+    "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+    "section": "Item 15, Notes to the Consolidated Financial Statements, revenue by end market",
+    "line_start": 3618,
+    "line_end": 3631,
+    "answer": "$31,376 million, up from $12,990 million in fiscal 2025.",
+    "answerable": true
+  },
+  {
+    "id": "nvda-cloud-commitments",
+    "ticker": "NVDA",
+    "question": "How much has Nvidia promised to spend on renting cloud computing, and what does it need it for?",
+    "type": "text",
+    "form": "10-K",
+    "accession": "0001045810-26-000021",
+    "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+    "section": "Item 15, Note 12 - Commitments and Contingencies",
+    "line_start": 3113,
+    "line_end": 3113,
+    "answer": "$27 billion in multi-year cloud service agreements as of January 25, 2026, $7 billion of it due in fiscal 2027. It is expected to support research and development.",
+    "answerable": true
+  },
+  {
+    "id": "cof-nim",
+    "ticker": "COF",
+    "question": "What net interest margin did Capital One earn in 2025, and how did it compare with 2024?",
+    "type": "table",
+    "form": "10-K",
+    "accession": "0000927628-26-000024",
+    "file": "data/filings/COF/COF_2026_10-K.txt",
+    "section": "Item 7, Selected Financial Data",
+    "line_start": 2200,
+    "line_end": 2230,
+    "answer": "7.84%, up 96 basis points from 6.88%.",
+    "answerable": true,
+    "also_at": [
+      {
+        "file": "data/filings/COF/COF_2026_10-K.txt",
+        "section": "Item 7, average balance sheet table",
+        "line_start": 2515,
+        "line_end": 2516
+      },
+      {
+        "file": "data/filings/COF/COF_2026_10-K.txt",
+        "section": "Item 7, Net Interest Income",
+        "line_start": 2541,
+        "line_end": 2541
+      }
+    ]
+  },
+  {
+    "id": "cof-card-nco",
+    "ticker": "COF",
+    "question": "What share of its credit card loans did Capital One write off in 2025, for the whole card segment?",
+    "type": "table",
+    "form": "10-K",
+    "accession": "0000927628-26-000024",
+    "file": "data/filings/COF/COF_2026_10-K.txt",
+    "section": "Item 7, Table 25: Net Charge-Offs (Recoveries)",
+    "line_start": 4574,
+    "line_end": 4596,
+    "answer": "5.09% net charge-off rate for the Credit Card segment, down from 5.88% in 2024. (Not 5.12%, which is Domestic Card only, or 3.30%, which is the whole company.)",
+    "answerable": true,
+    "also_at": [
+      {
+        "file": "data/filings/COF/COF_2026_10-K.txt",
+        "section": "Item 7, Table 8: Credit Card Business Results",
+        "line_start": 2930,
+        "line_end": 2982
+      },
+      {
+        "file": "data/filings/COF/COF_2026_10-K.txt",
+        "section": "Item 7, Credit Card, Net Charge-Off and Delinquency Metrics",
+        "line_start": 3052,
+        "line_end": 3052
+      }
+    ]
+  },
+  {
+    "id": "cof-integration-cost",
+    "ticker": "COF",
+    "question": "What did combining with Discover cost Capital One in 2025, and what was the money spent on?",
+    "type": "text",
+    "form": "10-K",
+    "accession": "0000927628-26-000024",
+    "file": "data/filings/COF/COF_2026_10-K.txt",
+    "section": "Item 7, Non-Interest Expense",
+    "line_start": 2701,
+    "line_end": 2701,
+    "answer": "$1.1 billion of integration expenses in 2025 ($234 million in 2024), mainly salaries, associate benefits and professional services.",
+    "answerable": true,
+    "also_at": [
+      {
+        "file": "data/filings/COF/COF_2026_10-K.txt",
+        "section": "Item 7, Other category",
+        "line_start": 3464,
+        "line_end": 3464
+      },
+      {
+        "file": "data/filings/COF/COF_2026_10-K.txt",
+        "section": "Item 8, Note 2, Business Combinations and Discontinued Operations",
+        "line_start": 7073,
+        "line_end": 7073
+      }
+    ]
+  },
+  {
+    "id": "aapl-iphone-units",
+    "ticker": "AAPL",
+    "question": "How many iPhones did Apple sell in fiscal 2026?",
+    "type": "table",
+    "form": null,
+    "accession": null,
+    "file": null,
+    "section": null,
+    "line_start": null,
+    "line_end": null,
+    "answer": "Not in Apple's saved files, which give iPhone net sales in dollars but no unit count.",
+    "answerable": false,
+    "search_terms": [
+      "unit sales",
+      "units sold",
+      "iphone units",
+      "million iPhone",
+      "million units",
+      "million devices",
+      "installed base",
+      "active devices"
+    ]
+  },
+  {
+    "id": "mu-hbm-revenue",
+    "ticker": "MU",
+    "question": "How much revenue did Micron make from high-bandwidth memory (HBM) in fiscal 2026?",
+    "type": "table",
+    "form": null,
+    "accession": null,
+    "file": null,
+    "section": null,
+    "line_start": null,
+    "line_end": null,
+    "answer": "Not in Micron's saved files. HBM is reported inside the CMBU business unit, without a figure of its own.",
+    "answerable": false,
+    "search_terms": [
+      "HBM",
+      "high-bandwidth memory",
+      "HBM near revenue or sales",
+      "HBM near $ or %"
+    ]
+  }
+]
