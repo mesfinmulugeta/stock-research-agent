@@ -22,11 +22,11 @@ In this order. The baseline `stock-eval` memos are the reference layout. The ban
    - Each input file with its path.
    - Each filing's form, fiscal year or quarter, period end, filing date and accession number.
    - The price, its date and its source.
-   - The gap in days between the newest 10-K or 10-Q period end and the price date, always, fresh or not.
+   - The gap in days between the 10-K period end and the price date, always, fresh or not.
    - The as-of date of every figure that doesn't come from the 10-K period, such as a share count.
 2. **Data caveats.**
    - Every place the data pack disagrees with the filing, and which value the memo uses.
-   - A **staleness warning** when that period end is more than **130 days** before the price date. By then the next quarter's 10-Q is out (one quarter plus the SEC's 40-day 10-Q deadline for large filers) and the memo can't see it. The warning gives the gap in days and says that the multiples compare the current price with figures from that period.
+   - A **staleness warning** when the period end is more than **130 days** before the price date. By then the next quarter's 10-Q is out (one quarter plus the SEC's 40-day 10-Q deadline for large filers) and the memo can't see it. The warning gives the gap in days and says that the multiples compare the current price with figures from that period.
    - A **not-in-inputs** list.
 3. **Thesis summary.** At most five sentences: what the business is, what the latest year showed, what the price implies, the main risk, and the **valuation view** (see 7).
 4. **Business overview.**
@@ -112,7 +112,7 @@ No number checked was simply wrong (32 of 32 values match the filing). The failu
 | C4 | Every `calc:` recomputes from its cited inputs to the displayed precision. | Arithmetic | Verifier |
 | C5 | Inputs only: every market-based figure uses the pack price and no other price appears; no citation points outside `data/`, and no figure is sourced to a filing that isn't there. | F5, one price | Verifier |
 | C6 | The valuation section ends with exactly one view (undervalued, about fair or overvalued), and the memo has no buy, hold or sell call, action, signal or price target (search for words such as buy, sell, hold, accumulate, trim, action, signal, target). | Advice | Verifier |
-| C7 | The header gives the gap in days between the newest 10-K or 10-Q period end (from the `.json`) and the price date. If the gap is more than 130 days, the memo has a staleness warning and the valuation section refers to it. | F6 | Verifier |
+| C7 | The header gives the gap in days between the period end (from the `.json`) and the price date. If the gap is more than 130 days, the memo has a staleness warning and the valuation section refers to it. | F6 | Verifier |
 | C8 | Total debt and cash/investments equal sums of a 10-K's or 10-Q's balance-sheet lines, with the lines named, and not the pack's totals. | F1, F2 | Verifier |
 | C9 | For a bank (SIC 6000–6199 in the pack's "Industry (SIC)" row; the filing's `.json` has no SIC): NIM, CET1, net charge-off rate, provision and P/TBV appear, and EV/EBITDA, FCF and net debt don't. | F3, F4 | Verifier |
 | C10 | Every financial figure names its fiscal year or quarter, and the labels match the filing's period end (including 52/53-week years). | F11 | Verifier |

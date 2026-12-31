@@ -82,7 +82,7 @@ all filed by 2026-12-16 (`scripts/fetch_filings.py`).
 | MU | none | 2026-09-03 |
 | COF | 2026-03-31, 2026-06-30, 2026-09-30 | 2026-09-30 |
 
-- **Why.** It fixes most of the staleness above: the newest 10-K or 10-Q is now at most 104 days older than the price.
+- **Why.** A memo can now see results newer than the 10-K. Valuation figures still come from the 10-K, so the staleness rule is unchanged (§3.9).
 - **Unaudited.** 10-Qs and releases are not audited, and releases mix in non-GAAP figures. A 10-K or 10-Q wins over a release.
 - **Baselines stay as they are.** They saw only 10-Ks, so a fair comparison runs the agent in a 10-K-only setting.
 - **Trade-off.** The same measure now appears for several periods, so finding the right one is harder. A newer filing can also overtake an older one: NVDA's 10-K describes a new license to sell H200 chips in China, and its latest 10-Q says those sales have stopped.
@@ -203,9 +203,9 @@ this automatically (`spec/memo-spec.md`, check C6).
 
 ### 3.9 Staleness cutoff: 130 days, tied to filing deadlines
 
-**Decision.** Every memo states the gap in days between the period end of its
-newest 10-K or 10-Q and the price date. A staleness warning is required when
-the gap is more than **130 days**.
+**Decision.** Every memo states the gap in days between the 10-K period end and
+the price date. A staleness warning is required when the gap is more than
+**130 days**.
 
 **Why 130.** The warning exists to tell the reader that newer results exist
 that the memo can't see. Large filers must file a 10-Q within 40 days of
@@ -213,8 +213,7 @@ quarter end, so the first unseen filing appears about one quarter plus 40 days
 (about 130 days) after the 10-K period ends. Before that, the memo is as
 current as public data allows.
 
-**Options considered** (10-K gap at the 2026-12-16 price date, before 10-Qs were
-inputs):
+**Options considered** (gap at the 2026-12-16 price date):
 
 | Ticker | Days | Newer 10-Q already filed? | 90-day rule | 130-day rule |
 |---|---|---|---|---|
@@ -228,7 +227,7 @@ rule matches the filing reality for all four.
 
 **Trade-offs.**
 - It approximates the deadlines for large filers. Smaller companies get 45 days for a 10-Q, so the rule is a few days early for them. That's acceptable for this project.
-- It is a date rule, not a check of EDGAR for newer filings. Checking EDGAR would be exact but would break the frozen-inputs rule (§3.2). With 10-Qs in the inputs (§3.2), the gaps are AAPL 81, MU 104, NVDA 52 and COF 77 days, so the rule fires only in the 10-K-only setting.
+- It is a date rule, not a check of EDGAR for newer filings. Checking EDGAR would be exact but would break the frozen-inputs rule (§3.2). The inputs now include 10-Qs (§3.2), but `edgar_facts` still reads only 10-Ks, so multiples still use 10-K figures and the gap still counts from the 10-K. Revisit this rule once memos can use 10-Q figures in valuations.
 
 ### 3.10 Scoring: verifier rules gate, rubric items score
 
