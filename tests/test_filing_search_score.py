@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from filing_search import index, score
+from filing_search import Result, index, score
 
 QUESTIONS = json.loads(score.QUESTIONS.read_text())
 ANSWERABLE = [q for q in QUESTIONS if q["answerable"]]
@@ -83,3 +83,39 @@ def test_another_place_with_the_same_answer_counts():
 def test_hits_counts_ranks_up_to_the_cutoff():
     rows = [{"rank": 1}, {"rank": 5}, {"rank": 6}, {"rank": None}]
     assert [score.hits(rows, k) for k in score.CUTOFFS] == [1, 1, 2]
+
+
+# --- Questions with several parts --------------------------------------------
+
+MES = {q["id"]: q for q in json.loads(score.MES.read_text())}
+
+
+def test_a_full_hit_needs_every_part():
+    assert score.full_rank([4, 2, 3]) == 4
+    assert score.full_rank([1, None]) is None
+    assert score.partial_rank([4, None, 2]) == 2
+    assert score.partial_rank([None, None]) is None
+
+
+def test_parts_may_come_from_different_passages():
+    q = MES["mes-aapl-greater-china"]
+    this_year, year_before = score.parts_of(q)
+    found = index.passages("AAPL", "structured")
+    only = [
+        next(p for p in found if score.is_hit(p, one) and not score.is_hit(p, other))
+        for one, other in ((this_year, year_before), (year_before, this_year))
+    ]
+    passages = [only[0], found[0], only[1]]
+    results = [Result(passage=p, score=0, searched="") for p in passages]
+    ranks = score.part_ranks(results, q, score.is_hit)
+    assert ranks == [1, 3]
+    assert score.full_rank(ranks) == 3
+
+
+@pytest.mark.parametrize("splitter", index.SPLITTERS)
+@pytest.mark.parametrize("q", MES.values(), ids=lambda q: q["id"])
+def test_every_part_can_be_hit(q, splitter):
+    if q["answerable"]:
+        found = index.passages(q["ticker"], splitter)
+        for part in score.parts_of(q):
+            assert any(score.is_hit(p, part) for p in found), part["part"]

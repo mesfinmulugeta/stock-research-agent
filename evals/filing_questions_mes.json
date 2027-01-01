@@ -1,0 +1,315 @@
+[
+ {
+  "id": "mes-aapl-services-growth",
+  "ticker": "AAPL",
+  "question": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+  "part": "what drove the increase",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000320193-26-000026",
+  "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+  "section": "Item 7, Products and Services Performance",
+  "line_start": 910,
+  "line_end": 910,
+  "answer": "Advertising and cloud services were the main drivers of higher Services net sales.",
+  "answerable": true,
+  "full_answer": "Advertising and cloud services. Services net sales rose 13%, from $109,158 million to $123,301 million.",
+  "not_in_filings": "How much each of the two added, or which added more. Apple gives one figure for all Services.",
+  "search_terms": [
+   "advertising",
+   "cloud services",
+   "iCloud",
+   "App Store",
+   "Services net sales"
+  ]
+ },
+ {
+  "id": "mes-aapl-greater-china",
+  "ticker": "AAPL",
+  "question": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+  "part": "fiscal 2026",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0000320193-26-000026",
+  "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+  "section": "Item 7, Segment Operating Performance",
+  "line_start": 833,
+  "line_end": 847,
+  "answer": "82,378 million dollars of net sales in Greater China in fiscal 2026.",
+  "also_at": [
+   {
+    "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+    "section": "Item 8, Note 14, segment table for 2026",
+    "line_start": 2331,
+    "line_end": 2342
+   },
+   {
+    "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+    "section": "Item 8, Note 14, net sales by country",
+    "line_start": 2398,
+    "line_end": 2411
+   },
+   {
+    "file": "data/filings/AAPL/AAPL_earnings-release_2026-09-26.txt",
+    "section": "Net sales by reportable segment",
+    "line_start": 113,
+    "line_end": 113
+   }
+  ],
+  "answerable": true,
+  "other_parts": [
+   {
+    "part": "fiscal 2025",
+    "type": "table",
+    "form": "10-K",
+    "accession": "0000320193-26-000026",
+    "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+    "section": "Item 7, Segment Operating Performance",
+    "line_start": 833,
+    "line_end": 847,
+    "answer": "64,377 million dollars of net sales in Greater China in fiscal 2025.",
+    "also_at": [
+     {
+      "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+      "section": "Item 8, Note 14, segment table for 2025",
+      "line_start": 2363,
+      "line_end": 2363
+     },
+     {
+      "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+      "section": "Item 8, Note 14, net sales by country",
+      "line_start": 2398,
+      "line_end": 2411
+     },
+     {
+      "file": "data/filings/AAPL/AAPL_earnings-release_2026-09-26.txt",
+      "section": "Net sales by reportable segment",
+      "line_start": 113,
+      "line_end": 113
+     }
+    ]
+   }
+  ],
+  "full_answer": "$82,378 million, up 28% from $64,377 million. That is 17.2% of total net sales of $478,834 million, up from 15.5% of $416,161 million (shares calculated, not stated by Apple)."
+ },
+ {
+  "id": "mes-mu-capex-chips",
+  "ticker": "MU",
+  "question": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+  "part": "planned spending",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000723125-26-000023",
+  "file": "data/filings/MU/MU_2026_10-K.txt",
+  "section": "Item 7, Liquidity and Capital Resources",
+  "line_start": 1771,
+  "line_end": 1771,
+  "answer": "About $11.5 billion in the first quarter of 2027 and $25 billion in the first six months, net of government incentives, and more in the second half.",
+  "answerable": true,
+  "full_answer": "About $11.5 billion in the first quarter of fiscal 2027, about $25 billion in the first six months, and more than that in the second half. These are net of proceeds from government incentives.",
+  "not_in_filings": "A figure for the full year, and the share tied to CHIPS Act grants or incentives. The filings give only totals not tied to a year: up to $6.4 billion of CHIPS Act grants (10-K l.1781), $4.9 billion of it not yet recognized (l.2897), and a 35% investment tax credit (l.1783).",
+  "search_terms": [
+   "capital expenditures",
+   "CHIPS Act",
+   "government incentives",
+   "in 2027",
+   "fiscal 2027"
+  ]
+ },
+ {
+  "id": "mes-mu-inventory-mix",
+  "ticker": "MU",
+  "question": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+  "part": "total, both years",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0000723125-26-000023",
+  "file": "data/filings/MU/MU_2026_10-K.txt",
+  "section": "Item 8, Note 6. Inventories",
+  "line_start": 2441,
+  "line_end": 2453,
+  "answer": "10,372 million dollars, up from $8,355 million.",
+  "also_at": [
+   {
+    "file": "data/filings/MU/MU_2026_10-K.txt",
+    "section": "Item 8, Consolidated Balance Sheets",
+    "line_start": 2021,
+    "line_end": 2021
+   },
+   {
+    "file": "data/filings/MU/MU_earnings-release_2026-09-03.txt",
+    "section": "Consolidated Balance Sheets",
+    "line_start": 261,
+    "line_end": 261
+   }
+  ],
+  "answerable": true,
+  "other_parts": [
+   {
+    "part": "finished goods",
+    "type": "table",
+    "form": "10-K",
+    "accession": "0000723125-26-000023",
+    "file": "data/filings/MU/MU_2026_10-K.txt",
+    "section": "Item 8, Note 6. Inventories",
+    "line_start": 2441,
+    "line_end": 2453,
+    "answer": "958 million dollars of finished goods, down from $1,094 million."
+   },
+   {
+    "part": "work in process",
+    "type": "table",
+    "form": "10-K",
+    "accession": "0000723125-26-000023",
+    "file": "data/filings/MU/MU_2026_10-K.txt",
+    "section": "Item 8, Note 6. Inventories",
+    "line_start": 2441,
+    "line_end": 2453,
+    "answer": "8,252 million dollars of work in process, up from $6,401 million."
+   }
+  ],
+  "full_answer": "$10,372 million, up 24% from $8,355 million. Finished goods were $958 million (9%) and work in process $8,252 million (80%); raw materials and supplies were $1,162 million. A year earlier: $1,094 million, $6,401 million and $860 million."
+ },
+ {
+  "id": "mes-nvda-direct-customers",
+  "ticker": "NVDA",
+  "question": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+  "part": "fiscal 2026",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0001045810-26-000021",
+  "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+  "section": "Item 7, Concentration of Revenue",
+  "line_start": 1444,
+  "line_end": 1444,
+  "answer": "Yes, two: 22% and 14% of total revenue.",
+  "also_at": [
+   {
+    "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+    "section": "Item 1A, Risk Factors",
+    "line_start": 910,
+    "line_end": 910
+   },
+   {
+    "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+    "section": "Item 15, Note 16. Segment Information",
+    "line_start": 3602,
+    "line_end": 3602
+   }
+  ],
+  "answerable": true,
+  "other_parts": [
+   {
+    "part": "fiscal 2025",
+    "type": "text",
+    "form": "10-K",
+    "accession": "0001045810-26-000021",
+    "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+    "section": "Item 7, Concentration of Revenue",
+    "line_start": 1446,
+    "line_end": 1446,
+    "answer": "Three: 12%, 11% and 11% of total revenue.",
+    "also_at": [
+     {
+      "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+      "section": "Item 15, Note 16. Segment Information",
+      "line_start": 3604,
+      "line_end": 3604
+     }
+    ]
+   }
+  ],
+  "full_answer": "Yes, two: 22% and 14% of total revenue. In fiscal 2025 there were three: 12%, 11% and 11%. So revenue was more concentrated in the largest customer."
+ },
+ {
+  "id": "mes-nvda-margin-ramp",
+  "ticker": "NVDA",
+  "question": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+  "part": "effect of the ramp",
+  "type": "text",
+  "form": "10-Q",
+  "accession": "0001045810-26-000101",
+  "file": "data/filings/NVDA/NVDA_10-Q_2026-10-25.txt",
+  "section": "Part I Item 2, Third Quarter of Fiscal Year 2027 Summary",
+  "line_start": 1647,
+  "line_end": 1647,
+  "answer": "Gross margin decreased slightly from the quarter before, reflecting the initial Rubin ramp.",
+  "answerable": true,
+  "full_answer": "Gross margin fell slightly from the quarter before (74.8% from 75.0%, l.1607), \"reflecting the initial Rubin ramp\". It was up from 73.4% a year earlier on a better mix from Blackwell Ultra. Separately, the earnings release expects 71.0% to 72.0% next quarter (l.61), without giving a reason."
+ },
+ {
+  "id": "mes-cof-deposit-rate",
+  "ticker": "COF",
+  "question": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+  "part": "Q3 2026",
+  "type": "table",
+  "form": "10-Q",
+  "accession": "0000927628-26-000152",
+  "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+  "section": "Part I Item 2, Table 28: Deposits Composition",
+  "line_start": 2623,
+  "line_end": 2637,
+  "answer": "2.94% on average.",
+  "also_at": [
+   {
+    "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+    "section": "Part I Item 2, average balances and net interest margin",
+    "line_start": 667,
+    "line_end": 667
+   },
+   {
+    "file": "data/filings/COF/COF_earnings-release_2026-09-30.txt",
+    "section": "Highlights",
+    "line_start": 99,
+    "line_end": 99
+   }
+  ],
+  "answerable": true,
+  "other_parts": [
+   {
+    "part": "Q3 2025",
+    "type": "table",
+    "form": "10-Q",
+    "accession": "0000927628-26-000152",
+    "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+    "section": "Part I Item 2, Table 28: Deposits Composition",
+    "line_start": 2623,
+    "line_end": 2637,
+    "answer": "3.27% a year earlier.",
+    "also_at": [
+     {
+      "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+      "section": "Part I Item 2, average balances and net interest margin",
+      "line_start": 667,
+      "line_end": 667
+     }
+    ]
+   }
+  ],
+  "full_answer": "2.94%, lower than 3.27% a year earlier. Interest expense was $3,334 million on average deposits of $454,245 million. It was 3 basis points higher than the quarter before (release, l.99)."
+ },
+ {
+  "id": "mes-cof-synergies",
+  "ticker": "COF",
+  "question": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+  "type": "text",
+  "form": null,
+  "accession": null,
+  "file": null,
+  "section": null,
+  "line_start": null,
+  "line_end": null,
+  "answerable": false,
+  "answer": "Not in Capital One's saved files. They expect synergies but give no amount, neither realized nor planned. The 10-K gives the cost of integration, $1.1 billion in 2025 (l.2701), says $13.4 billion of goodwill is mainly due to expected synergies (l.7262), and warns they may not be realized (l.1322). The Q3 2026 release reports only 'good progress' (l.23).",
+  "search_terms": [
+   "synerg",
+   "cost savings",
+   "savings from",
+   "economies of scale",
+   "anticipated benefits",
+   "integration expenses",
+   "run rate",
+   "realized"
+  ]
+ }
+]

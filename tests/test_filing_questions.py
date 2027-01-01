@@ -13,10 +13,20 @@ import pytest
 ROOT = Path(__file__).parent.parent
 QUESTIONS = [
     q
-    for name in ("filing_questions.json", "filing_questions_holdout.json")
+    for name in (
+        "filing_questions.json",
+        "filing_questions_holdout.json",
+        "filing_questions_mes.json",
+    )
     for q in json.loads((ROOT / "evals" / name).read_text())
 ]
-ANSWERABLE = [q for q in QUESTIONS if q["answerable"]]
+# Each part of a question is checked like a question of its own.
+ANSWERABLE = [
+    {**part, "ticker": q["ticker"], "id": f"{q['id']}{f'-{i}' if i else ''}"}
+    for q in QUESTIONS
+    if q["answerable"]
+    for i, part in enumerate([q, *q.get("other_parts", [])])
+]
 FIELDS = {
     "id", "ticker", "question", "type", "form", "accession", "file", "section",
     "line_start", "line_end", "answer", "answerable",
@@ -67,6 +77,11 @@ def test_table_figure_is_in_every_cited_range(q):
     figure = re.search(r"\d[\d,]*(\.\d+)?", q["answer"]).group()
     for place in places(q):
         assert re.search(rf"(?<![\d.,]){re.escape(figure)}(?![\d,])", cited_text(place))
+
+
+@by_id([q for q in QUESTIONS if "not_in_filings" in q])
+def test_a_partly_answerable_question_records_the_search(q):
+    assert q["not_in_filings"] and q["search_terms"]
 
 
 @by_id([q for q in QUESTIONS if not q["answerable"]])

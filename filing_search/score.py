@@ -1,10 +1,12 @@
-"""Scores the search on two sets of questions, each on its own:
+"""Scores the search on three sets of questions, each on its own:
 
-    python -m filing_search.score [--set original|holdout] [--save FILE]
+    python -m filing_search.score [--set original|holdout|mes] [--save FILE]
 
 - original: evals/filing_questions.json. Its misses were analysed before question
   rewriting and reranking were added, so gains on it are weaker evidence.
 - holdout: evals/filing_questions_holdout.json, written before both. It decides.
+- mes: evals/filing_questions_mes.json, the project owner's questions, written
+  without using the glossary. The fairest test, but a small one.
 
 What counts as a hit was fixed before any result was seen. A passage is a hit
 when it comes from the right filing and its own text, not the heading added in
@@ -13,6 +15,11 @@ front, holds the answer at a place the question cites (its main lines or one of
 
 - text: every full sentence line (10 words or more) of that place, uncut.
 - table: a cited line with the answer's figure.
+
+Some questions have several parts. Each part is tested on its own, by the rule
+above. The question is a full hit at the rank where the results so far hold every
+part, and a partial hit when they hold at least one. Parts the filings don't
+answer are listed in the question and not scored.
 
 A passage that only overlaps the cited lines is counted apart, as `touches`.
 The strict rule is hard on long paragraphs, which a fixed-size cut often splits.
@@ -47,13 +54,19 @@ from .settings import (
 
 QUESTIONS = ROOT / "evals" / "filing_questions.json"
 HOLDOUT = ROOT / "evals" / "filing_questions_holdout.json"
-SETS = {"original": QUESTIONS, "holdout": HOLDOUT}
+MES = ROOT / "evals" / "filing_questions_mes.json"
+SETS = {"original": QUESTIONS, "holdout": HOLDOUT, "mes": MES}
 CUTOFFS = (1, 3, 5)
 DEPTH = 50
 """Ranks are compared down to here. A reranker sees no more than this either."""
 REACH = (20, 50, 100)
 """How often the answer is this high before reranking: the most it can rescue."""
 SENTENCE_WORDS = 10
+
+
+def parts_of(question: dict) -> list[dict]:
+    """The question itself holds the first part; most have only that one."""
+    return [question, *question.get("other_parts", [])]
 
 
 def places(question: dict) -> list[dict]:
@@ -110,6 +123,20 @@ def rank(results: list[Result], question: dict, test) -> int | None:
     """The position of the first passage that passes, counted from 1."""
     ranks = (i for i, r in enumerate(results, 1) if test(r.passage, question))
     return next(ranks, None)
+
+
+def part_ranks(results: list[Result], question: dict, test) -> list[int | None]:
+    return [rank(results, part, test) for part in parts_of(question)]
+
+
+def full_rank(ranks: list[int | None]) -> int | None:
+    """Where the last part turns up, or None if any part is missing."""
+    return None if None in ranks else max(ranks)
+
+
+def partial_rank(ranks: list[int | None]) -> int | None:
+    """Where the first part turns up."""
+    return min((r for r in ranks if r is not None), default=None)
 
 
 # --- What is compared --------------------------------------------------------
@@ -211,8 +238,14 @@ def score(
             ],
         }
         if q["answerable"]:
-            row["rank"] = rank(results, q, is_hit)
-            row["touch_rank"] = rank(results, q, touches)
+            ranks = part_ranks(results, q, is_hit)
+            row["rank"] = full_rank(ranks)
+            row["touch_rank"] = full_rank(part_ranks(results, q, touches))
+            if len(ranks) > 1:
+                row["part_ranks"] = {
+                    p["part"]: r for p, r in zip(parts_of(q), ranks)
+                }
+            row["partial_rank"] = partial_rank(ranks)
         rows.append(row)
     return rows
 
@@ -305,6 +338,8 @@ def report(title: str, results: dict) -> str:
         for i, row in enumerate(full[shown[0]])
     ]
     parts.append(table(["Question", "Type", *shown], rows))
+    if any("part_ranks" in row for row in full[shown[0]]):
+        parts += _parts_report(title, full, annual, shown)
     parts.append(f"## {title}: answers that moved")
     changes = []
     for v in VARIANTS:
@@ -324,14 +359,47 @@ def report(title: str, results: dict) -> str:
             for name, rows in none.items()
         ]
         ids = [r["id"] for r in next(iter(none.values()))]
-        parts.append(table(["Variant", "13 answerable", *ids], scores))
+        parts.append(table(["Variant", "Answerable", *ids], scores))
     return "\n\n".join(parts)
+
+
+def _parts_report(title: str, full: dict, annual: dict, shown: list[str]) -> list[str]:
+    """For questions with several parts: which parts were found, and where."""
+    counts = [
+        [
+            name,
+            *(
+                f"{hits(rows, 5, key)}/{len(rows)}"
+                for rows in (full[name], annual[name])
+                for key in ("rank", "partial_rank")
+            ),
+        ]
+        for name in full
+    ]
+    by_part = [
+        [row["id"], part, *(full[n][i]["part_ranks"][part] or "–" for n in shown)]
+        for i, row in enumerate(full[shown[0]])
+        for part in row.get("part_ranks", {})
+    ]
+    searched = [[r["id"], r["searched"]] for r in full["structured + rewrite"]]
+    return [
+        f"## {title}: full and partial hits in the top 5",
+        table(["Variant", "Full", "At least one part", "Full, 10-Ks", "Part, 10-Ks"], counts),
+        f"## {title}: rank of each part",
+        table(["Question", "Part", *shown], by_part),
+        f"## {title}: what rewriting searched for",
+        table(["Question", "Searched"], searched),
+    ]
+
+
+def in_10k(question: dict) -> bool:
+    return all(part["form"] == "10-K" for part in parts_of(question))
 
 
 def run(questions: list[dict], rerankers: dict[str, Reranker], note: Callable) -> dict:
     groups = {
         "all_filings": ([q for q in questions if q["answerable"]], False),
-        "only_10k": ([q for q in questions if q["answerable"] and q["form"] == "10-K"], True),
+        "only_10k": ([q for q in questions if q["answerable"] and in_10k(q)], True),
         "unanswerable": ([q for q in questions if not q["answerable"]], False),
     }
     results = {}
