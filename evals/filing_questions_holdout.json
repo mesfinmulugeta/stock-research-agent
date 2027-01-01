@@ -1,0 +1,402 @@
+[
+ {
+  "id": "aapl-china-sales",
+  "ticker": "AAPL",
+  "question": "How much did Apple sell in China in fiscal 2026, and was that up or down on the year before?",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0000320193-26-000026",
+  "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+  "section": "Item 7, Segment Operating Performance",
+  "line_start": 833,
+  "line_end": 847,
+  "answer": "82,378 million dollars of net sales in Greater China, up 28% from $64,377 million.",
+  "answerable": true,
+  "status": "draft",
+  "also_at": [
+   {
+    "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+    "section": "Item 8, Note 14, segment table for 2026",
+    "line_start": 2331,
+    "line_end": 2342
+   },
+   {
+    "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+    "section": "Item 8, Note 14, net sales by country",
+    "line_start": 2398,
+    "line_end": 2411
+   }
+  ]
+ },
+ {
+  "id": "aapl-rd-jump",
+  "ticker": "AAPL",
+  "question": "Why did Apple spend so much more on developing new products in fiscal 2026?",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000320193-26-000026",
+  "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+  "section": "Item 7, Research and Development",
+  "line_start": 968,
+  "line_end": 968,
+  "answer": "R&D expense rose mainly because of infrastructure costs, including investments in artificial intelligence, and headcount-related expenses.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "aapl-supplier-commitments",
+  "ticker": "AAPL",
+  "question": "How much has Apple already committed to pay the companies that make its devices and parts, and how soon is it due?",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000320193-26-000026",
+  "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+  "section": "Item 7, Manufacturing Purchase Obligations",
+  "line_start": 1006,
+  "line_end": 1006,
+  "answer": "$89.7 billion of manufacturing purchase obligations as of September 26, 2026, $82.7 billion of it payable within 12 months.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "aapl-rate-shock",
+  "ticker": "AAPL",
+  "question": "If interest rates went up by one percentage point, how much value would Apple's investments lose?",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0000320193-26-000026",
+  "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+  "section": "Item 7A, Interest Rate Risk",
+  "line_start": 1052,
+  "line_end": 1067,
+  "answer": "2,608 million dollars decline in fair value as of September 26, 2026, compared with $2,416 million a year earlier.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "aapl-parts-costs",
+  "ticker": "AAPL",
+  "question": "Does Apple expect memory chips to keep getting scarcer and dearer, and can it make up for that by charging more?",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000320193-26-000026",
+  "file": "data/filings/AAPL/AAPL_2026_10-K.txt",
+  "section": "Item 7, Macroeconomic Conditions",
+  "line_start": 823,
+  "line_end": 823,
+  "answer": "It expects the trends to intensify for memory and storage. Price increases may not effectively offset them and may reduce demand.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "mu-capex-plan",
+  "ticker": "MU",
+  "question": "How much does Micron plan to spend on factories and machinery in fiscal 2027?",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000723125-26-000023",
+  "file": "data/filings/MU/MU_2026_10-K.txt",
+  "section": "Item 7, Capital Expenditures",
+  "line_start": 1771,
+  "line_end": 1771,
+  "answer": "About $11.5 billion in the first quarter and $25 billion in the first six months, net of government incentives, and more in the second half.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "mu-unfinished-stock",
+  "ticker": "MU",
+  "question": "How much of Micron's stock of chips was still being made at the end of fiscal 2026?",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0000723125-26-000023",
+  "file": "data/filings/MU/MU_2026_10-K.txt",
+  "section": "Item 8, Note 6, Inventories",
+  "line_start": 2443,
+  "line_end": 2453,
+  "answer": "8,252 million dollars of work in process, out of $10,372 million of inventories.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "mu-dram-price-or-volume",
+  "ticker": "MU",
+  "question": "Did Micron's DRAM sales jump in fiscal 2026 because it sold more chips or because it charged more?",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000723125-26-000023",
+  "file": "data/filings/MU/MU_2026_10-K.txt",
+  "section": "Item 7, Total Revenue",
+  "line_start": 1617,
+  "line_end": 1617,
+  "answer": "Mostly price: average selling prices rose about 180%, while bit shipments rose by a mid-20% range. Sales rose 252%.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "mu-china-customers",
+  "ticker": "MU",
+  "question": "How much of its fiscal 2026 revenue did Micron get from companies based in mainland China?",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0000723125-26-000023",
+  "file": "data/filings/MU/MU_2026_10-K.txt",
+  "section": "Item 8, Note 22, Geographic Information",
+  "line_start": 3301,
+  "line_end": 3323,
+  "answer": "8,338 million dollars, excluding Hong Kong, up from $2,639 million.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "mu-customer-deposits",
+  "ticker": "MU",
+  "question": "What happens to the money customers paid Micron up front if they don't buy as much as they agreed to?",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000723125-26-000023",
+  "file": "data/filings/MU/MU_2026_10-K.txt",
+  "section": "Item 7, Liquidity and Capital Resources",
+  "line_start": 1763,
+  "line_end": 1763,
+  "answer": "Micron may keep all or part of the deposit. It goes back to the customer if the minimum purchase commitments are met.",
+  "answerable": true,
+  "status": "draft",
+  "also_at": [
+   {
+    "file": "data/filings/MU/MU_2026_10-K.txt",
+    "section": "Item 8, Note 1, Contract Liabilities",
+    "line_start": 2334,
+    "line_end": 2334
+   }
+  ]
+ },
+ {
+  "id": "nvda-biggest-buyers",
+  "ticker": "NVDA",
+  "question": "How much of Nvidia's fiscal 2026 revenue came from its biggest buyers?",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0001045810-26-000021",
+  "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+  "section": "Item 7, Concentration of Revenue",
+  "line_start": 1444,
+  "line_end": 1444,
+  "answer": "One direct customer was 22% of total revenue and another 14%.",
+  "answerable": true,
+  "status": "draft",
+  "also_at": [
+   {
+    "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+    "section": "Item 1A, Risks Related to Our Global Operating Business",
+    "line_start": 910,
+    "line_end": 910
+   },
+   {
+    "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+    "section": "Item 15, Note 16, Segment Information",
+    "line_start": 3602,
+    "line_end": 3602
+   }
+  ]
+ },
+ {
+  "id": "nvda-faulty-products",
+  "ticker": "NVDA",
+  "question": "How much did Nvidia have set aside at the end of fiscal 2026 to fix or replace faulty products?",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0001045810-26-000021",
+  "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+  "section": "Item 15, Note 12, Accrual for Product Warranty Liabilities",
+  "line_start": 3131,
+  "line_end": 3145,
+  "answer": "2,807 million dollars of product warranty liabilities, up from $1,290 million.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "nvda-graphics-profit",
+  "ticker": "NVDA",
+  "question": "What did Nvidia's graphics business earn before interest and tax in fiscal 2026?",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0001045810-26-000021",
+  "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+  "section": "Item 7, Operating Income by Reportable Segments",
+  "line_start": 1413,
+  "line_end": 1428,
+  "answer": "9,156 million dollars of operating income in the Graphics segment, up from $5,085 million.",
+  "answerable": true,
+  "status": "draft",
+  "also_at": [
+   {
+    "file": "data/filings/NVDA/NVDA_2026_10-K.txt",
+    "section": "Item 15, Note 16, Segment Information",
+    "line_start": 3496,
+    "line_end": 3511
+   }
+  ]
+ },
+ {
+  "id": "nvda-huang-return",
+  "ticker": "NVDA",
+  "question": "Why did the Nvidia board give Jensen Huang his job back?",
+  "type": "text",
+  "form": "10-Q",
+  "accession": "0001045810-26-000101",
+  "file": "data/filings/NVDA/NVDA_10-Q_2026-10-25.txt",
+  "section": "Part I Item 2, CEO Resignation and Reinstatement",
+  "line_start": 1579,
+  "line_end": 1579,
+  "answer": "The board was satisfied with his candor and his ability to lead. It found his earlier lack of candor did not extend to other parts of his performance, and it had assurances that the U.S. government had no evidence that he broke the law.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "nvda-unsold-stock-oct",
+  "ticker": "NVDA",
+  "question": "How much unsold stock, including parts, did Nvidia hold at the end of October 2026, and how had that changed since January?",
+  "type": "table",
+  "form": "10-Q",
+  "accession": "0001045810-26-000101",
+  "file": "data/filings/NVDA/NVDA_10-Q_2026-10-25.txt",
+  "section": "Part I Item 1, Note 7, balance sheet components",
+  "line_start": 839,
+  "line_end": 851,
+  "answer": "39,724 million dollars of inventories as of October 25, 2026, up from $21,403 million in January.",
+  "answerable": true,
+  "status": "draft",
+  "also_at": [
+   {
+    "file": "data/filings/NVDA/NVDA_10-Q_2026-10-25.txt",
+    "section": "Part I Item 1, Condensed Consolidated Balance Sheets",
+    "line_start": 229,
+    "line_end": 249
+   }
+  ]
+ },
+ {
+  "id": "cof-uninsured-savings",
+  "ticker": "COF",
+  "question": "How much of the money customers keep at Capital One isn't protected by the government if the bank fails?",
+  "type": "text",
+  "form": "10-K",
+  "accession": "0000927628-26-000024",
+  "file": "data/filings/COF/COF_2026_10-K.txt",
+  "section": "Item 7, Funding",
+  "line_start": 4879,
+  "line_end": 4879,
+  "answer": "An estimated $71.9 billion of uninsured deposits as of December 31, 2025, about 15% of total deposits.",
+  "answerable": true,
+  "status": "draft",
+  "also_at": [
+   {
+    "file": "data/filings/COF/COF_2026_10-K.txt",
+    "section": "Item 7, Deposits",
+    "line_start": 2799,
+    "line_end": 2799
+   }
+  ]
+ },
+ {
+  "id": "cof-weak-credit-car-loans",
+  "ticker": "COF",
+  "question": "What share of Capital One's car loans went to borrowers with the lowest credit scores, as of the end of 2025?",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0000927628-26-000024",
+  "file": "data/filings/COF/COF_2026_10-K.txt",
+  "section": "Item 7, Table 20: Credit Score Distribution",
+  "line_start": 4352,
+  "line_end": 4360,
+  "answer": "30% had FICO scores of 620 or below at origination, up from 27% a year earlier.",
+  "answerable": true,
+  "status": "draft"
+ },
+ {
+  "id": "cof-loss-cushion",
+  "ticker": "COF",
+  "question": "How big was Capital One's core capital cushion relative to its risk at the end of 2025?",
+  "type": "table",
+  "form": "10-K",
+  "accession": "0000927628-26-000024",
+  "file": "data/filings/COF/COF_2026_10-K.txt",
+  "section": "Item 7, Table 12: Capital Ratios Under Basel III",
+  "line_start": 3699,
+  "line_end": 3716,
+  "answer": "14.3% common equity Tier 1 capital ratio, up from 13.5% a year earlier.",
+  "answerable": true,
+  "status": "draft",
+  "also_at": [
+   {
+    "file": "data/filings/COF/COF_2026_10-K.txt",
+    "section": "Item 8, Table 12.1: Capital Ratios Under Basel III",
+    "line_start": 9978,
+    "line_end": 9995
+   },
+   {
+    "file": "data/filings/COF/COF_2026_10-K.txt",
+    "section": "Item 7, Three-Year Summary of Selected Financial Data",
+    "line_start": 2303,
+    "line_end": 2304
+   },
+   {
+    "file": "data/filings/COF/COF_2026_10-K.txt",
+    "section": "Item 7, Executive Summary",
+    "line_start": 2366,
+    "line_end": 2366
+   }
+  ]
+ },
+ {
+  "id": "cof-brex-price",
+  "ticker": "COF",
+  "question": "What did Capital One pay for Brex, and how much of that was in cash?",
+  "type": "text",
+  "form": "10-Q",
+  "accession": "0000927628-26-000152",
+  "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+  "section": "Part I Item 2, Brex Acquisition",
+  "line_start": 327,
+  "line_end": 327,
+  "answer": "About $4.5 billion: $2.6 billion in cash and 10.6 million shares worth $1.9 billion. It also paid off $1.1 billion of Brex debt.",
+  "answerable": true,
+  "status": "draft",
+  "also_at": [
+   {
+    "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+    "section": "Part I Item 1, Note 2, Brex Acquisition",
+    "line_start": 4015,
+    "line_end": 4015
+   },
+   {
+    "file": "data/filings/COF/COF_10-Q_2026-06-30.txt",
+    "section": "Part I Item 2, Brex Acquisition",
+    "line_start": 323,
+    "line_end": 323
+   },
+   {
+    "file": "data/filings/COF/COF_10-Q_2026-06-30.txt",
+    "section": "Part I Item 1, Note 2, Brex Acquisition",
+    "line_start": 3939,
+    "line_end": 3939
+   }
+  ]
+ },
+ {
+  "id": "cof-new-car-loans-q3",
+  "ticker": "COF",
+  "question": "How much did Capital One lend in new car loans in the third quarter of 2026?",
+  "type": "table",
+  "form": "10-Q",
+  "accession": "0000927628-26-000152",
+  "file": "data/filings/COF/COF_10-Q_2026-09-30.txt",
+  "section": "Part I Item 2, Consumer Banking Business Results",
+  "line_start": 1377,
+  "line_end": 1397,
+  "answer": "13,103 million dollars of auto loan originations, up 22% from $10,731 million.",
+  "answerable": true,
+  "status": "draft"
+ }
+]

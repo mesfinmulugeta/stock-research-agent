@@ -1,4 +1,4 @@
-"""Every question in evals/filing_questions.json must point at real text.
+"""Every question in evals/filing_questions*.json must point at real text.
 
 The answers were checked by hand. These tests catch a citation that no longer
 matches its file, not a wrong reading of the passage.
@@ -11,7 +11,11 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).parent.parent
-QUESTIONS = json.loads((ROOT / "evals" / "filing_questions.json").read_text())
+QUESTIONS = [
+    q
+    for name in ("filing_questions.json", "filing_questions_holdout.json")
+    for q in json.loads((ROOT / "evals" / name).read_text())
+]
 ANSWERABLE = [q for q in QUESTIONS if q["answerable"]]
 FIELDS = {
     "id", "ticker", "question", "type", "form", "accession", "file", "section",
