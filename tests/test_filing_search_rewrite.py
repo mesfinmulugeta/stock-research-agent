@@ -1,8 +1,18 @@
 """Adding filing terms to a question. Offline, and no search results here."""
 
+import json
+
 import pytest
 
-from filing_search.rewrite import _long_name, abbreviations, glossary, rewrite
+from filing_search.rewrite import (
+    _contains,
+    _long_name,
+    _words,
+    abbreviations,
+    glossary,
+    rewrite,
+)
+from filing_search.score import HOLDOUT
 
 
 @pytest.mark.parametrize(
@@ -68,3 +78,22 @@ def test_glossary_has_no_phrase_twice():
     phrases = [tuple(p) for found in glossary().values() for p in found]
     assert all(phrases)
     assert len(phrases) == len(set(phrases))
+
+
+def test_glossary_does_not_copy_the_holdout_questions():
+    """The first version did, which made rewriting look better than it is.
+
+    These are the only phrases they may share: common words for the thing meant.
+    """
+    common = {
+        "sell", "sold", "sold more", "new products", "factories", "machinery",
+        "unsold", "car loans", "lend",
+    }  # fmt: skip
+    asked = [_words(q["question"]) for q in json.loads(HOLDOUT.read_text())]
+    shared = {
+        tuple(phrase)
+        for phrases in glossary().values()
+        for phrase in phrases
+        if any(_contains(words, phrase) for words in asked)
+    }
+    assert shared == {tuple(_words(phrase)) for phrase in common}
