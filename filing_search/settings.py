@@ -27,7 +27,7 @@ INDEXES = CACHE / "indexes"
 SPLITTER = "structured"
 TOP_K = 5
 
-REWRITE = False
+REWRITE = True
 """Add filing terms to the question before searching the index."""
 
 RERANKERS = {
