@@ -66,7 +66,7 @@
 "delinquency rate; past due" = ["late payments", "behind on payments", "missed payments", "overdue"]
 "provision and allowance for credit losses" = ["set aside for bad loans", "loan loss reserve", "expected loan losses"]
 "loans held for investment; originations" = ["lend", "lent", "new loans", "loan book"]
-"deposits" = ["money customers keep", "customers' savings", "customer savings"]
+"deposits" = ["money customers keep", "customers' savings"]
 "uninsured deposits; FDIC insurance" = ["protected by the government", "if the bank fails", "not insured", "deposit insurance"]
 "common equity Tier 1 capital ratio" = ["capital cushion", "safety cushion", "core capital", "financial strength"]
 "liquidity reserves; liquidity coverage ratio" = ["cash buffer", "run on the bank", "ready cash"]
