@@ -115,7 +115,7 @@ def test_the_variant_without_labels_has_the_same_cuts():
 @pytest.mark.model
 def test_saved_tokenizer_is_the_models_own():
     index.embedding_model()  # Downloads the model if needed.
-    [original] = settings.MODEL_CACHE.glob("**/snapshots/*/tokenizer.json")
+    [original] = settings.MODEL_CACHE.glob("*bge-small*/snapshots/*/tokenizer.json")
     assert json.loads(original.read_text()) == json.loads(settings.TOKENIZER.read_text())
 
 

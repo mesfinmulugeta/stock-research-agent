@@ -1,6 +1,10 @@
-"""Scores the splitters on evals/filing_questions.json:
+"""Scores the search on two sets of questions, each on its own:
 
-    python -m filing_search.score [--save FILE]
+    python -m filing_search.score [--set original|holdout] [--save FILE]
+
+- original: evals/filing_questions.json. Its misses were analysed before question
+  rewriting and reranking were added, so gains on it are weaker evidence.
+- holdout: evals/filing_questions_holdout.json, written before both. It decides.
 
 What counts as a hit was fixed before any result was seen. A passage is a hit
 when it comes from the right filing and its own text, not the heading added in
@@ -19,18 +23,36 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
+import time
+from collections.abc import Callable
+from dataclasses import dataclass
 from pathlib import Path
 
 from . import index
 from .api import search_filings
 from .documents import tickers
 from .models import Passage, Result
-from .settings import MODEL, NAIVE_OVERLAP, NAIVE_WORDS, ROOT
+from .rerank import Reranker, cross_encoder
+from .rewrite import rewrite
+from .settings import (
+    MODEL,
+    NAIVE_OVERLAP,
+    NAIVE_WORDS,
+    RERANK_CANDIDATES,
+    RERANK_OVERLAP,
+    RERANKERS,
+    ROOT,
+)
 
 QUESTIONS = ROOT / "evals" / "filing_questions.json"
+HOLDOUT = ROOT / "evals" / "filing_questions_holdout.json"
+SETS = {"original": QUESTIONS, "holdout": HOLDOUT}
 CUTOFFS = (1, 3, 5)
 DEPTH = 50
-"""How far down to look for a missed answer, to tell a near miss from a far one."""
+"""Ranks are compared down to here. A reranker sees no more than this either."""
+REACH = (20, 50, 100)
+"""How often the answer is this high before reranking: the most it can rescue."""
 SENTENCE_WORDS = 10
 
 
@@ -90,17 +112,98 @@ def rank(results: list[Result], question: dict, test) -> int | None:
     return next(ranks, None)
 
 
-def score(splitter: str, questions: list[dict], *, only_10k: bool = False) -> list[dict]:
+# --- What is compared --------------------------------------------------------
+
+
+class Remembering:
+    """A reranker that scores each question and passage once.
+
+    The same pairs come up in several variants. Scores don't depend on the other
+    passages, so this changes the time and nothing else.
+    """
+
+    def __init__(self, name: str) -> None:
+        self._model = cross_encoder(RERANKERS[name])
+        self._known: dict[tuple[str, str], float] = {}
+
+    def scores(self, question: str, passages: list[Passage]) -> list[float]:
+        keys = [(question, p.embedded_text) for p in passages]
+        new = {k: p for k, p in zip(keys, passages) if k not in self._known}
+        scores = self._model.scores(question, list(new.values()))
+        self._known.update(zip(new, scores))
+        return [self._known[k] for k in keys]
+
+
+class ReadingAddedTerms:
+    """Side note: a reranker that reads the question with the added terms."""
+
+    def __init__(self, reranker: Reranker) -> None:
+        self._reranker = reranker
+
+    def scores(self, question: str, passages: list[Passage]) -> list[float]:
+        expanded = rewrite(question, passages[0].source.ticker)
+        return self._reranker.scores(expanded, passages)
+
+
+@dataclass(frozen=True)
+class Variant:
+    name: str
+    splitter: str
+    rewrite: bool = False
+    reranker: str | None = None
+    reads_added_terms: bool = False
+
+    @property
+    def baseline(self) -> str:
+        return self.splitter
+
+
+VARIANTS = [
+    *(
+        Variant(f"{splitter}{label}", splitter, rewriting, reranker)
+        for splitter in ("structured", "naive")
+        for label, rewriting, reranker in (
+            ("", False, None),
+            (" + rewrite", True, None),
+            (" + small", False, "small"),
+            (" + large", False, "large"),
+            (" + rewrite + small", True, "small"),
+            (" + rewrite + large", True, "large"),
+        )
+    ),
+    Variant("structured-no-label", "structured-no-label"),
+    Variant("structured + rewrite + small*", "structured", True, "small", True),
+    Variant("structured + rewrite + large*", "structured", True, "large", True),
+]
+
+
+def score(
+    variant: Variant,
+    questions: list[dict],
+    rerankers: dict[str, Reranker],
+    *,
+    only_10k: bool = False,
+) -> list[dict]:
     """One row per question."""
+    reranker = rerankers[variant.reranker] if variant.reranker else None
+    if variant.reads_added_terms:
+        reranker = ReadingAddedTerms(reranker)
     rows = []
     for q in questions:
         results = search_filings(
-            q["ticker"], q["question"], DEPTH, only_10k=only_10k, splitter=splitter
+            q["ticker"],
+            q["question"],
+            RERANK_CANDIDATES if reranker else max(REACH),
+            only_10k=only_10k,
+            splitter=variant.splitter,
+            rewrite=variant.rewrite,
+            reranker=reranker,
         )
         row = {
             "id": q["id"],
             "type": q["type"],
             "form": q["form"],
+            "searched": results[0].searched,
             "top_score": round(results[0].score, 3),
             "top_5": [
                 {"citation": r.passage.citation, "score": round(r.score, 3)}
@@ -114,76 +217,174 @@ def score(splitter: str, questions: list[dict], *, only_10k: bool = False) -> li
     return rows
 
 
+def seconds_per_search(variant: Variant, questions: list[dict]) -> float:
+    """Measured on one question per company, with everything already loaded."""
+    sample = list({q["ticker"]: q for q in questions}.values())
+
+    def search_all() -> None:
+        for q in sample:
+            search_filings(
+                q["ticker"],
+                q["question"],
+                splitter=variant.splitter,
+                rewrite=variant.rewrite,
+                reranker=variant.reranker,
+            )
+
+    if not variant.reranker:  # Loads the indexes. Later variants find them ready.
+        search_all()
+    start = time.perf_counter()
+    search_all()
+    return (time.perf_counter() - start) / len(sample)
+
+
+# --- Reporting ---------------------------------------------------------------
+
+
 def hits(rows: list[dict], cutoff: int, key: str = "rank") -> int:
     return sum(r[key] is not None and r[key] <= cutoff for r in rows)
 
 
-def _summary(title: str, rows: list[dict]) -> str:
+def within_depth(row: dict) -> int | None:
+    return row["rank"] if row["rank"] and row["rank"] <= DEPTH else None
+
+
+def moved(rows: list[dict], before: list[dict]) -> tuple[list[str], list[str]]:
+    """Which answers rank higher than before, and which lower or not at all."""
+    better, worse = [], []
+    for old, new in zip(before, rows):
+        was, now = within_depth(old), within_depth(new)
+        if (now or DEPTH + 1) != (was or DEPTH + 1):
+            group = better if (now or DEPTH + 1) < (was or DEPTH + 1) else worse
+            group.append(f"{new['id']} {was or '–'}→{now or '–'}")
+    return better, worse
+
+
+def table(header: list[str], rows: list[list]) -> str:
+    lines = [header, ["---"] * len(header), *rows]
+    return "\n".join(f"| {' | '.join(map(str, line))} |" for line in lines)
+
+
+def _summary(name: str, rows: list[dict]) -> list[str]:
     text = [r for r in rows if r["type"] == "text"]
-    table = [r for r in rows if r["type"] == "table"]
-    cells = [
+    tables = [r for r in rows if r["type"] == "table"]
+    return [
+        name,
         *(f"{hits(rows, k)}/{len(rows)}" for k in CUTOFFS),
         f"{hits(text, 5)}/{len(text)}",
-        f"{hits(table, 5)}/{len(table)}",
+        f"{hits(tables, 5)}/{len(tables)}",
         f"{hits(rows, 5, 'touch_rank')}/{len(rows)}",
     ]
-    return " | ".join([f"| {title}", *cells]) + " |"
+
+
+def report(title: str, results: dict) -> str:
+    full, annual, none = (
+        results[k] for k in ("all_filings", "only_10k", "unanswerable")
+    )
+    head = ["Top 1", "Top 3", "**Top 5**", "Text, top 5", "Tables, top 5", "Touches, top 5"]
+    parts = [
+        f"## {title}: all filings",
+        table(["Variant", *head], [_summary(n, rows) for n, rows in full.items()]),
+        f"## {title}: 10-K questions, 10-Ks only",
+        table(["Variant", *head], [_summary(n, rows) for n, rows in annual.items()]),
+        f"## {title}: how high the answer is before reranking",
+        table(
+            ["Variant", *(f"Top {k}" for k in REACH)],
+            [
+                [v.name, *(f"{hits(full[v.name], k)}/{len(full[v.name])}" for k in REACH)]
+                for v in VARIANTS
+                if not v.reranker and v.name in full
+            ],
+        ),
+        f"## {title}: rank of the first hit (– means not in the top {DEPTH})",
+    ]
+    shown = [v.name for v in VARIANTS if v.splitter == "structured" and not v.reads_added_terms]
+    shown.insert(0, "naive")
+    rows = [
+        [row["id"], row["type"], *(within_depth(full[n][i]) or "–" for n in shown)]
+        for i, row in enumerate(full[shown[0]])
+    ]
+    parts.append(table(["Question", "Type", *shown], rows))
+    parts.append(f"## {title}: answers that moved")
+    changes = []
+    for v in VARIANTS:
+        if v.name != v.baseline:
+            better, worse = moved(full[v.name], full[v.baseline])
+            changes.append([v.name, len(better), len(worse), ", ".join(worse) or "none"])
+    parts.append(table(["Variant", "Better", "Worse", "Which got worse"], changes))
+    if any(none.values()):
+        parts.append(f"## {title}: top score with and without an answer in the filings")
+        scores = [
+            [
+                name,
+                f"{min(r['top_score'] for r in full[name]):.2f}"
+                f" to {max(r['top_score'] for r in full[name]):.2f}",
+                *(f"{r['top_score']:.2f}" for r in rows),
+            ]
+            for name, rows in none.items()
+        ]
+        ids = [r["id"] for r in next(iter(none.values()))]
+        parts.append(table(["Variant", "13 answerable", *ids], scores))
+    return "\n\n".join(parts)
+
+
+def run(questions: list[dict], rerankers: dict[str, Reranker], note: Callable) -> dict:
+    groups = {
+        "all_filings": ([q for q in questions if q["answerable"]], False),
+        "only_10k": ([q for q in questions if q["answerable"] and q["form"] == "10-K"], True),
+        "unanswerable": ([q for q in questions if not q["answerable"]], False),
+    }
+    results = {}
+    for group, (selected, only_10k) in groups.items():
+        results[group] = {}
+        for v in VARIANTS:
+            results[group][v.name] = score(v, selected, rerankers, only_10k=only_10k)
+            note(f"{group}: {v.name}")
+    return results
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="python -m filing_search.score")
+    parser.add_argument("--set", choices=SETS, help="score only this set")
     parser.add_argument("--save", type=Path, help="also write every detail as JSON")
-    save = parser.parse_args().save
+    args = parser.parse_args()
 
-    questions = json.loads(QUESTIONS.read_text())
-    answerable = [q for q in questions if q["answerable"]]
-    annual = [q for q in answerable if q["form"] == "10-K"]
-    unanswerable = [q for q in questions if not q["answerable"]]
-    full = {s: score(s, answerable) for s in index.SPLITTERS}
-    limited = {s: score(s, annual, only_10k=True) for s in index.SPLITTERS}
-    none = {s: score(s, unanswerable) for s in index.SPLITTERS}
+    start = time.monotonic()
 
-    head = "Top 1 | Top 3 | **Top 5** | Text, top 5 | Tables, top 5 | Touches, top 5 |"
-    for title, group in (
-        ("All filings", full),
-        ("10-K questions, 10-Ks only", limited),
-    ):
-        print(f"\n| {title} | {head}\n|{'---|' * 7}")
-        for splitter, rows in group.items():
-            print(_summary(splitter, rows))
+    def note(text: str) -> None:
+        print(f"{time.monotonic() - start:5.0f} s  {text}", file=sys.stderr, flush=True)
 
-    names = " | ".join(index.SPLITTERS)
-    print(f"\nRank of the first hit (– means not in the top {DEPTH}); 10-K-only in brackets")
-    print(f"\n| Question | Type | {names} |\n|{'---|' * (2 + len(full))}")
-    for i, q in enumerate(answerable):
-        cells = []
-        for s in index.SPLITTERS:
-            alone = [r["rank"] or "–" for r in limited[s] if r["id"] == q["id"]]
-            cells.append(f"{full[s][i]['rank'] or '–'}" + "".join(f" ({r})" for r in alone))
-        print(f"| {q['id']} | {q['type']} | {' | '.join(cells)} |")
+    original = json.loads(QUESTIONS.read_text())
+    seconds = {
+        v.name: round(seconds_per_search(v, original), 2)
+        for v in VARIANTS
+        if v.splitter == "structured" and not v.reads_added_terms
+    }
+    note("timing")
+    rerankers = {name: Remembering(name) for name in RERANKERS}
+    chosen = [args.set] if args.set else list(SETS)
+    results = {}
+    for name in chosen:
+        results[name] = run(json.loads(SETS[name].read_text()), rerankers, note)
+        print(report(name.capitalize(), results[name]), end="\n\n")
+    print("## Seconds per search\n")
+    print(table(["Variant", "Seconds"], [[n, f"{s:.2f}"] for n, s in seconds.items()]))
+    print("\n\\* The reranker reads the added terms too. A side note, not a candidate.")
 
-    print(f"\nTop score where the filings have no answer\n\n| Question | {names} |")
-    print("|---" * (1 + len(none)) + "|")
-    for i, q in enumerate(unanswerable):
-        cells = [f"{rows[i]['top_score']:.3f}" for rows in none.values()]
-        print(f"| {q['id']} | {' | '.join(cells)} |")
-
-    if save:
+    if args.save:
         settings = {
             "model": MODEL,
             "naive_words": NAIVE_WORDS,
             "naive_overlap": NAIVE_OVERLAP,
+            "rerankers": RERANKERS,
+            "rerank_candidates": RERANK_CANDIDATES,
+            "rerank_overlap": RERANK_OVERLAP,
             "passages": {
                 s: {t: len(index.passages(t, s)) for t in tickers()} for s in index.SPLITTERS
             },
         }
-        record = {
-            "settings": settings,
-            "all_filings": full,
-            "only_10k": limited,
-            "unanswerable": none,
-        }
-        save.write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n")
+        record = {"settings": settings, "seconds_per_search": seconds, **results}
+        args.save.write_text(json.dumps(record, indent=1, ensure_ascii=False) + "\n")
 
 
 if __name__ == "__main__":

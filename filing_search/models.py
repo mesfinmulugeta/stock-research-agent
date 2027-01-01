@@ -82,5 +82,7 @@ class Result(_Record):
 
     passage: Passage
     score: float
-    """Cosine similarity to the question. It ranks passages; it isn't the
-    chance that one holds the answer."""
+    """Similarity to the question, or the reranker's score, which has another
+    scale. It ranks passages; it isn't the chance that one holds the answer."""
+    searched: str
+    """What the index was searched for: the question, with any terms added."""

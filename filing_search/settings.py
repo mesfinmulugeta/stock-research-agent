@@ -26,3 +26,17 @@ INDEXES = CACHE / "indexes"
 
 SPLITTER = "structured"
 TOP_K = 5
+
+REWRITE = False
+"""Add filing terms to the question before searching the index."""
+
+RERANKERS = {
+    "small": "Xenova/ms-marco-MiniLM-L-6-v2",
+    "large": "BAAI/bge-reranker-v2-m3-int8",
+}
+RERANKER: str | None = None
+"""Which of these rereads the results, or None for no reranking."""
+RERANK_CANDIDATES = 50
+"""How many passages it rereads. One ranked lower than this can't be rescued."""
+RERANK_OVERLAP = 0.25
+"""Shared between the parts of a passage too long for the reranker."""

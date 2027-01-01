@@ -7,7 +7,7 @@ import argparse
 
 from . import index
 from .api import search_filings
-from .settings import SPLITTER, TOP_K
+from .settings import RERANKER, RERANKERS, REWRITE, SPLITTER, TOP_K
 
 
 def main() -> None:
@@ -17,6 +17,18 @@ def main() -> None:
     parser.add_argument("--top-k", type=int, default=TOP_K)
     parser.add_argument("--only-10k", action="store_true")
     parser.add_argument("--splitter", choices=index.SPLITTERS, default=SPLITTER)
+    parser.add_argument(
+        "--rewrite",
+        action=argparse.BooleanOptionalAction,
+        default=REWRITE,
+        help="add filing terms to the question",
+    )
+    parser.add_argument(
+        "--reranker",
+        choices=[*RERANKERS, "none"],
+        default=RERANKER or "none",
+        help="second model that reorders the results",
+    )
     args = parser.parse_args()
     results = search_filings(
         args.ticker,
@@ -24,7 +36,10 @@ def main() -> None:
         args.top_k,
         only_10k=args.only_10k,
         splitter=args.splitter,
+        rewrite=args.rewrite,
+        reranker=None if args.reranker == "none" else args.reranker,
     )
+    print(f"Searched for: {results[0].searched}")
     for result in results:
         p = result.passage
         print(f"\n{result.score:.3f}  {p.citation}  {p.source.file}")
