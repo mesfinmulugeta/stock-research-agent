@@ -1,13 +1,90 @@
 # Filing search: what helps it find more?
 
-Two rounds of scoring, with `python -m filing_search.score`. This first part
-covers question rewriting and reranking (2027-01-01). The
-[first round](#first-round-how-to-split-the-filings) compared ways of splitting
+Three rounds of scoring, with `python -m filing_search.score`. The
+[latest](#the-owners-questions) uses the project owner's own 8 questions, the
+[second](#rewriting-and-reranking) added question rewriting and reranking (both
+2027-01-01), and the [first round](#first-round-how-to-split-the-filings) compared ways of splitting
 the filings (2026-12-31).
 
 **Short answer:** both steps help a little, and search is still not reliable.
 With rewriting on, 8 of 20 new questions have their answer in the top 5, up from
-6. Rewriting is now on by default. Reranking is there to try, but off.
+6. On the owner's 7 answerable questions, rewriting changed nothing, and the
+large reranker found 6 instead of 3. Rewriting is on by default and reranking is
+off. Over all 40 questions the large reranker now looks worth its 5 seconds.
+
+## The owner's questions
+
+Eight questions from the project owner, whom I had asked not to look at the
+glossary. I had no part in them, so this is the fairest test so far. The answers came from reading the filings and were committed before any
+search. No setting was changed because of them. They are in
+`evals/filing_questions_mes.json`.
+
+Some questions have two or three parts. A full hit means the top 5 together hold
+every part. One question has no answer in the filings, so 7 are scored.
+
+| All filings, top 5 | Full | At least one part | Full, 10-K questions on 10-Ks only |
+|---|---|---|---|
+| structured | 3/7 | 3/7 | 4/5 |
+| structured + rewrite (default) | 3/7 | 3/7 | 4/5 |
+| structured + small | 4/7 | 5/7 | 4/5 |
+| structured + large | 6/7 | 6/7 | 5/5 |
+| structured + rewrite + small | 4/7 | 5/7 | 4/5 |
+| structured + rewrite + large | 6/7 | 6/7 | 5/5 |
+| naive | 5/7 | 6/7 | 4/5 |
+| naive + large | 6/7 | 6/7 | 5/5 |
+
+Rank at which the last part turns up:
+
+| Question | naive | default | + small | + large | Why the default missed |
+|---|---|---|---|---|---|
+| Apple: what drove Services | 1 | 2 | 4 | 1 | |
+| Apple: Greater China sales | 1 | 12 | 8 | 3 | Short paragraphs on each region rank above the tables. Rank 1 says sales rose, without the figure |
+| Micron: planned spending | 1 | 1 | 2 | 1 | |
+| Micron: inventory and its parts | 50 | 7 | 9 | 1 | The release's yearly highlights and general Micron text rank above the note |
+| Nvidia: direct customers over 10% | 4 | 2 | 5 | 1 | |
+| Nvidia: margin and the Rubin ramp | 20 | 7 | 2 | 3 | Five of the six passages above it come from the earnings release, and one from the April 10-Q. The sentence sits in a passage on the whole quarter |
+| Capital One: rate paid on deposits | 5 | 15 | 10 | 6 | Summaries of the quarter rank first. With large, it is one place short: ranks 2 and 3 say the rates paid on deposits fell, without the figure |
+
+**Rewriting changed nothing.** It added no terms to any of these questions,
+because they already use the filings' words. It only helps when a question
+doesn't.
+
+**Naive beat structured** before reranking, 5 to 3. One likely reason is that its larger
+passages hold a table together with the text around it. With the large reranker they tie at 6.
+
+**What the filings don't say:**
+
+- Capital One's realized synergies: no amount, neither realized nor planned.
+- The share of Micron's spending tied to the CHIPS Act, and a figure for the full year.
+- How much advertising and cloud services each added at Apple.
+
+For the synergies question, the search returned five passages that describe the
+Discover deal. Their best similarity (0.75) was below every answerable question's
+(0.78 or more), but the large reranker's score was not, and in the first set a
+question without an answer had the highest similarity of all.
+
+**`edgar_facts` on the same figures:** it returns Micron's total inventory for
+both years correctly. It doesn't cover the rest: sales by region, the parts of
+inventory, customer shares, planned spending, and the quarterly rate paid on
+deposits.
+
+### All three sets together
+
+| Top 5 | Original (13) | New (20) | Owner's (7) | All (40) |
+|---|---|---|---|---|
+| structured | 5 | 6 | 3 | 14 |
+| structured + rewrite (default) | 6 | 8 | 3 | 17 |
+| structured + small | 6 | 8 | 4 | 18 |
+| structured + large | 8 | 8 | 6 | 22 |
+| structured + rewrite + large | 8 | 8 | 6 | 22 |
+| naive | 4 | 5 | 5 | 14 |
+| naive + rewrite | 5 | 7 | 5 | 17 |
+| naive + large | 5 | 8 | 6 | 19 |
+
+Against the default, adding the large reranker brings 10 answers into the top 5
+and drops 5. It did as well as the default or better on every set. That is a
+reason to turn it on for the agent, where 5 seconds matters little. It still
+misses 18 of 40, and 7 of the owner's questions are too few to settle it alone.
 
 ## Rewriting and reranking
 
@@ -112,7 +189,7 @@ segments and charge-off rates, keyword search is the next thing to try.
 
 ## What to do next
 
-1. **Check the 20 new questions**, and add some that I haven't seen.
+1. **Decide on the large reranker** as the default. **Check the 20 new questions**, which are still drafts.
 2. **Add keyword search beside the embeddings.** It could catch exact terms in tables.
 3. **Limit a search to one filing or period** when the question names one.
 4. **Let the agent search again in other words** when the first results don't answer the question.

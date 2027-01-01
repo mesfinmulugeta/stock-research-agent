@@ -53,6 +53,7 @@ filing_search/               finds passages in the filings for a question
 filing_search/glossary.toml  finance terms added to a question before searching
 evals/filing_questions.json  15 test questions for filing_search, with answers
 evals/filing_questions_holdout.json  20 more, drafts, used to choose the defaults
+evals/filing_questions_mes.json  the project owner's own 8 questions
 notes/filing-search.md       how well each kind of search did, and why it missed
 tests/                       tests for edgar_facts, filing_search and the scripts
 scripts/fetch.sh             fetches the 10-K and data pack for one ticker
@@ -178,7 +179,7 @@ python -m filing_search COF "How much did it write off?" --reranker small
 ```
 
 ```bash
-python -m filing_search.score   # score every kind of search, about 15 minutes
+python -m filing_search.score   # score every kind of search, about 20 minutes
 pytest -m model                 # tests that need the real models
 ```
 

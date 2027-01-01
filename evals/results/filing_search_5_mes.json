@@ -1,0 +1,6784 @@
+{
+ "settings": {
+  "model": "BAAI/bge-small-en-v1.5",
+  "naive_words": 300,
+  "naive_overlap": 50,
+  "rerankers": {
+   "small": "Xenova/ms-marco-MiniLM-L-6-v2",
+   "large": "BAAI/bge-reranker-v2-m3-int8"
+  },
+  "rerank_candidates": 50,
+  "rerank_overlap": 0.25,
+  "passages": {
+   "naive": {
+    "AAPL": 155,
+    "COF": 1404,
+    "MU": 244,
+    "NVDA": 570
+   },
+   "structured": {
+    "AAPL": 294,
+    "COF": 2029,
+    "MU": 352,
+    "NVDA": 872
+   },
+   "structured-no-label": {
+    "AAPL": 294,
+    "COF": 2029,
+    "MU": 352,
+    "NVDA": 872
+   }
+  }
+ },
+ "seconds_per_search": {
+  "structured": 0.01,
+  "structured + rewrite": 0.01,
+  "structured + small": 0.42,
+  "structured + large": 4.95,
+  "structured + rewrite + small": 0.4,
+  "structured + rewrite + large": 4.62
+ },
+ "mes": {
+  "all_filings": {
+   "structured": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.778,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.778
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 0.775
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.896-898]",
+       "score": 0.757
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.871-888]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.735
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.779,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 0.779
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 0.743
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 0.722
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.721
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.861-863]",
+       "score": 0.706
+      }
+     ],
+     "rank": 12,
+     "touch_rank": 12,
+     "part_ranks": {
+      "fiscal 2026": 12,
+      "fiscal 2025": 7
+     },
+     "partial_rank": 7
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.827,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.827
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.781
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 0.767
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 0.765
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.758
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.803,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.803
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.797
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.779
+      },
+      {
+       "citation": "[release 2026-09-03, l.13-19]",
+       "score": 0.775
+      }
+     ],
+     "rank": 7,
+     "touch_rank": 7,
+     "part_ranks": {
+      "total, both years": 7,
+      "finished goods": 7,
+      "work in process": 7
+     },
+     "partial_rank": 7
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.841,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 0.841
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 0.831
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1169]",
+       "score": 0.818
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.1395-1403]",
+       "score": 0.814
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+       "score": 0.809
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "part_ranks": {
+      "fiscal 2026": 2,
+      "fiscal 2025": 2
+     },
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 0.817,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.167]",
+       "score": 0.817
+      },
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 0.8
+      },
+      {
+       "citation": "[release 2026-10-25, l.485-495]",
+       "score": 0.797
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 0.788
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1365-1375]",
+       "score": 0.787
+      }
+     ],
+     "rank": 7,
+     "touch_rank": 7,
+     "partial_rank": 7
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 0.777,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-30, l.13-23]",
+       "score": 0.777
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 0.748
+      },
+      {
+       "citation": "[release 2026-09-30, l.113-115]",
+       "score": 0.728
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.875-879]",
+       "score": 0.728
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.991-993]",
+       "score": 0.724
+      }
+     ],
+     "rank": 15,
+     "touch_rank": 15,
+     "part_ranks": {
+      "Q3 2026": 9,
+      "Q3 2025": 15
+     },
+     "partial_rank": 9
+    }
+   ],
+   "structured + rewrite": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.778,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.778
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 0.775
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.896-898]",
+       "score": 0.757
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.871-888]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.735
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.779,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 0.779
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 0.743
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 0.722
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.721
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.861-863]",
+       "score": 0.706
+      }
+     ],
+     "rank": 12,
+     "touch_rank": 12,
+     "part_ranks": {
+      "fiscal 2026": 12,
+      "fiscal 2025": 7
+     },
+     "partial_rank": 7
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.827,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.827
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.781
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 0.767
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 0.765
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.758
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.803,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.803
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.797
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.779
+      },
+      {
+       "citation": "[release 2026-09-03, l.13-19]",
+       "score": 0.775
+      }
+     ],
+     "rank": 7,
+     "touch_rank": 7,
+     "part_ranks": {
+      "total, both years": 7,
+      "finished goods": 7,
+      "work in process": 7
+     },
+     "partial_rank": 7
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.841,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 0.841
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 0.831
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1169]",
+       "score": 0.818
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.1395-1403]",
+       "score": 0.814
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+       "score": 0.809
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "part_ranks": {
+      "fiscal 2026": 2,
+      "fiscal 2025": 2
+     },
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 0.817,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.167]",
+       "score": 0.817
+      },
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 0.8
+      },
+      {
+       "citation": "[release 2026-10-25, l.485-495]",
+       "score": 0.797
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 0.788
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1365-1375]",
+       "score": 0.787
+      }
+     ],
+     "rank": 7,
+     "touch_rank": 7,
+     "partial_rank": 7
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 0.777,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-30, l.13-23]",
+       "score": 0.777
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 0.748
+      },
+      {
+       "citation": "[release 2026-09-30, l.113-115]",
+       "score": 0.728
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.875-879]",
+       "score": 0.728
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.991-993]",
+       "score": 0.724
+      }
+     ],
+     "rank": 15,
+     "touch_rank": 15,
+     "part_ranks": {
+      "Q3 2026": 9,
+      "Q3 2025": 15
+     },
+     "partial_rank": 9
+    }
+   ],
+   "structured + small": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.425,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 4.425
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 4.233
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 4.224
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 2.888
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 2.804
+      }
+     ],
+     "rank": 4,
+     "touch_rank": 4,
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 5.404,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 5.404
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 4.18
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.305
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": 0.21
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1531-1552]",
+       "score": 0.02
+      }
+     ],
+     "rank": 8,
+     "touch_rank": 8,
+     "part_ranks": {
+      "fiscal 2026": 4,
+      "fiscal 2025": 8
+     },
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.753,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 3.753
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 1.909
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.471
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 1.13
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.814
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.179,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 4.179
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 3.901
+      },
+      {
+       "citation": "[release 2026-09-03, l.129-141]",
+       "score": 1.294
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 1.112
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.839
+      }
+     ],
+     "rank": 9,
+     "touch_rank": 9,
+     "part_ranks": {
+      "total, both years": 9,
+      "finished goods": 9,
+      "work in process": 9
+     },
+     "partial_rank": 9
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.453,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 6.453
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1169]",
+       "score": 6.134
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1731-1741]",
+       "score": 6.098
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1603-1613]",
+       "score": 5.965
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 5.958
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "fiscal 2026": 5,
+      "fiscal 2025": 5
+     },
+     "partial_rank": 5
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 2.987,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 2.987
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1637-1649]",
+       "score": 2.596
+      },
+      {
+       "citation": "[release 2026-10-25, l.67-89]",
+       "score": 2.556
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 2.382
+      },
+      {
+       "citation": "[release 2026-10-25, l.167]",
+       "score": 1.978
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 3.573,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.789-797]",
+       "score": 3.573
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 3.125
+      },
+      {
+       "citation": "[release 2026-09-30, l.113-115]",
+       "score": 2.883
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.675-695]",
+       "score": 2.848
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.773-783]",
+       "score": 2.695
+      }
+     ],
+     "rank": 10,
+     "touch_rank": 10,
+     "part_ranks": {
+      "Q3 2026": 10,
+      "Q3 2025": 10
+     },
+     "partial_rank": 10
+    }
+   ],
+   "structured + large": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 1.513,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 1.513
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 1.373
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 0.92
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.884
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 0.802
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 2.829,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.829
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 2.241
+      },
+      {
+       "citation": "[release 2026-09-26, l.101-133]",
+       "score": 1.166
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 0.544
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.831-847]",
+       "score": 0.24
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.642,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.642
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 1.791
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2895-2899]",
+       "score": 1.431
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": 1.233
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.274,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 4.274
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.596
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.487
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 0.419
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.567,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 6.567
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1603-1613]",
+       "score": 5.665
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 5.058
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1731-1741]",
+       "score": 5.054
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 5.01
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 1.484,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.67-89]",
+       "score": 1.484
+      },
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 1.476
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1637-1649]",
+       "score": 1.055
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1365-1375]",
+       "score": 0.552
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 0.509
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 2.627,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.1427-1443]",
+       "score": 2.627
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.789-797]",
+       "score": 2.337
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 2.23
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.675-695]",
+       "score": 1.861
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.1401-1415]",
+       "score": 1.594
+      }
+     ],
+     "rank": 6,
+     "touch_rank": 6,
+     "part_ranks": {
+      "Q3 2026": 6,
+      "Q3 2025": 6
+     },
+     "partial_rank": 6
+    }
+   ],
+   "structured + rewrite + small": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.425,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 4.425
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 4.233
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 4.224
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 2.888
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 2.804
+      }
+     ],
+     "rank": 4,
+     "touch_rank": 4,
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 5.404,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 5.404
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 4.18
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.305
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": 0.21
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1531-1552]",
+       "score": 0.02
+      }
+     ],
+     "rank": 8,
+     "touch_rank": 8,
+     "part_ranks": {
+      "fiscal 2026": 4,
+      "fiscal 2025": 8
+     },
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.753,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 3.753
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 1.909
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.471
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 1.13
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.814
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.179,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 4.179
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 3.901
+      },
+      {
+       "citation": "[release 2026-09-03, l.129-141]",
+       "score": 1.294
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 1.112
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.839
+      }
+     ],
+     "rank": 9,
+     "touch_rank": 9,
+     "part_ranks": {
+      "total, both years": 9,
+      "finished goods": 9,
+      "work in process": 9
+     },
+     "partial_rank": 9
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.453,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 6.453
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1169]",
+       "score": 6.134
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1731-1741]",
+       "score": 6.098
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1603-1613]",
+       "score": 5.965
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 5.958
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "fiscal 2026": 5,
+      "fiscal 2025": 5
+     },
+     "partial_rank": 5
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 2.987,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 2.987
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1637-1649]",
+       "score": 2.596
+      },
+      {
+       "citation": "[release 2026-10-25, l.67-89]",
+       "score": 2.556
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 2.382
+      },
+      {
+       "citation": "[release 2026-10-25, l.167]",
+       "score": 1.978
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 3.573,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.789-797]",
+       "score": 3.573
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 3.125
+      },
+      {
+       "citation": "[release 2026-09-30, l.113-115]",
+       "score": 2.883
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.675-695]",
+       "score": 2.848
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.773-783]",
+       "score": 2.695
+      }
+     ],
+     "rank": 10,
+     "touch_rank": 10,
+     "part_ranks": {
+      "Q3 2026": 10,
+      "Q3 2025": 10
+     },
+     "partial_rank": 10
+    }
+   ],
+   "structured + rewrite + large": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 1.513,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 1.513
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 1.373
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 0.92
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.884
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 0.802
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 2.829,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.829
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 2.241
+      },
+      {
+       "citation": "[release 2026-09-26, l.101-133]",
+       "score": 1.166
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 0.544
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.831-847]",
+       "score": 0.24
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.642,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.642
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 1.791
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2895-2899]",
+       "score": 1.431
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": 1.233
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.274,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 4.274
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.596
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.487
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 0.419
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.567,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 6.567
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1603-1613]",
+       "score": 5.665
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 5.058
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1731-1741]",
+       "score": 5.054
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 5.01
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 1.484,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.67-89]",
+       "score": 1.484
+      },
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 1.476
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1637-1649]",
+       "score": 1.055
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1365-1375]",
+       "score": 0.552
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 0.509
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 2.627,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.1427-1443]",
+       "score": 2.627
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.789-797]",
+       "score": 2.337
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 2.23
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.675-695]",
+       "score": 1.861
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.1401-1415]",
+       "score": 1.594
+      }
+     ],
+     "rank": 6,
+     "touch_rank": 6,
+     "part_ranks": {
+      "Q3 2026": 6,
+      "Q3 2025": 6
+     },
+     "partial_rank": 6
+    }
+   ],
+   "naive": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.811,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 0.811
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 0.768
+      },
+      {
+       "citation": "[10-K FY2026, Item 6, l.773-823]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 0.736
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 0.698
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.776,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 0.776
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 0.76
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 0.746
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 0.74
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1933-2003]",
+       "score": 0.736
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.787,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 0.767
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.761
+      },
+      {
+       "citation": "[release 2026-09-03, l.105-155]",
+       "score": 0.751
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 0.742
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.79,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.273-291]",
+       "score": 0.79
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 0.778
+      },
+      {
+       "citation": "[release 2026-09-03, l.1-49]",
+       "score": 0.771
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+       "score": 0.746
+      }
+     ],
+     "rank": 50,
+     "touch_rank": 50,
+     "part_ranks": {
+      "total, both years": 3,
+      "finished goods": 50,
+      "work in process": 50
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.831,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1201]",
+       "score": 0.831
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.1401-1423]",
+       "score": 0.815
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.785-827]",
+       "score": 0.811
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 0.809
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1719-1733]",
+       "score": 0.804
+      }
+     ],
+     "rank": 4,
+     "touch_rank": 4,
+     "part_ranks": {
+      "fiscal 2026": 4,
+      "fiscal 2025": 4
+     },
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 0.808,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-25]",
+       "score": 0.808
+      },
+      {
+       "citation": "[release 2026-10-25, l.51-81]",
+       "score": 0.796
+      },
+      {
+       "citation": "[release 2026-10-25, l.135-149]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1431-1443]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1220-1236]",
+       "score": 0.779
+      }
+     ],
+     "rank": 20,
+     "touch_rank": 20,
+     "partial_rank": 20
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 0.779,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.781-805]",
+       "score": 0.779
+      },
+      {
+       "citation": "[release 2026-09-30, l.87-111]",
+       "score": 0.768
+      },
+      {
+       "citation": "[10-K FY2025, Item 7, l.3178-3227]",
+       "score": 0.764
+      },
+      {
+       "citation": "[release 2026-09-30, l.1-49]",
+       "score": 0.762
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.2613-2649]",
+       "score": 0.757
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "Q3 2026": 2,
+      "Q3 2025": 5
+     },
+     "partial_rank": 2
+    }
+   ],
+   "naive + rewrite": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.811,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 0.811
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 0.768
+      },
+      {
+       "citation": "[10-K FY2026, Item 6, l.773-823]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 0.736
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 0.698
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.776,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 0.776
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 0.76
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 0.746
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 0.74
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1933-2003]",
+       "score": 0.736
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.787,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 0.767
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.761
+      },
+      {
+       "citation": "[release 2026-09-03, l.105-155]",
+       "score": 0.751
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 0.742
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.79,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.273-291]",
+       "score": 0.79
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 0.778
+      },
+      {
+       "citation": "[release 2026-09-03, l.1-49]",
+       "score": 0.771
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+       "score": 0.746
+      }
+     ],
+     "rank": 50,
+     "touch_rank": 50,
+     "part_ranks": {
+      "total, both years": 3,
+      "finished goods": 50,
+      "work in process": 50
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.831,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1201]",
+       "score": 0.831
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.1401-1423]",
+       "score": 0.815
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.785-827]",
+       "score": 0.811
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 0.809
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1719-1733]",
+       "score": 0.804
+      }
+     ],
+     "rank": 4,
+     "touch_rank": 4,
+     "part_ranks": {
+      "fiscal 2026": 4,
+      "fiscal 2025": 4
+     },
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 0.808,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-25]",
+       "score": 0.808
+      },
+      {
+       "citation": "[release 2026-10-25, l.51-81]",
+       "score": 0.796
+      },
+      {
+       "citation": "[release 2026-10-25, l.135-149]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1431-1443]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1220-1236]",
+       "score": 0.779
+      }
+     ],
+     "rank": 20,
+     "touch_rank": 20,
+     "partial_rank": 20
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 0.779,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.781-805]",
+       "score": 0.779
+      },
+      {
+       "citation": "[release 2026-09-30, l.87-111]",
+       "score": 0.768
+      },
+      {
+       "citation": "[10-K FY2025, Item 7, l.3178-3227]",
+       "score": 0.764
+      },
+      {
+       "citation": "[release 2026-09-30, l.1-49]",
+       "score": 0.762
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.2613-2649]",
+       "score": 0.757
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "Q3 2026": 2,
+      "Q3 2025": 5
+     },
+     "partial_rank": 2
+    }
+   ],
+   "naive + small": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.587,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 4.587
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 4.202
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-13]",
+       "score": 2.493
+      },
+      {
+       "citation": "[10-K FY2026, Item 6, l.773-823]",
+       "score": 1.598
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.334-344]",
+       "score": 1.353
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 4.977,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-26, l.1-13]",
+       "score": 4.977
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 2.515
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 2.402
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 0.991
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1014-1028]",
+       "score": 0.498
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "part_ranks": {
+      "fiscal 2026": 2,
+      "fiscal 2025": 2
+     },
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 2.409,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 2.409
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 2.32
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1468-1509]",
+       "score": 2.12
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1410-1420]",
+       "score": 1.267
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1779-1785]",
+       "score": 0.852
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 2.355,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.1-49]",
+       "score": 2.355
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1528-1555]",
+       "score": 1.838
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.72
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+       "score": 0.614
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2554-2598]",
+       "score": 0.232
+      }
+     ],
+     "rank": 21,
+     "touch_rank": 21,
+     "part_ranks": {
+      "total, both years": 8,
+      "finished goods": 21,
+      "work in process": 21
+     },
+     "partial_rank": 8
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.928,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1201]",
+       "score": 5.928
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 5.863
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1459-1473]",
+       "score": 5.389
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.835-873]",
+       "score": 5.128
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.1401-1423]",
+       "score": 4.957
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "part_ranks": {
+      "fiscal 2026": 2,
+      "fiscal 2025": 2
+     },
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 3.336,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-25]",
+       "score": 3.336
+      },
+      {
+       "citation": "[release 2026-10-25, l.51-81]",
+       "score": 1.239
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1507-1527]",
+       "score": -0.764
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1357-1375]",
+       "score": -1.132
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1633-1655]",
+       "score": -1.143
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "partial_rank": 5
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 5.527,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.781-805]",
+       "score": 5.527
+      },
+      {
+       "citation": "[10-K FY2025, Item 7, l.2539-2581]",
+       "score": 3.994
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.1273-1297]",
+       "score": 3.473
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.775-811]",
+       "score": 2.82
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.2613-2649]",
+       "score": 2.71
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "Q3 2026": 5,
+      "Q3 2025": 5
+     },
+     "partial_rank": 5
+    }
+   ],
+   "naive + large": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 2.712,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 2.712
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 2.456
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 1.701
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-13]",
+       "score": 0.887
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.320-334]",
+       "score": 0.695
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 3.0,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 3.0
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 2.615
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 2.374
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1539-1578]",
+       "score": 2.355
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1431-1467]",
+       "score": 0.75
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.16,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.16
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1779-1785]",
+       "score": 1.758
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 1.63
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1410-1420]",
+       "score": 1.521
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1468-1509]",
+       "score": 1.028
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 3.612,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2422-2489]",
+       "score": 3.612
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2006-2090]",
+       "score": 2.996
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 2.793
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 2.252
+      },
+      {
+       "citation": "[release 2026-09-03, l.339-405]",
+       "score": 1.697
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.75,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 5.75
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3600-3650]",
+       "score": 5.051
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1323-1347]",
+       "score": 4.526
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.1401-1423]",
+       "score": 4.507
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1459-1473]",
+       "score": 4.117
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 2.047,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-25]",
+       "score": 2.047
+      },
+      {
+       "citation": "[release 2026-10-25, l.51-81]",
+       "score": -0.092
+      },
+      {
+       "citation": "[release 2026-10-25, l.21-59]",
+       "score": -0.403
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1220-1236]",
+       "score": -0.508
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1419-1433]",
+       "score": -0.803
+      }
+     ],
+     "rank": 47,
+     "touch_rank": 47,
+     "partial_rank": 47
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 4.815,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.781-805]",
+       "score": 4.815
+      },
+      {
+       "citation": "[release 2026-09-30, l.87-111]",
+       "score": 4.257
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.2613-2649]",
+       "score": 3.608
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.1273-1297]",
+       "score": 3.567
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.1431-1445]",
+       "score": 3.327
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "Q3 2026": 2,
+      "Q3 2025": 3
+     },
+     "partial_rank": 2
+    }
+   ],
+   "naive + rewrite + small": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.587,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 4.587
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 4.202
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-13]",
+       "score": 2.493
+      },
+      {
+       "citation": "[10-K FY2026, Item 6, l.773-823]",
+       "score": 1.598
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.334-344]",
+       "score": 1.353
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 4.977,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-26, l.1-13]",
+       "score": 4.977
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 2.515
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 2.402
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 0.991
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1014-1028]",
+       "score": 0.498
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "part_ranks": {
+      "fiscal 2026": 2,
+      "fiscal 2025": 2
+     },
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 2.409,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 2.409
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 2.32
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1468-1509]",
+       "score": 2.12
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1410-1420]",
+       "score": 1.267
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1779-1785]",
+       "score": 0.852
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 2.355,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.1-49]",
+       "score": 2.355
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1528-1555]",
+       "score": 1.838
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.72
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+       "score": 0.614
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2554-2598]",
+       "score": 0.232
+      }
+     ],
+     "rank": 21,
+     "touch_rank": 21,
+     "part_ranks": {
+      "total, both years": 8,
+      "finished goods": 21,
+      "work in process": 21
+     },
+     "partial_rank": 8
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.928,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1201]",
+       "score": 5.928
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 5.863
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1459-1473]",
+       "score": 5.389
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.835-873]",
+       "score": 5.128
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.1401-1423]",
+       "score": 4.957
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "part_ranks": {
+      "fiscal 2026": 2,
+      "fiscal 2025": 2
+     },
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 3.336,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-25]",
+       "score": 3.336
+      },
+      {
+       "citation": "[release 2026-10-25, l.51-81]",
+       "score": 1.239
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1507-1527]",
+       "score": -0.764
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1357-1375]",
+       "score": -1.132
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1633-1655]",
+       "score": -1.143
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "partial_rank": 5
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 5.527,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.781-805]",
+       "score": 5.527
+      },
+      {
+       "citation": "[10-K FY2025, Item 7, l.2539-2581]",
+       "score": 3.994
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.1273-1297]",
+       "score": 3.473
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.775-811]",
+       "score": 2.82
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.2613-2649]",
+       "score": 2.71
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "Q3 2026": 5,
+      "Q3 2025": 5
+     },
+     "partial_rank": 5
+    }
+   ],
+   "naive + rewrite + large": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 2.712,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 2.712
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 2.456
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 1.701
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-13]",
+       "score": 0.887
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.320-334]",
+       "score": 0.695
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 3.0,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 3.0
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 2.615
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 2.374
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1539-1578]",
+       "score": 2.355
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1431-1467]",
+       "score": 0.75
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.16,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.16
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1779-1785]",
+       "score": 1.758
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 1.63
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1410-1420]",
+       "score": 1.521
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1468-1509]",
+       "score": 1.028
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 3.612,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2422-2489]",
+       "score": 3.612
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2006-2090]",
+       "score": 2.996
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 2.793
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 2.252
+      },
+      {
+       "citation": "[release 2026-09-03, l.339-405]",
+       "score": 1.697
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.75,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 5.75
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3600-3650]",
+       "score": 5.051
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1323-1347]",
+       "score": 4.526
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 1, l.1401-1423]",
+       "score": 4.507
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1459-1473]",
+       "score": 4.117
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 2.047,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-25]",
+       "score": 2.047
+      },
+      {
+       "citation": "[release 2026-10-25, l.51-81]",
+       "score": -0.092
+      },
+      {
+       "citation": "[release 2026-10-25, l.21-59]",
+       "score": -0.403
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1220-1236]",
+       "score": -0.508
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1419-1433]",
+       "score": -0.803
+      }
+     ],
+     "rank": 47,
+     "touch_rank": 47,
+     "partial_rank": 47
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 4.815,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.781-805]",
+       "score": 4.815
+      },
+      {
+       "citation": "[release 2026-09-30, l.87-111]",
+       "score": 4.257
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.2613-2649]",
+       "score": 3.608
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.1273-1297]",
+       "score": 3.567
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.1431-1445]",
+       "score": 3.327
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "Q3 2026": 2,
+      "Q3 2025": 3
+     },
+     "partial_rank": 2
+    }
+   ],
+   "structured-no-label": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.81,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.81
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.896-898]",
+       "score": 0.763
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 0.761
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.871-888]",
+       "score": 0.753
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.743
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.763,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 0.763
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 0.737
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2354-2373]",
+       "score": 0.714
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.711
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": 0.709
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "fiscal 2026": 5,
+      "fiscal 2025": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.8,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.8
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 0.783
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.773
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.762
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.757
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.825,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.825
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.8
+      },
+      {
+       "citation": "[release 2026-09-03, l.13-19]",
+       "score": 0.796
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 0.78
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.756
+      }
+     ],
+     "rank": 6,
+     "touch_rank": 6,
+     "part_ranks": {
+      "total, both years": 6,
+      "finished goods": 6,
+      "work in process": 6
+     },
+     "partial_rank": 6
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.833,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 0.833
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 0.823
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1169]",
+       "score": 0.819
+      },
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 0.796
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 0.792
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "part_ranks": {
+      "fiscal 2026": 2,
+      "fiscal 2025": 2
+     },
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 0.808,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-10-25, Part II Item 6, l.2393-2397]",
+       "score": 0.808
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part II Item 6, l.1935-1939]",
+       "score": 0.807
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part II Item 6, l.2063-2067]",
+       "score": 0.801
+      },
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 0.799
+      },
+      {
+       "citation": "[release 2026-10-25, l.485-495]",
+       "score": 0.79
+      }
+     ],
+     "rank": 14,
+     "touch_rank": 14,
+     "partial_rank": 14
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 0.783,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-30, l.13-23]",
+       "score": 0.783
+      },
+      {
+       "citation": "[10-K FY2025, Item 5, l.2012-2020]",
+       "score": 0.77
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 0.759
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.875-879]",
+       "score": 0.747
+      },
+      {
+       "citation": "[10-K FY2025, Item 7, l.3187-3215]",
+       "score": 0.736
+      }
+     ],
+     "rank": 39,
+     "touch_rank": 39,
+     "part_ranks": {
+      "Q3 2026": 13,
+      "Q3 2025": 39
+     },
+     "partial_rank": 13
+    }
+   ],
+   "structured + rewrite + small*": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.425,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 4.425
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 4.233
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 4.224
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 2.888
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 2.804
+      }
+     ],
+     "rank": 4,
+     "touch_rank": 4,
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 5.404,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 5.404
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 4.18
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.305
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": 0.21
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1531-1552]",
+       "score": 0.02
+      }
+     ],
+     "rank": 8,
+     "touch_rank": 8,
+     "part_ranks": {
+      "fiscal 2026": 4,
+      "fiscal 2025": 8
+     },
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.753,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 3.753
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 1.909
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.471
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 1.13
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.814
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.179,
+     "top_5": [
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 4.179
+      },
+      {
+       "citation": "[release 2026-09-03, l.89]",
+       "score": 3.901
+      },
+      {
+       "citation": "[release 2026-09-03, l.129-141]",
+       "score": 1.294
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 1.112
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.839
+      }
+     ],
+     "rank": 9,
+     "touch_rank": 9,
+     "part_ranks": {
+      "total, both years": 9,
+      "finished goods": 9,
+      "work in process": 9
+     },
+     "partial_rank": 9
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.453,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 6.453
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 1, l.1163-1169]",
+       "score": 6.134
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1731-1741]",
+       "score": 6.098
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1603-1613]",
+       "score": 5.965
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 5.958
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "fiscal 2026": 5,
+      "fiscal 2025": 5
+     },
+     "partial_rank": 5
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 2.987,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 2.987
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1637-1649]",
+       "score": 2.596
+      },
+      {
+       "citation": "[release 2026-10-25, l.67-89]",
+       "score": 2.556
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 2.382
+      },
+      {
+       "citation": "[release 2026-10-25, l.167]",
+       "score": 1.978
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 3.573,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.789-797]",
+       "score": 3.573
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 3.125
+      },
+      {
+       "citation": "[release 2026-09-30, l.113-115]",
+       "score": 2.883
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.675-695]",
+       "score": 2.848
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.773-783]",
+       "score": 2.695
+      }
+     ],
+     "rank": 10,
+     "touch_rank": 10,
+     "part_ranks": {
+      "Q3 2026": 10,
+      "Q3 2025": 10
+     },
+     "partial_rank": 10
+    }
+   ],
+   "structured + rewrite + large*": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 1.513,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 1.513
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 1.373
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 0.92
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.884
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 0.802
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 2.829,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.829
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 2.241
+      },
+      {
+       "citation": "[release 2026-09-26, l.101-133]",
+       "score": 1.166
+      },
+      {
+       "citation": "[release 2026-09-26, l.1-15]",
+       "score": 0.544
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.831-847]",
+       "score": 0.24
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.642,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.642
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 1.791
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2895-2899]",
+       "score": 1.431
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": 1.233
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.274,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 4.274
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.596
+      },
+      {
+       "citation": "[release 2026-09-03, l.31-41]",
+       "score": 0.487
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 0.419
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.567,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 6.567
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 2, l.1603-1613]",
+       "score": 5.665
+      },
+      {
+       "citation": "[10-Q 2026-07-26, Part I Item 1, l.1321-1329]",
+       "score": 5.058
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1731-1741]",
+       "score": 5.054
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 5.01
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-margin-ramp",
+     "type": "text",
+     "form": "10-Q",
+     "searched": "What did Nvidia say about gross margin pressure during its latest data center product ramp in the October 2026 quarter?",
+     "top_score": 1.484,
+     "top_5": [
+      {
+       "citation": "[release 2026-10-25, l.67-89]",
+       "score": 1.484
+      },
+      {
+       "citation": "[release 2026-10-25, l.1-15]",
+       "score": 1.476
+      },
+      {
+       "citation": "[10-Q 2026-10-25, Part I Item 2, l.1637-1649]",
+       "score": 1.055
+      },
+      {
+       "citation": "[10-Q 2026-04-26, Part I Item 2, l.1365-1375]",
+       "score": 0.552
+      },
+      {
+       "citation": "[release 2026-10-25, l.53-65]",
+       "score": 0.509
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-cof-deposit-rate",
+     "type": "table",
+     "form": "10-Q",
+     "searched": "How much did Capital One pay on average for its interest-bearing deposits in Q3 2026, and was that higher or lower than a year earlier?",
+     "top_score": 2.627,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.1427-1443]",
+       "score": 2.627
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.789-797]",
+       "score": 2.337
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.561-569]",
+       "score": 2.23
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 2, l.675-695]",
+       "score": 1.861
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.1401-1415]",
+       "score": 1.594
+      }
+     ],
+     "rank": 6,
+     "touch_rank": 6,
+     "part_ranks": {
+      "Q3 2026": 6,
+      "Q3 2025": 6
+     },
+     "partial_rank": 6
+    }
+   ]
+  },
+  "only_10k": {
+   "structured": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.778,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.778
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 0.775
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.896-898]",
+       "score": 0.757
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.871-888]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.735
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.779,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 0.779
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 0.743
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.721
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.861-863]",
+       "score": 0.706
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.896-898]",
+       "score": 0.704
+      }
+     ],
+     "rank": 11,
+     "touch_rank": 11,
+     "part_ranks": {
+      "fiscal 2026": 11,
+      "fiscal 2025": 6
+     },
+     "partial_rank": 6
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.827,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.827
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.781
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 0.767
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.755
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.749
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.797,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.797
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.779
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 0.734
+      },
+      {
+       "citation": "[10-K FY2026, Item 15, l.3791-3797]",
+       "score": 0.731
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.3357-3361]",
+       "score": 0.729
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "total, both years": 3,
+      "finished goods": 3,
+      "work in process": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.831,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 0.831
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+       "score": 0.809
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1204-1210]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 0.78
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1348-1350]",
+       "score": 0.763
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "structured + rewrite": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.778,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.778
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 0.775
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.896-898]",
+       "score": 0.757
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.871-888]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.735
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.779,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 0.779
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 0.743
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.721
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.861-863]",
+       "score": 0.706
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.896-898]",
+       "score": 0.704
+      }
+     ],
+     "rank": 11,
+     "touch_rank": 11,
+     "part_ranks": {
+      "fiscal 2026": 11,
+      "fiscal 2025": 6
+     },
+     "partial_rank": 6
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.827,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.827
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.781
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 0.767
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.755
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.749
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.797,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.797
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.779
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 0.734
+      },
+      {
+       "citation": "[10-K FY2026, Item 15, l.3791-3797]",
+       "score": 0.731
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.3357-3361]",
+       "score": 0.729
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "total, both years": 3,
+      "finished goods": 3,
+      "work in process": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.831,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 0.831
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+       "score": 0.809
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1204-1210]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 0.78
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1348-1350]",
+       "score": 0.763
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "structured + small": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.425,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 4.425
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 4.233
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 4.224
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 2.888
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 2.28
+      }
+     ],
+     "rank": 4,
+     "touch_rank": 4,
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 5.404,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 5.404
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.305
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": 0.21
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1531-1552]",
+       "score": 0.02
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2063]",
+       "score": -0.75
+      }
+     ],
+     "rank": 7,
+     "touch_rank": 7,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 7
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 1.909,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 1.909
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.471
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.814
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1830-1840]",
+       "score": 0.29
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": -0.334
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 1.112,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 1.112
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.839
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.794
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1536-1545]",
+       "score": -0.171
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": -0.615
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "total, both years": 5,
+      "finished goods": 5,
+      "work in process": 5
+     },
+     "partial_rank": 5
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.958,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 5.958
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 4.933
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2879-2881]",
+       "score": 4.863
+      },
+      {
+       "citation": "[10-K FY2026, Item 1A, l.910]",
+       "score": 4.081
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3008-3024]",
+       "score": 1.417
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "structured + large": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 1.513,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 1.513
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 0.92
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.884
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 0.802
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.217
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 2.829,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.829
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 2.241
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.831-847]",
+       "score": 0.24
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2411]",
+       "score": 0.177
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": -0.12
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.642,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.642
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 1.791
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2895-2899]",
+       "score": 1.431
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": 1.233
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.274,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 4.274
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1830-1840]",
+       "score": 0.832
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.596
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 0.419
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.567,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 6.567
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 5.01
+      },
+      {
+       "citation": "[10-K FY2026, Item 1A, l.910]",
+       "score": 4.818
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2879-2881]",
+       "score": 3.442
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3008-3024]",
+       "score": 1.855
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "structured + rewrite + small": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.425,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 4.425
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 4.233
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 4.224
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 2.888
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 2.28
+      }
+     ],
+     "rank": 4,
+     "touch_rank": 4,
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 5.404,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 5.404
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.305
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": 0.21
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1531-1552]",
+       "score": 0.02
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2063]",
+       "score": -0.75
+      }
+     ],
+     "rank": 7,
+     "touch_rank": 7,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 7
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 1.909,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 1.909
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.471
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.814
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1830-1840]",
+       "score": 0.29
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": -0.334
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 1.112,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 1.112
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.839
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.794
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1536-1545]",
+       "score": -0.171
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": -0.615
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "total, both years": 5,
+      "finished goods": 5,
+      "work in process": 5
+     },
+     "partial_rank": 5
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.958,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 5.958
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 4.933
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2879-2881]",
+       "score": 4.863
+      },
+      {
+       "citation": "[10-K FY2026, Item 1A, l.910]",
+       "score": 4.081
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3008-3024]",
+       "score": 1.417
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "structured + rewrite + large": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 1.513,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 1.513
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 0.92
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.884
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 0.802
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.217
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 2.829,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.829
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 2.241
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.831-847]",
+       "score": 0.24
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2411]",
+       "score": 0.177
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": -0.12
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.642,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.642
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 1.791
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2895-2899]",
+       "score": 1.431
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": 1.233
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.274,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 4.274
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1830-1840]",
+       "score": 0.832
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.596
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 0.419
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.567,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 6.567
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 5.01
+      },
+      {
+       "citation": "[10-K FY2026, Item 1A, l.910]",
+       "score": 4.818
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2879-2881]",
+       "score": 3.442
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3008-3024]",
+       "score": 1.855
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "naive": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.811,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 0.811
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 0.768
+      },
+      {
+       "citation": "[10-K FY2026, Item 6, l.773-823]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 0.736
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 0.698
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.776,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 0.776
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 0.76
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 0.746
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 0.74
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1933-2003]",
+       "score": 0.736
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.787,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 0.767
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.761
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 0.742
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 0.74
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.79,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.273-291]",
+       "score": 0.79
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 0.778
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+       "score": 0.746
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 0.737
+      }
+     ],
+     "rank": 41,
+     "touch_rank": 41,
+     "part_ranks": {
+      "total, both years": 3,
+      "finished goods": 41,
+      "work in process": 41
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.809,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 0.809
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3600-3650]",
+       "score": 0.789
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2998-3032]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1400-1442]",
+       "score": 0.779
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3573-3602]",
+       "score": 0.774
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "naive + rewrite": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.811,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 0.811
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 0.768
+      },
+      {
+       "citation": "[10-K FY2026, Item 6, l.773-823]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 0.736
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 0.698
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.776,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 0.776
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 0.76
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 0.746
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 0.74
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1933-2003]",
+       "score": 0.736
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.787,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 0.767
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.761
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 0.742
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 0.74
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.79,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.273-291]",
+       "score": 0.79
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 0.778
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+       "score": 0.746
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 0.737
+      }
+     ],
+     "rank": 41,
+     "touch_rank": 41,
+     "part_ranks": {
+      "total, both years": 3,
+      "finished goods": 41,
+      "work in process": 41
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.809,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 0.809
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3600-3650]",
+       "score": 0.789
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2998-3032]",
+       "score": 0.782
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1400-1442]",
+       "score": 0.779
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3573-3602]",
+       "score": 0.774
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "naive + small": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.587,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 4.587
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 4.202
+      },
+      {
+       "citation": "[10-K FY2026, Item 6, l.773-823]",
+       "score": 1.598
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.334-344]",
+       "score": 1.353
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 1.296
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 2.515,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 2.515
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 2.402
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 0.991
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1014-1028]",
+       "score": 0.498
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1539-1578]",
+       "score": 0.114
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 2.409,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 2.409
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 2.32
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1488-1532]",
+       "score": 2.296
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1468-1509]",
+       "score": 2.12
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1410-1420]",
+       "score": 1.267
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 1.838,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 5, l.1528-1555]",
+       "score": 1.838
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.72
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+       "score": 0.614
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2554-2598]",
+       "score": 0.232
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.273-291]",
+       "score": 0.231
+      }
+     ],
+     "rank": 18,
+     "touch_rank": 18,
+     "part_ranks": {
+      "total, both years": 7,
+      "finished goods": 18,
+      "work in process": 18
+     },
+     "partial_rank": 7
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.863,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 5.863
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3573-3602]",
+       "score": 4.009
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3600-3650]",
+       "score": 3.311
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1450-1460]",
+       "score": 3.266
+      },
+      {
+       "citation": "[10-K FY2026, Item 1A, l.908-910]",
+       "score": 2.866
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "naive + large": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 2.712,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 2.712
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 2.456
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 1.701
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.320-334]",
+       "score": 0.695
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.334-344]",
+       "score": 0.657
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 3.0,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 3.0
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 2.615
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 2.374
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1539-1578]",
+       "score": 2.355
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1431-1467]",
+       "score": 0.75
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.16,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.16
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1779-1785]",
+       "score": 1.758
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 1.63
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1410-1420]",
+       "score": 1.521
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1468-1509]",
+       "score": 1.028
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 3.612,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2422-2489]",
+       "score": 3.612
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2006-2090]",
+       "score": 2.996
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 2.793
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 2.252
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 1.097
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.75,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 5.75
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3600-3650]",
+       "score": 5.051
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3573-3602]",
+       "score": 3.975
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2858-2906]",
+       "score": 3.761
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1450-1460]",
+       "score": 2.434
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "naive + rewrite + small": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.587,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 4.587
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 4.202
+      },
+      {
+       "citation": "[10-K FY2026, Item 6, l.773-823]",
+       "score": 1.598
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.334-344]",
+       "score": 1.353
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 1.296
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 2.515,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 2.515
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 2.402
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 0.991
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1014-1028]",
+       "score": 0.498
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1539-1578]",
+       "score": 0.114
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 2.409,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 2.409
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 2.32
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1488-1532]",
+       "score": 2.296
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1468-1509]",
+       "score": 2.12
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1410-1420]",
+       "score": 1.267
+      }
+     ],
+     "rank": 2,
+     "touch_rank": 2,
+     "partial_rank": 2
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 1.838,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 5, l.1528-1555]",
+       "score": 1.838
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 0.72
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1553-1567]",
+       "score": 0.614
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2554-2598]",
+       "score": 0.232
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.273-291]",
+       "score": 0.231
+      }
+     ],
+     "rank": 18,
+     "touch_rank": 18,
+     "part_ranks": {
+      "total, both years": 7,
+      "finished goods": 18,
+      "work in process": 18
+     },
+     "partial_rank": 7
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.863,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 5.863
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3573-3602]",
+       "score": 4.009
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3600-3650]",
+       "score": 3.311
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1450-1460]",
+       "score": 3.266
+      },
+      {
+       "citation": "[10-K FY2026, Item 1A, l.908-910]",
+       "score": 2.866
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "naive + rewrite + large": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 2.712,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.906-952]",
+       "score": 2.712
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.863-916]",
+       "score": 2.456
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 1.701
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.320-334]",
+       "score": 0.695
+      },
+      {
+       "citation": "[10-K FY2026, Item 1, l.334-344]",
+       "score": 0.657
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 3.0,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2435]",
+       "score": 3.0
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.835-873]",
+       "score": 2.615
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2369-2411]",
+       "score": 2.374
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1539-1578]",
+       "score": 2.355
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1431-1467]",
+       "score": 0.75
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.16,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.16
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1779-1785]",
+       "score": 1.758
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2871-2897]",
+       "score": 1.63
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1410-1420]",
+       "score": 1.521
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1468-1509]",
+       "score": 1.028
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 3.612,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2422-2489]",
+       "score": 3.612
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2006-2090]",
+       "score": 2.996
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1946-2025]",
+       "score": 2.793
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2147-2211]",
+       "score": 2.252
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2244-2274]",
+       "score": 1.097
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.75,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1434-1450]",
+       "score": 5.75
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3600-3650]",
+       "score": 5.051
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3573-3602]",
+       "score": 3.975
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2858-2906]",
+       "score": 3.761
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1450-1460]",
+       "score": 2.434
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "structured-no-label": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 0.81,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.81
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.896-898]",
+       "score": 0.763
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 0.761
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.871-888]",
+       "score": 0.753
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.743
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 0.763,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 0.763
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 0.737
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2354-2373]",
+       "score": 0.714
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.711
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": 0.709
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "fiscal 2026": 5,
+      "fiscal 2025": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 0.8,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 0.8
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.762
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.757
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 0.75
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.75
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 0.8,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.8
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.756
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 0.75
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.3357-3361]",
+       "score": 0.716
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1536-1545]",
+       "score": 0.71
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "total, both years": 3,
+      "finished goods": 3,
+      "work in process": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 0.823,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 0.823
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1284-1296]",
+       "score": 0.787
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1204-1210]",
+       "score": 0.785
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2879-2881]",
+       "score": 0.763
+      },
+      {
+       "citation": "[10-K FY2026, Item 16, l.4000-4002]",
+       "score": 0.763
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "structured + rewrite + small*": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 4.425,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 4.425
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 4.233
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 4.224
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 2.888
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 2.28
+      }
+     ],
+     "rank": 4,
+     "touch_rank": 4,
+     "partial_rank": 4
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 5.404,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 5.404
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.305
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": 0.21
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1531-1552]",
+       "score": 0.02
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2063]",
+       "score": -0.75
+      }
+     ],
+     "rank": 7,
+     "touch_rank": 7,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 7
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 1.909,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 1.909
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.471
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 0.814
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1830-1840]",
+       "score": 0.29
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": -0.334
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 1.112,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 1.112
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.839
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.794
+      },
+      {
+       "citation": "[10-K FY2026, Item 5, l.1536-1545]",
+       "score": -0.171
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": -0.615
+      }
+     ],
+     "rank": 5,
+     "touch_rank": 5,
+     "part_ranks": {
+      "total, both years": 5,
+      "finished goods": 5,
+      "work in process": 5
+     },
+     "partial_rank": 5
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 5.958,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 5.958
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 4.933
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2879-2881]",
+       "score": 4.863
+      },
+      {
+       "citation": "[10-K FY2026, Item 1A, l.910]",
+       "score": 4.081
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3008-3024]",
+       "score": 1.417
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ],
+   "structured + rewrite + large*": [
+    {
+     "id": "mes-aapl-services-growth",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Which parts of Apple's Services business drove the biggest increase in sales during fiscal 2026?",
+     "top_score": 1.513,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.908-910]",
+       "score": 1.513
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.865-867]",
+       "score": 0.92
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.849-851]",
+       "score": 0.884
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.853-855]",
+       "score": 0.802
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.892-894]",
+       "score": 0.217
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-aapl-greater-china",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much of Apple's total revenue came from Greater China in fiscal 2026, and was that up or down from fiscal 2025?",
+     "top_score": 2.829,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.857-859]",
+       "score": 2.829
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.1554-1558]",
+       "score": 2.241
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.831-847]",
+       "score": 0.24
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2398-2411]",
+       "score": 0.177
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2331-2352]",
+       "score": -0.12
+      }
+     ],
+     "rank": 3,
+     "touch_rank": 3,
+     "part_ranks": {
+      "fiscal 2026": 3,
+      "fiscal 2025": 3
+     },
+     "partial_rank": 3
+    },
+    {
+     "id": "mes-mu-capex-chips",
+     "type": "text",
+     "form": "10-K",
+     "searched": "How much does Micron plan to spend on capital expenditures in fiscal 2027, and what share of that is tied to CHIPS Act grants or government incentives?",
+     "top_score": 3.642,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1765-1773]",
+       "score": 3.642
+      },
+      {
+       "citation": "[10-K FY2026, Item 2, l.1408-1416]",
+       "score": 1.791
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1781-1793]",
+       "score": 1.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2895-2899]",
+       "score": 1.431
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2901-2907]",
+       "score": 1.233
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-mu-inventory-mix",
+     "type": "table",
+     "form": "10-K",
+     "searched": "How much inventory was Micron holding at the end of fiscal 2026 compared with the end of fiscal 2025, and how much of it was finished goods versus work in process?",
+     "top_score": 4.274,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 8, l.2441-2453]",
+       "score": 4.274
+      },
+      {
+       "citation": "[10-K FY2026, Item 7, l.1830-1840]",
+       "score": 0.832
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.255-283]",
+       "score": 0.719
+      },
+      {
+       "citation": "[10-K FY2026, Item 8, l.2260-2270]",
+       "score": 0.596
+      },
+      {
+       "citation": "[10-K FY2026, Cover and contents, l.81-253]",
+       "score": 0.419
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "total, both years": 1,
+      "finished goods": 1,
+      "work in process": 1
+     },
+     "partial_rank": 1
+    },
+    {
+     "id": "mes-nvda-direct-customers",
+     "type": "text",
+     "form": "10-K",
+     "searched": "Did any single direct customer account for 10% or more of Nvidia's revenue in fiscal 2026, and how did that compare with fiscal 2025?",
+     "top_score": 6.567,
+     "top_5": [
+      {
+       "citation": "[10-K FY2026, Item 7, l.1440-1452]",
+       "score": 6.567
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3594-3606]",
+       "score": 5.01
+      },
+      {
+       "citation": "[10-K FY2026, Item 1A, l.910]",
+       "score": 4.818
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.2879-2881]",
+       "score": 3.442
+      },
+      {
+       "citation": "[10-K FY2026, Item 15 Financial Statements, l.3008-3024]",
+       "score": 1.855
+      }
+     ],
+     "rank": 1,
+     "touch_rank": 1,
+     "part_ranks": {
+      "fiscal 2026": 1,
+      "fiscal 2025": 1
+     },
+     "partial_rank": 1
+    }
+   ]
+  },
+  "unanswerable": {
+   "structured": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 0.753,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 1, l.702-706]",
+       "score": 0.753
+      },
+      {
+       "citation": "[10-K FY2025, Item 1, l.675-685]",
+       "score": 0.746
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3679-3687]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 0.741
+      }
+     ]
+    }
+   ],
+   "structured + rewrite": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 0.753,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 1, l.702-706]",
+       "score": 0.753
+      },
+      {
+       "citation": "[10-K FY2025, Item 1, l.675-685]",
+       "score": 0.746
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3679-3687]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 0.745
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 0.741
+      }
+     ]
+    }
+   ],
+   "structured + small": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 2.624,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 1, l.708-710]",
+       "score": 2.624
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 2.297
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.935-939]",
+       "score": 2.292
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 2.268
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.919-923]",
+       "score": 2.24
+      }
+     ]
+    }
+   ],
+   "structured + large": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 2.449,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 8, l.7299-7303]",
+       "score": 2.449
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 2.176
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 2.045
+      },
+      {
+       "citation": "[10-K FY2025, Item 1, l.702-706]",
+       "score": 1.888
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3679-3687]",
+       "score": 1.838
+      }
+     ]
+    }
+   ],
+   "structured + rewrite + small": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 2.624,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 1, l.708-710]",
+       "score": 2.624
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 2.297
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.935-939]",
+       "score": 2.292
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 2.268
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.919-923]",
+       "score": 2.24
+      }
+     ]
+    }
+   ],
+   "structured + rewrite + large": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 2.449,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 8, l.7299-7303]",
+       "score": 2.449
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 2.176
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 2.045
+      },
+      {
+       "citation": "[10-K FY2025, Item 1, l.702-706]",
+       "score": 1.888
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3679-3687]",
+       "score": 1.838
+      }
+     ]
+    }
+   ],
+   "naive": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 0.786,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3921-3939]",
+       "score": 0.786
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.3997-4015]",
+       "score": 0.769
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3673-3685]",
+       "score": 0.766
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3683-3699]",
+       "score": 0.759
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.317-327]",
+       "score": 0.758
+      }
+     ]
+    }
+   ],
+   "naive + rewrite": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 0.786,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3921-3939]",
+       "score": 0.786
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.3997-4015]",
+       "score": 0.769
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3673-3685]",
+       "score": 0.766
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3683-3699]",
+       "score": 0.759
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.317-327]",
+       "score": 0.758
+      }
+     ]
+    }
+   ],
+   "naive + small": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 3.751,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 8, l.7303-7336]",
+       "score": 3.751
+      },
+      {
+       "citation": "[10-K FY2025, Item 8, l.5904-5935]",
+       "score": 3.086
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.3997-4015]",
+       "score": 2.82
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3921-3939]",
+       "score": 2.728
+      },
+      {
+       "citation": "[10-K FY2025, Item 8, l.10221-10240]",
+       "score": 2.709
+      }
+     ]
+    }
+   ],
+   "naive + large": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 3.185,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 8, l.7303-7336]",
+       "score": 3.185
+      },
+      {
+       "citation": "[10-K FY2025, Item 8, l.5904-5935]",
+       "score": 2.547
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3921-3939]",
+       "score": 2.526
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.3997-4015]",
+       "score": 2.473
+      },
+      {
+       "citation": "[10-K FY2025, Item 8, l.7336-7357]",
+       "score": 2.384
+      }
+     ]
+    }
+   ],
+   "naive + rewrite + small": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 3.751,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 8, l.7303-7336]",
+       "score": 3.751
+      },
+      {
+       "citation": "[10-K FY2025, Item 8, l.5904-5935]",
+       "score": 3.086
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.3997-4015]",
+       "score": 2.82
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3921-3939]",
+       "score": 2.728
+      },
+      {
+       "citation": "[10-K FY2025, Item 8, l.10221-10240]",
+       "score": 2.709
+      }
+     ]
+    }
+   ],
+   "naive + rewrite + large": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 3.185,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 8, l.7303-7336]",
+       "score": 3.185
+      },
+      {
+       "citation": "[10-K FY2025, Item 8, l.5904-5935]",
+       "score": 2.547
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3921-3939]",
+       "score": 2.526
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.3997-4015]",
+       "score": 2.473
+      },
+      {
+       "citation": "[10-K FY2025, Item 8, l.7336-7357]",
+       "score": 2.384
+      }
+     ]
+    }
+   ],
+   "structured-no-label": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 0.755,
+     "top_5": [
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 0.755
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3679-3687]",
+       "score": 0.754
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 0.753
+      },
+      {
+       "citation": "[10-K FY2025, Item 1, l.702-706]",
+       "score": 0.753
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.319-323]",
+       "score": 0.744
+      }
+     ]
+    }
+   ],
+   "structured + rewrite + small*": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 2.624,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 1, l.708-710]",
+       "score": 2.624
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 2.297
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 2, l.935-939]",
+       "score": 2.292
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 2.268
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 2, l.919-923]",
+       "score": 2.24
+      }
+     ]
+    }
+   ],
+   "structured + rewrite + large*": [
+    {
+     "id": "mes-cof-synergies",
+     "type": "text",
+     "form": null,
+     "searched": "How much in annual cost or revenue synergies from the Discover deal had Capital One already realized by the end of 2025?",
+     "top_score": 2.449,
+     "top_5": [
+      {
+       "citation": "[10-K FY2025, Item 8, l.7299-7303]",
+       "score": 2.449
+      },
+      {
+       "citation": "[10-Q 2026-06-30, Part I Item 1, l.3927-3935]",
+       "score": 2.176
+      },
+      {
+       "citation": "[10-Q 2026-09-30, Part I Item 1, l.4003-4011]",
+       "score": 2.045
+      },
+      {
+       "citation": "[10-K FY2025, Item 1, l.702-706]",
+       "score": 1.888
+      },
+      {
+       "citation": "[10-Q 2026-03-31, Part I Item 1, l.3679-3687]",
+       "score": 1.838
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

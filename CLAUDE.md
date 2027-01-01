@@ -36,12 +36,13 @@ Next: the verifier (spec/memo-spec.md, section 5), then the agent.
 - rewrite adds filing terms from filing_search/glossary.toml and the company's
   own abbreviations (on by default). reranker is "small", "large" or None (the
   default).
-- `python -m filing_search.score` scores every variant on both question sets
-  (about 15 minutes). Don't tune settings to its questions, and don't change its
+- `python -m filing_search.score` scores every variant on all three question
+  sets (about 20 minutes). Don't tune settings to its questions, and don't change its
   hit rule to improve a result. Keep past runs in evals/results/.
 - Never copy a test question's wording into the glossary. It happened once and
   inflated the score; a test now checks the holdout set.
 - evals/filing_questions_holdout.json is a draft until I have checked it.
+- evals/filing_questions_mes.json holds my own questions. Never tune to them.
 - Tests: `pytest` uses a fake embedding; `pytest -m model` uses the real one.
 - No LLM and no API key. Background and decisions: docs/design.md section 3.12.
 

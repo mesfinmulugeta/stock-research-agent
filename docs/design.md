@@ -407,7 +407,16 @@ questions, rewriting raised the top-5 count from 6 to 8 and made no answer rank
 lower, at no cost in time. Each reranker also reached 8, but pushed some answers
 from the top 2 to below rank 30, and the large one takes about 5 seconds. Using
 both got no further than 8. The evidence is thin (lesson 2), and 8 of 20 is
-still not reliable. Scores are in [notes/filing-search.md](../notes/filing-search.md).
+still not reliable. The owner's own 8 questions, scored afterwards, changed the
+picture: rewriting added nothing to them, and the large reranker found 6 of the
+7 answerable ones instead of 3. Over all 40 questions it finds 22 against the
+default's 17, gaining 10 and losing 5. Turning it on is the next decision.
+
+**Questions in several parts** count as found only when the top 5 together hold
+every part. Partial finds are counted apart, and parts that the filings don't
+answer are recorded, not scored.
+
+Scores are in [notes/filing-search.md](../notes/filing-search.md).
 
 **Result of comparing the splitters.** No clear winner: structured found 5 of 13 answers in the top 5, naive
 4 of 13. Ranking is the weak point, above all for tables. Structured is the
@@ -421,14 +430,14 @@ What the work up to Week 8 has shown, with the evidence and what to do about it.
 **Measuring**
 
 1. **Fix the rule and the questions before seeing a score.** The hit rule was committed before the first run. Counting "close enough" answers afterwards would have put the naive splitter ahead (6 of 13 against 5). *Practice:* commit the rule first, and keep every run.
-2. **A holdout set only works if nothing leaks from it.** I wrote the 20 new questions and then the glossary, and 14 glossary phrases copied the questions' wording. Rewriting seemed to lift top-5 answers from 6 to 11 of 20; without those phrases it was 8. *Practice:* have someone else write the test questions, or write them last, and check for overlap with a test.
-3. **Look at what got worse, not only at the total.** The large reranker raised the top-5 count from 6 to 8 of 20, but moved one answer from rank 1 to 10 and another from 2 to 33. *Practice:* list the losses for every change.
+2. **A holdout set only works if nothing leaks from it.** I wrote the 20 new questions and then the glossary, and 14 glossary phrases copied the questions' wording. Rewriting seemed to lift top-5 answers from 6 to 11 of 20; without those phrases it was 8. *Practice:* have someone else write the test questions, or write them last, and check for overlap with a test. The owner's questions bore this out: rewriting changed none of them.
+3. **Look at what got worse, not only at the total.** The large reranker raised the top-5 count from 6 to 8 of 20, but moved one answer from rank 1 to 10 and another from 2 to 33. On the next 7 questions it gained three and lost none. *Practice:* list the losses for every change, and judge on more than one set.
 4. **Report a strict and a loose count.** On the first 13 questions the naive splitter had 4 strict hits, but touched the right lines 9 times. One number would have hidden that. *Practice:* show both, and say which one decides.
 5. **Read the misses.** Reading them, not the score, showed that Apple's iPad paragraph was labelled "Mac". *Practice:* open a few failures after every run.
 
 **Searching filings**
 
-6. **Search by meaning still misses different wording.** "Write off" ranked the net charge-off table 23rd; adding the filing's term put it first. *Practice:* ask in the filing's words, and let the agent try again with other words.
+6. **Search by meaning still misses different wording.** "Write off" ranked the net charge-off table 23rd; adding the filing's term put it first. The gap is in the question: rewriting changed nothing for questions already in filing language. *Practice:* ask in the filing's words, and let the agent try again with other words.
 7. **Tables need their headings, and even then they are hard to find.** A quarter of the passages are mostly figures, but they took only 1 of the 25 top-five places on the original table questions. *Practice:* keep tables whole, and don't rely on search for figures.
 8. **Take figures from structured data, and the reasons from the text.** `edgar_facts` returns a figure with its source or says it's missing. Search put at most 4 of 10 new table answers in the top 5, whatever the settings. *Practice:* `edgar_facts` for reported figures, search for the text around them.
 9. **A score doesn't show that an answer is missing.** A question with no answer in the filings got the highest similarity of all (0.85). The rerankers' scores didn't separate such questions either. *Practice:* check that a passage answers the question before using it.

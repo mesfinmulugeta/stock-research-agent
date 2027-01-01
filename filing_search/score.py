@@ -5,8 +5,8 @@
 - original: evals/filing_questions.json. Its misses were analysed before question
   rewriting and reranking were added, so gains on it are weaker evidence.
 - holdout: evals/filing_questions_holdout.json, written before both. It decides.
-- mes: evals/filing_questions_mes.json, the project owner's questions, written
-  without using the glossary. The fairest test, but a small one.
+- mes: evals/filing_questions_mes.json, the project owner's own questions. The
+  fairest test, but a small one.
 
 What counts as a hit was fixed before any result was seen. A passage is a hit
 when it comes from the right filing and its own text, not the heading added in
