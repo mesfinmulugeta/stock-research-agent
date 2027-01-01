@@ -3,7 +3,7 @@
 
 import pytest
 
-from filing_search import index, search_filings, settings
+from filing_search import RerankerNotReady, index, rerank, search_filings, settings
 from filing_search.rerank import cross_encoder
 from tests.test_filing_search_index import WordEmbedding
 
@@ -30,7 +30,9 @@ def fake(tmp_path_factory):
 
 def test_reranker_reorders_the_best_candidates(fake):
     question = "How much was spent on new products?"
-    candidates = search_filings("AAPL", question, settings.RERANK_CANDIDATES, **fake)
+    candidates = search_filings(
+        "AAPL", question, settings.RERANK_CANDIDATES, reranker=None, **fake
+    )
     reranker = LongestFirst()
     results = search_filings("AAPL", question, 5, reranker=reranker, **fake)
     lengths = sorted((len(c.passage.text) for c in candidates), reverse=True)
@@ -45,13 +47,39 @@ def test_index_gets_the_added_terms_and_the_reranker_the_question(fake):
     [result] = search_filings("AAPL", question, 1, rewrite=True, reranker=reranker, **fake)
     assert reranker.question == question
     assert result.searched == f"{question} (research and development)"
-    [plain] = search_filings("AAPL", question, 1, rewrite=False, **fake)
+    [plain] = search_filings(
+        "AAPL", question, 1, rewrite=False, reranker=None, **fake
+    )
     assert plain.searched == question
 
 
 def test_unknown_reranker_is_refused(fake):
     with pytest.raises(ValueError, match="Unknown reranker"):
         search_filings("AAPL", "revenue", reranker="best", **fake)
+
+
+def test_the_default_reranker_is_used_unless_turned_off(fake, monkeypatch):
+    asked = []
+    monkeypatch.setattr(
+        "filing_search.api.cross_encoder", lambda name: asked.append(name) or LongestFirst()
+    )
+    search_filings("AAPL", "revenue", **fake)
+    assert asked == [settings.RERANKERS["large"]]
+    search_filings("AAPL", "revenue", reranker=None, **fake)
+    assert len(asked) == 1
+
+
+def test_a_missing_model_is_announced_and_a_failed_download_explained(
+    tmp_path, monkeypatch, capsys
+):
+    def no_model(name, cache_dir, local_files_only=False):
+        raise ValueError("Could not load model from any source.")
+
+    monkeypatch.setattr("fastembed.rerank.cross_encoder.TextCrossEncoder", no_model)
+    with pytest.raises(RerankerNotReady, match="--reranker none"):
+        rerank._load(settings.RERANKERS["large"])
+    notice = capsys.readouterr().err
+    assert "Downloading" in notice and "570 MB" in notice
 
 
 # --- With the real models ----------------------------------------------------

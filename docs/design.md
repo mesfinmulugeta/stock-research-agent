@@ -402,15 +402,16 @@ be switched on or off.
 | Score passages one at a time | The large model's scores moved by up to 0.36 depending on what else was in the batch | None; it was no slower |
 | The reranker reads the question as asked | Keeps it a check on the added terms. Fixed before scoring | It may have been the wrong choice (see the notes) |
 
-**Defaults.** Rewriting is on and reranking is off. On the 20 new
-questions, rewriting raised the top-5 count from 6 to 8 and made no answer rank
-lower, at no cost in time. Each reranker also reached 8, but pushed some answers
-from the top 2 to below rank 30, and the large one takes about 5 seconds. Using
-both got no further than 8. The evidence is thin (lesson 2), and 8 of 20 is
-still not reliable. The owner's own 8 questions, scored afterwards, changed the
-picture: rewriting added nothing to them, and the large reranker found 6 of the
-7 answerable ones instead of 3. Over all 40 questions it finds 22 against the
-default's 17, gaining 10 and losing 5. Turning it on is the next decision.
+**Defaults.** Rewriting is on, and so is the large reranker.
+
+- **Evidence.** Over all 40 questions, rewriting with the large reranker puts 22 answers in the top 5, against 17 with rewriting alone. It gained 10 and lost 5. It did as well or better on each of the three sets: 8 against 6 on the original 13, 8 against 8 on the 20 new ones, and 6 against 3 on the owner's 7.
+- **Cost.** About 5 seconds per search instead of an instant, and a 570 MB download. That matters little to an agent writing a memo. `reranker=None`, or `--reranker none`, gives a fast search.
+- **Doubts.** The sets are small, one of them is still a draft, and some good answers drop far down (one from rank 2 to 33). It still misses 18 of 40, so search is not reliable yet.
+- **Rewriting** raised the 20 new questions from 6 to 8 by itself, but changed none of the owner's. With the large reranker it changed no top-5 count, except one more answer on the original questions when only 10-Ks are searched. It stays on because it costs nothing and can lift an answer into the 50 passages that are reranked.
+- **To undo it,** set `RERANKER` in `filing_search/settings.py` to `None`.
+
+It was off at first, because on the 20 new questions alone it did no better than
+rewriting. The owner's questions tipped the balance.
 
 **Questions in several parts** count as found only when the top 5 together hold
 every part. Partial finds are counted apart, and parts that the filings don't

@@ -37,12 +37,13 @@ class WordEmbedding(BaseEmbedding):
 
 @pytest.fixture(scope="module")
 def fake(tmp_path_factory):
-    """Keyword arguments that make a search use small, fake AAPL indexes."""
+    """Keyword arguments that make a search use small, fake AAPL indexes,
+    and no reranker, since the default one is a real model."""
     folder = tmp_path_factory.mktemp("indexes")
     model = WordEmbedding()
     for splitter in index.SPLITTERS:
         index.build("AAPL", splitter, model=model, folder=folder)
-    return {"model": model, "folder": folder}
+    return {"model": model, "folder": folder, "reranker": None}
 
 
 

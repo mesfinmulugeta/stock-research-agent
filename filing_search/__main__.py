@@ -7,6 +7,7 @@ import argparse
 
 from . import index
 from .api import search_filings
+from .rerank import RerankerNotReady
 from .settings import RERANKER, RERANKERS, REWRITE, SPLITTER, TOP_K
 
 
@@ -27,18 +28,21 @@ def main() -> None:
         "--reranker",
         choices=[*RERANKERS, "none"],
         default=RERANKER or "none",
-        help="second model that reorders the results",
+        help="second model that reorders the results; none is fastest",
     )
     args = parser.parse_args()
-    results = search_filings(
-        args.ticker,
-        args.question,
-        args.top_k,
-        only_10k=args.only_10k,
-        splitter=args.splitter,
-        rewrite=args.rewrite,
-        reranker=None if args.reranker == "none" else args.reranker,
-    )
+    try:
+        results = search_filings(
+            args.ticker,
+            args.question,
+            args.top_k,
+            only_10k=args.only_10k,
+            splitter=args.splitter,
+            rewrite=args.rewrite,
+            reranker=None if args.reranker == "none" else args.reranker,
+        )
+    except (index.IndexNotReady, RerankerNotReady) as error:
+        parser.exit(1, f"{error}\n")
     print(f"Searched for: {results[0].searched}")
     for result in results:
         p = result.passage

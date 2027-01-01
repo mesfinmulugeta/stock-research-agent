@@ -30,12 +30,13 @@ Next: the verifier (spec/memo-spec.md, section 5), then the agent.
 
 ## filing_search
 - search_filings(ticker, question, top_k, only_10k=..., rewrite=...,
-  reranker=...) returns passages with citations. It always returns something, so read a passage before using it.
+  reranker=...) returns passages with citations. It always returns something,
+  so read a passage before using it.
 - Rebuild the indexes after changing a filing, a splitter or a setting:
   `python -m filing_search.build` (about 3 minutes). They live in .cache/.
 - rewrite adds filing terms from filing_search/glossary.toml and the company's
-  own abbreviations (on by default). reranker is "small", "large" or None (the
-  default).
+  own abbreviations (on by default). reranker is "large" (the default,
+  about 5 seconds), "small" or None (instant).
 - `python -m filing_search.score` scores every variant on all three question
   sets (about 20 minutes). Don't tune settings to its questions, and don't change its
   hit rule to improve a result. Keep past runs in evals/results/.

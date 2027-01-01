@@ -43,7 +43,7 @@ def search_filings(
     10-Qs and earnings releases, to compare with the baselines. `rewrite` adds
     filing terms to the question for the index, and `reranker` ("small", "large"
     or None) has a second model reorder the results. That model reads the
-    question as it was asked.
+    question as it was asked. "large" takes about 5 seconds; None is instant.
     """
     ticker = ticker.upper()
     if ticker not in documents.tickers():

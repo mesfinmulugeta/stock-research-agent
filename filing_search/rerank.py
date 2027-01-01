@@ -7,12 +7,21 @@ sees the best passages from the index. It can't bring back one that isn't there.
 
 from __future__ import annotations
 
+import sys
 from copy import copy
 from functools import cache
 from typing import Protocol
 
 from .models import Passage
-from .settings import MODEL_CACHE, RERANK_OVERLAP
+from .settings import MODEL_CACHE, RERANK_OVERLAP, RERANKERS
+
+_WITHOUT = "To search without it, use reranker=None, or --reranker none."
+_MEGABYTES = {RERANKERS["small"]: 90, RERANKERS["large"]: 570}
+
+
+class RerankerNotReady(Exception):
+    """The reranking model isn't on this computer and couldn't be downloaded."""
+
 
 
 class Reranker(Protocol):
@@ -23,9 +32,7 @@ class CrossEncoder:
     """A reranking model that runs on this computer, through FastEmbed."""
 
     def __init__(self, name: str) -> None:
-        from fastembed.rerank.cross_encoder import TextCrossEncoder
-
-        self._model = TextCrossEncoder(name, cache_dir=str(MODEL_CACHE))
+        self._model = _load(name)
         tokenizer = self._model.model.tokenizer
         self.limit: int = tokenizer.truncation["max_length"]
         """Question and passage together. The model drops the rest in silence."""
@@ -72,6 +79,30 @@ class CrossEncoder:
             if end == len(words):
                 return parts
             start = max(start + 1, end - int((end - start) * RERANK_OVERLAP))
+
+
+def _load(name: str):
+    """From the cache, or downloaded with a notice, since it takes a while."""
+    from fastembed.rerank.cross_encoder import TextCrossEncoder
+    from loguru import logger
+
+    logger.disable("fastembed")  # It logs a missing model as an error.
+    try:
+        return TextCrossEncoder(name, cache_dir=str(MODEL_CACHE), local_files_only=True)
+    except ValueError:
+        print(
+            f"Downloading the reranking model {name}, about {_MEGABYTES[name]} MB. "
+            f"This happens once. {_WITHOUT}",
+            file=sys.stderr,
+        )
+    finally:
+        logger.enable("fastembed")
+    try:
+        return TextCrossEncoder(name, cache_dir=str(MODEL_CACHE))
+    except Exception as error:
+        raise RerankerNotReady(
+            f"Couldn't download the reranking model {name}. {_WITHOUT}"
+        ) from error
 
 
 @cache

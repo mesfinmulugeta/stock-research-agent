@@ -34,8 +34,8 @@ RERANKERS = {
     "small": "Xenova/ms-marco-MiniLM-L-6-v2",
     "large": "BAAI/bge-reranker-v2-m3-int8",
 }
-RERANKER: str | None = None
-"""Which of these rereads the results, or None for no reranking."""
+RERANKER: str | None = "large"
+"""Which of these rereads the results, or None for a fast search without."""
 RERANK_CANDIDATES = 50
 """How many passages it rereads. One ranked lower than this can't be rescued."""
 RERANK_OVERLAP = 0.25

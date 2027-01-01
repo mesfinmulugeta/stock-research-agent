@@ -18,5 +18,13 @@ See docs/design.md section 3.12 for the decisions behind it.
 from .api import search_filings
 from .index import IndexNotReady
 from .models import Passage, Result, Source
+from .rerank import RerankerNotReady
 
-__all__ = ["IndexNotReady", "Passage", "Result", "Source", "search_filings"]
+__all__ = [
+    "IndexNotReady",
+    "Passage",
+    "RerankerNotReady",
+    "Result",
+    "Source",
+    "search_filings",
+]

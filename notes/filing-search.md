@@ -9,8 +9,10 @@ the filings (2026-12-31).
 **Short answer:** both steps help a little, and search is still not reliable.
 With rewriting on, 8 of 20 new questions have their answer in the top 5, up from
 6. On the owner's 7 answerable questions, rewriting changed nothing, and the
-large reranker found 6 instead of 3. Rewriting is on by default and reranking is
-off. Over all 40 questions the large reranker now looks worth its 5 seconds.
+large reranker found 6 instead of 3. Over all 40
+questions it finds 22 against 17, so it is now on by default, along with
+rewriting. In the tables below, "default" means the default when they were made:
+rewriting alone.
 
 ## The owner's questions
 
@@ -82,8 +84,8 @@ deposits.
 | naive + large | 5 | 8 | 6 | 19 |
 
 Against the default, adding the large reranker brings 10 answers into the top 5
-and drops 5. It did as well as the default or better on every set. That is a
-reason to turn it on for the agent, where 5 seconds matters little. It still
+and drops 5. It did as well as the default or better on every set. That is why
+it is now the default: 5 seconds matters little to an agent. It still
 misses 18 of 40, and 7 of the owner's questions are too few to settle it alone.
 
 ## Rewriting and reranking
@@ -189,7 +191,7 @@ segments and charge-off rates, keyword search is the next thing to try.
 
 ## What to do next
 
-1. **Decide on the large reranker** as the default. **Check the 20 new questions**, which are still drafts.
+1. **Check the 20 new questions**, which are still drafts.
 2. **Add keyword search beside the embeddings.** It could catch exact terms in tables.
 3. **Limit a search to one filing or period** when the question names one.
 4. **Let the agent search again in other words** when the first results don't answer the question.

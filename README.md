@@ -20,7 +20,7 @@ later be built and evaluated against that spec.
 | Data packs checked against the 10-K, gaps recorded | Writing the memo spec |
 | 16 baseline outputs (4 skills × 4 tickers) | |
 | `edgar_facts` library and MCP server | |
-| `filing_search`: splitting, question rewriting and reranking, scored on two question sets | |
+| `filing_search`: splitting, question rewriting and reranking, scored on three question sets | |
 
 See [docs/design.md](docs/design.md) for the design decisions and trade-offs.
 
@@ -170,12 +170,13 @@ filings have no answer, so read the passage before using it.
 The first line shows what was searched. Filing terms are added to your question,
 such as "net charge-offs" for "write off"; `--no-rewrite` turns that off.
 
-`--reranker small` has a second model reread the best 50 passages and reorder
-them, in about half a second. `--reranker large` takes about 5 seconds. Both are
-off by default, and each is downloaded when first used (about 700 MB together).
+A second model then rereads the best 50 passages and reorders them. This takes
+about 5 seconds, on top of a few to start up, and finds more answers. For a fast search, turn it off with
+`--reranker none`, or use `--reranker small` (about half a second). The first
+search downloads the model (570 MB, once) and says so.
 
 ```bash
-python -m filing_search COF "How much did it write off?" --reranker small
+python -m filing_search COF "How much did it write off?" --reranker none
 ```
 
 ```bash
