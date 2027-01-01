@@ -379,12 +379,67 @@ for questions, but for this model FastEmbed adds nothing to them. A test marked
 **NVDA's Item 8** only points to Item 15, where the statements are. Passages from
 there are labelled "Item 15 Financial Statements".
 
-**Result.** No clear winner: structured found 5 of 13 answers in the top 5, naive
+#### Question rewriting and reranking
+
+Most misses ranked the right passage too low, so two steps were added. Each can
+be switched on or off.
+
+- **Rewriting** adds the filing's words to the question before the index is
+  searched: "How much did it write off?" also searches for "net charge-offs".
+- **Reranking** has a second model read each of the best 50 passages next to the
+  question and reorder them. It can't bring back a passage that isn't among the 50.
+
+| Decision | Why | Cost |
+|---|---|---|
+| Rewrite with rules, not an LLM | Free, repeatable and testable | It only knows the phrases it was given |
+| Add terms, never replace the question | A wrong term does less harm | The added words pull the search away from the question a little |
+| Take abbreviations from each company's own filings | No list to maintain. A name counts only if its first letters spell the abbreviation | Names that don't spell out, such as LPDDR for "Low-Power DRAM", are left out |
+| A short glossary of general terms, `glossary.toml` | You can read and correct it | I wrote it, and I knew "write off" was a miss. See lesson 2 |
+| Show what was searched (`Result.searched`) | You can see what was added | None |
+| Rerank 50 candidates, not 20 | Three of the first eight misses ranked 23, 55 and 82 | Slower |
+| Two models compared, both Apache-2.0: MiniLM (small) and bge-reranker-v2-m3 (large) | Both run locally without PyTorch. The jina v2 model was ruled out by its non-commercial license | About 700 MB of downloads |
+| Cut a passage into overlapping parts when it doesn't fit the reranker, and keep the best score | The small model reads 512 tokens, question included, and drops the rest without a warning. The large one reads 8,192 | More to score |
+| Score passages one at a time | The large model's scores moved by up to 0.36 depending on what else was in the batch | None; it was no slower |
+| The reranker reads the question as asked | Keeps it a check on the added terms. Fixed before scoring | It may have been the wrong choice (see the notes) |
+
+**Defaults.** Rewriting is on and reranking is off. On the 20 new
+questions, rewriting raised the top-5 count from 6 to 8 and made no answer rank
+lower, at no cost in time. Each reranker also reached 8, but pushed some answers
+from the top 2 to below rank 30, and the large one takes about 5 seconds. Using
+both got no further than 8. The evidence is thin (lesson 2), and 8 of 20 is
+still not reliable. Scores are in [notes/filing-search.md](../notes/filing-search.md).
+
+**Result of comparing the splitters.** No clear winner: structured found 5 of 13 answers in the top 5, naive
 4 of 13. Ranking is the weak point, above all for tables. Structured is the
 default because its passages keep tables whole and name the right Item. Details
 and next ideas are in [notes/filing-search.md](../notes/filing-search.md).
 
-## 4. Known limitations of the baseline
+## 4. Lessons learned
+
+What the work up to Week 8 has shown, with the evidence and what to do about it.
+
+**Measuring**
+
+1. **Fix the rule and the questions before seeing a score.** The hit rule was committed before the first run. Counting "close enough" answers afterwards would have put the naive splitter ahead (6 of 13 against 5). *Practice:* commit the rule first, and keep every run.
+2. **A holdout set only works if nothing leaks from it.** I wrote the 20 new questions and then the glossary, and 14 glossary phrases copied the questions' wording. Rewriting seemed to lift top-5 answers from 6 to 11 of 20; without those phrases it was 8. *Practice:* have someone else write the test questions, or write them last, and check for overlap with a test.
+3. **Look at what got worse, not only at the total.** The large reranker raised the top-5 count from 6 to 8 of 20, but moved one answer from rank 1 to 10 and another from 2 to 33. *Practice:* list the losses for every change.
+4. **Report a strict and a loose count.** On the first 13 questions the naive splitter had 4 strict hits, but touched the right lines 9 times. One number would have hidden that. *Practice:* show both, and say which one decides.
+5. **Read the misses.** Reading them, not the score, showed that Apple's iPad paragraph was labelled "Mac". *Practice:* open a few failures after every run.
+
+**Searching filings**
+
+6. **Search by meaning still misses different wording.** "Write off" ranked the net charge-off table 23rd; adding the filing's term put it first. *Practice:* ask in the filing's words, and let the agent try again with other words.
+7. **Tables need their headings, and even then they are hard to find.** A quarter of the passages are mostly figures, but they took only 1 of the 25 top-five places on the original table questions. *Practice:* keep tables whole, and don't rely on search for figures.
+8. **Take figures from structured data, and the reasons from the text.** `edgar_facts` returns a figure with its source or says it's missing. Search put at most 4 of 10 new table answers in the top 5, whatever the settings. *Practice:* `edgar_facts` for reported figures, search for the text around them.
+9. **A score doesn't show that an answer is missing.** A question with no answer in the filings got the highest similarity of all (0.85). The rerankers' scores didn't separate such questions either. *Practice:* check that a passage answers the question before using it.
+
+**Handling data**
+
+10. **A gap must be visible.** The data pack left $1,997M of Apple's commercial paper out of total debt without a warning, and gave Capital One's revenue as $8.1B instead of $53.4B. *Practice:* return "missing" with a reason, never a substitute.
+11. **Check which figure a name returns.** Asked for `eps`, the EdgarTools server gave Apple's basic EPS of $9.01, unlabelled, not the diluted $8.98. Capital One's whole-company charge-off rate (3.30%) was used for its cards (5.09%). *Practice:* name the basis, period and scope of every figure.
+12. **Models cut long input without saying so.** Both the embedding model and the small reranker stop at 512 tokens. *Practice:* measure with the model's own tokenizer, and test the limit.
+
+## 5. Known limitations of the baseline
 
 - **Discount rates are assumed.** No risk-free rate, beta or equity risk premium is in the inputs, so every valuation verdict depends on an assumed WACC or cost of equity. Sensitivity grids show how much.
 - **Partial reads of long filings.** COF's 10-K is about 12,000 text lines, and the digest is based on selected sections, which it says. The agent needs a deliberate strategy for locating sections; reading everything won't fit.
@@ -392,17 +447,17 @@ and next ideas are in [notes/filing-search.md](../notes/filing-search.md).
 - **Skill instructions loaded once.** The four skills were invoked for AAPL, and the same instructions were applied to the other tickers in the same session. That's equivalent in content but not a fresh run per ticker.
 - **The Market data table's "Price" row** in each pack is still blank; only the `price:` line was filled.
 
-## 5. Environment notes
+## 6. Environment notes
 
 - Node 16 on the dev machine is broken (a missing ICU library), so the fetch scripts need Node 18+.
 - yfinance was run from a temporary virtual environment outside the repo. `Pipfile` declares Python 3.12 and the packages `edgar_facts` needs. If price fetching becomes a repo script, yfinance belongs in `Pipfile`.
 - `EDGAR_USER_AGENT` lives only in the shell environment. `scripts/fetch.sh` refuses to run without it.
 - `EDGAR_IDENTITY` is the same thing for EdgarTools, and `edgar_facts` refuses to run without it. It also stays out of the repo.
 
-## 6. Next steps
+## 7. Next steps
 
 1. Finish `notes/<TICKER>.md` (right, wrong, missing, UNSOURCED) for all 16 baselines.
 2. Finish `spec/memo-spec.md`. Drafted 2026-12-18 with required sections, sourcing rules, common failures, 15 checks and scoring (§3.8–3.10). Still to add: the reconciliation step for structured data and numbers computed in code.
-3. Done 2026-12-31: the inputs add 10-Qs and earnings releases (§3.2), and `filing_search` finds passages in them (§3.12). Its ranking needs work before the agent can rely on it.
+3. Done 2026-12-31: the inputs add 10-Qs and earnings releases (§3.2), and `filing_search` finds passages in them (§3.12). Question rewriting and reranking helped a little; it still misses more than half the time, so the agent must not rely on it alone.
 4. Build the agent with `setting_sources=[]`, adapting prompts into `prompts/` with attribution and InvestSkill's `LICENSE`.
 5. Evaluate the agent against the spec and against the baselines on the same frozen inputs.

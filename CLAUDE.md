@@ -29,13 +29,19 @@ Next: the verifier (spec/memo-spec.md, section 5), then the agent.
 - Never copy code from sec-edgar-mcp (AGPL); reading it for ideas is fine.
 
 ## filing_search
-- search_filings(ticker, question, top_k, only_10k=...) returns passages with
-  citations. It always returns something, so read a passage before using it.
+- search_filings(ticker, question, top_k, only_10k=..., rewrite=...,
+  reranker=...) returns passages with citations. It always returns something, so read a passage before using it.
 - Rebuild the indexes after changing a filing, a splitter or a setting:
   `python -m filing_search.build` (about 3 minutes). They live in .cache/.
-- `python -m filing_search.score` scores the splitters. Don't tune settings to
-  its questions, and don't change its hit rule to improve a result. Keep past
-  runs in evals/results/.
+- rewrite adds filing terms from filing_search/glossary.toml and the company's
+  own abbreviations (on by default). reranker is "small", "large" or None (the
+  default).
+- `python -m filing_search.score` scores every variant on both question sets
+  (about 15 minutes). Don't tune settings to its questions, and don't change its
+  hit rule to improve a result. Keep past runs in evals/results/.
+- Never copy a test question's wording into the glossary. It happened once and
+  inflated the score; a test now checks the holdout set.
+- evals/filing_questions_holdout.json is a draft until I have checked it.
 - Tests: `pytest` uses a fake embedding; `pytest -m model` uses the real one.
 - No LLM and no API key. Background and decisions: docs/design.md section 3.12.
 
@@ -74,12 +80,13 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
 - edgar_facts/                 sourced 10-K figures (library)
 - mcp_server.py                edgar_facts as an MCP tool
 - tests/                       tests and saved filing facts (fixtures/)
-- docs/design.md               design decisions and trade-offs
+- docs/design.md               design decisions, trade-offs, lessons learned
 - scripts/fetch.sh             fetches the 10-K and data pack for one ticker
 - scripts/fetch_filings.py     fetches the 10-Qs and earnings release
 - filing_search/               finds passages in the filings for a question
 - notes/filing-search.md       search results, and why it missed
-- evals/filing_questions.json  test questions for filing search
+- evals/filing_questions.json  test questions for filing search; the _holdout
+                               file has the ones that decide defaults
 - evals/results/               saved scoring runs
 
 ## Fetching inputs

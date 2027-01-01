@@ -1,7 +1,126 @@
-# Filing search: does splitting by structure find more?
+# Filing search: what helps it find more?
+
+Two rounds of scoring, with `python -m filing_search.score`. This first part
+covers question rewriting and reranking (2027-01-01). The
+[first round](#first-round-how-to-split-the-filings) compared ways of splitting
+the filings (2026-12-31).
+
+**Short answer:** both steps help a little, and search is still not reliable.
+With rewriting on, 8 of 20 new questions have their answer in the top 5, up from
+6. Rewriting is now on by default. Reranking is there to try, but off.
+
+## Rewriting and reranking
+
+- **rewrite** adds filing terms to the question before the index is searched.
+- **small** and **large** are rerankers: a second model rereads the best 50 passages and reorders them. Small is MiniLM, large is bge-reranker-v2-m3.
+
+There are two question sets. The 13 **original** questions are weaker evidence,
+because their misses led to these ideas. The 20 **new** questions were written
+before the code, and decide the defaults. They are drafts, not yet checked by a second person.
+
+| New questions, all filings | Top 1 | Top 3 | **Top 5** | Text, top 5 | Tables, top 5 | Touches, top 5 |
+|---|---|---|---|---|---|---|
+| structured | 3/20 | 6/20 | 6/20 | 4/10 | 2/10 | 6/20 |
+| structured + rewrite (default) | 4/20 | 7/20 | 8/20 | 5/10 | 3/10 | 8/20 |
+| structured + small | 1/20 | 4/20 | 8/20 | 5/10 | 3/10 | 8/20 |
+| structured + large | 2/20 | 7/20 | 8/20 | 6/10 | 2/10 | 8/20 |
+| structured + rewrite + small | 1/20 | 4/20 | 8/20 | 5/10 | 3/10 | 8/20 |
+| structured + rewrite + large | 2/20 | 7/20 | 8/20 | 6/10 | 2/10 | 8/20 |
+| naive | 1/20 | 3/20 | 5/20 | 4/10 | 1/10 | 6/20 |
+| naive + rewrite | 2/20 | 5/20 | 7/20 | 5/10 | 2/10 | 8/20 |
+| naive + rewrite + large | 1/20 | 5/20 | 8/20 | 4/10 | 4/10 | 10/20 |
+
+| Original questions, all filings | Top 1 | Top 3 | **Top 5** | Text, top 5 | Tables, top 5 | Touches, top 5 |
+|---|---|---|---|---|---|---|
+| structured | 3/13 | 3/13 | 5/13 | 4/8 | 1/5 | 5/13 |
+| structured + rewrite (default) | 5/13 | 5/13 | 6/13 | 4/8 | 2/5 | 6/13 |
+| structured + small | 3/13 | 5/13 | 6/13 | 4/8 | 2/5 | 6/13 |
+| structured + large | 4/13 | 6/13 | 8/13 | 6/8 | 2/5 | 8/13 |
+| structured + rewrite + small | 3/13 | 5/13 | 6/13 | 4/8 | 2/5 | 6/13 |
+| structured + rewrite + large | 4/13 | 6/13 | 8/13 | 6/8 | 2/5 | 8/13 |
+
+| 10-Ks only, top 5 | New (16) | Original (9) |
+|---|---|---|
+| structured | 8 | 2 |
+| structured + rewrite | 8 | 4 |
+| structured + small | 9 | 4 |
+| structured + large | 9 | 7 |
+| structured + rewrite + large | 9 | 8 |
+
+| How high the answer is before reranking | Top 20 | Top 50 | Top 100 |
+|---|---|---|---|
+| new, structured | 13/20 | 13/20 | 18/20 |
+| new, structured + rewrite | 14/20 | 14/20 | 18/20 |
+| original, structured | 10/13 | 11/13 | 13/13 |
+| original, structured + rewrite | 11/13 | 12/13 | 13/13 |
+
+A reranker sees only the top 50, so 14 of 20 is the most it could reach on the
+new questions. Seconds per search on this Mac: 0.01 without a reranker, 0.4 with
+small, 4.8 with large.
+
+### What got worse
+
+- **rewrite**: nothing on the new questions. On the original ones, `nvda-cloud-commitments` went from 13 to 16.
+- **small**: 6 of 20 new answers rank lower, among them `aapl-rd-jump` (1 to 13) and `cof-loss-cushion` (2 to 37).
+- **large**: 4 of 20, including the same two (1 to 10 and 2 to 33). On the original ones, `cof-card-nco` went from 23 to 42.
+
+Ranks for every question and variant are in
+`evals/results/filing_search_4_clean_glossary.json`.
+
+### The first glossary copied the test questions
+
+I wrote the new questions and then the glossary. Looking at what the glossary had
+added, I found 14 phrases with the questions' own wording, such as "biggest
+buyers" and "scarcer". With them, rewriting scored 11 of 20. I removed them and
+ran everything again, which gave the 8 above. The first run is kept in
+`filing_search_3_rewrite_rerank.json`, and a test now checks for copying.
+
+The set still isn't a clean test of rewriting, because I know both sides of it.
+Of the two new answers it brought into the top 5, one came from "factories" and
+"machinery" and the other from "unsold". "Write off" was a known miss too. The
+rerankers don't have this problem when used alone.
+
+### Should the reranker see the added terms?
+
+It reads the question as asked, which was decided before scoring. As a side note,
+letting it read the added terms gave 9 of 20 with small and 8 with large on the
+new questions, and 7 and 9 of 13 on the original ones. That looks slightly
+better, but it's too close to call. Test it on questions nobody has used yet.
+
+### Questions without an answer
+
+Neither reranker's scores separate the two unanswerable questions. The small one
+gives `mu-hbm-revenue` 6.3, above every answerable question (6.0 at most). The
+large one gives the two 4.3 and 3.7, in the middle of the range for answerable
+ones (-1.6 to 7.0). This matters for Week 9.
+
+## Why table questions do so badly
+
+An embedding captures what a passage is about. A table is mostly figures, which
+say little about that, and its few words are short labels such as "MCBU". Prose
+on the same subject looks more like the question, so it ranks first.
+
+In the structured index, 890 of 3,547 passages (25%) are mostly figures. They
+took only 1 of the 25 top-five places on the five original table questions.
+Rewriting helps when the table's wording is the problem (`cof-card-nco`, 23 to
+1), but not when the row is one among many (`nvda-networking`, still below 50).
+
+Cutting the tables differently is unlikely to fix this, since they are already
+whole. Reported figures should come from `edgar_facts`, and search should find
+the text that explains them. For figures `edgar_facts` doesn't cover, such as
+segments and charge-off rates, keyword search is the next thing to try.
+
+## What to do next
+
+1. **Check the 20 new questions**, and add some that I haven't seen.
+2. **Add keyword search beside the embeddings.** It could catch exact terms in tables.
+3. **Limit a search to one filing or period** when the question names one.
+4. **Let the agent search again in other words** when the first results don't answer the question.
+
+# First round: how to split the filings
 
 2026-12-31. `python -m filing_search.score` on the 13 answerable questions in
-`evals/filing_questions.json`, with default settings. Nothing was tuned to the
+`evals/filing_questions.json`, with the default settings of that day. Nothing was tuned to the
 questions.
 
 **Short answer:** there is no clear winner, and neither is good enough yet.
@@ -114,19 +233,13 @@ Table questions did badly: 1 of 5 for both splitters. The passages themselves
 are intact, with titles, units and periods, so the text files are probably not
 the main cause. The cause looks like how little an embedding gets from rows of
 numbers and abbreviations. Splitting from the saved HTML instead is worth a
-comparison, but I expect less from it than from the ideas below. Not built.
+comparison, but I expect little from it. Not built.
 
 ## Recommendation
 
 Keep **structured** as the default, for reasons other than this score: its
 passages hold whole tables with their headings, and each has the right Item for
 a citation. On finding answers, treat the two as tied.
-
-Worth trying next, one at a time, and judged on new questions as well as these:
-
-1. Add keyword search beside the embeddings. It could catch "networking" and exact terms.
-2. Ask in the filing's own words, for example "net charge-off rate" for "write off". The agent can do this.
-3. Limit a search to one filing or period when the question names one.
 
 ## One bug fixed after the first run
 

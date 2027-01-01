@@ -20,7 +20,7 @@ later be built and evaluated against that spec.
 | Data packs checked against the 10-K, gaps recorded | Writing the memo spec |
 | 16 baseline outputs (4 skills × 4 tickers) | |
 | `edgar_facts` library and MCP server | |
-| `filing_search`: two ways to split filings, scored on 15 questions | |
+| `filing_search`: splitting, question rewriting and reranking, scored on two question sets | |
 
 See [docs/design.md](docs/design.md) for the design decisions and trade-offs.
 
@@ -50,12 +50,14 @@ spec/memo-spec.md            the memo spec
 edgar_facts/                 looks up reported figures, each with its source
 mcp_server.py                offers edgar_facts to an AI agent as a tool
 filing_search/               finds passages in the filings for a question
+filing_search/glossary.toml  finance terms added to a question before searching
 evals/filing_questions.json  15 test questions for filing_search, with answers
-notes/filing-search.md       how well each way of splitting did, and why it missed
+evals/filing_questions_holdout.json  20 more, drafts, used to choose the defaults
+notes/filing-search.md       how well each kind of search did, and why it missed
 tests/                       tests for edgar_facts, filing_search and the scripts
 scripts/fetch.sh             fetches the 10-K and data pack for one ticker
 scripts/fetch_filings.py     fetches the 10-Qs and earnings release
-docs/design.md               design decisions and trade-offs
+docs/design.md               design decisions, trade-offs and lessons learned
 CLAUDE.md                    working rules for Claude Code in this repo
 ```
 
@@ -164,13 +166,24 @@ Each passage comes with a citation, such as
 10-Qs and earnings releases. A search always returns something, even when the
 filings have no answer, so read the passage before using it.
 
+The first line shows what was searched. Filing terms are added to your question,
+such as "net charge-offs" for "write off"; `--no-rewrite` turns that off.
+
+`--reranker small` has a second model reread the best 50 passages and reorder
+them, in about half a second. `--reranker large` takes about 5 seconds. Both are
+off by default, and each is downloaded when first used (about 700 MB together).
+
 ```bash
-python -m filing_search.score   # score the ways of splitting on the 15 questions
-pytest -m model                 # tests that need the real model
+python -m filing_search COF "How much did it write off?" --reranker small
+```
+
+```bash
+python -m filing_search.score   # score every kind of search, about 15 minutes
+pytest -m model                 # tests that need the real models
 ```
 
 The results are in [notes/filing-search.md](notes/filing-search.md), and
-[docs/design.md](docs/design.md) §3.12 explains the choices.
+[docs/design.md](docs/design.md) §3.12 explains the choices. Its section 4 lists the lessons learned.
 
 ## Rules
 
