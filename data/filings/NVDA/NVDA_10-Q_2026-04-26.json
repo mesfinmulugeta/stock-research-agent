@@ -1,0 +1,18 @@
+{
+  "ticker": "NVDA",
+  "entity": "NVIDIA CORP",
+  "cik": "0001045810",
+  "form": "10-Q",
+  "period_end": "2026-04-26",
+  "filed": "2026-05-20",
+  "accession": "0001045810-26-000052",
+  "document_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/0001045810-26-000052-index.htm",
+  "retrieved": "2026-12-31",
+  "data_and_sources": {
+    "As of": "2026-04-26",
+    "Source": "SEC EDGAR 10-Q (NVIDIA CORP), filed 2026-05-20, accession 0001045810-26-000052",
+    "Retrieval": "downloaded with scripts/fetch_filings.py",
+    "Confidence": "HIGH"
+  }
+}

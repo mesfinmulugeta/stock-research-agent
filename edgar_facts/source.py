@@ -1,6 +1,6 @@
 """Reads 10-K filings from the SEC through the EdgarTools library.
 
-This is the only module that imports EdgarTools, so a change in that library
+This is the only module here that imports EdgarTools, so a change in that library
 affects one file and everything else can be tested offline. We take only raw
 tagged values from it, not its standardized statements: those drop the filing
 ID and the XBRL line name (see notes/edgartools-benchmark.md).

@@ -5,8 +5,9 @@ from SEC EDGAR filings. Educational only. Nothing here is financial advice.
 
 ## Status
 
-**Phase: EDGAR tools (Week 7).** The baseline is done. There is no agent yet,
-but `edgar_facts/` can look up reported figures with their sources.
+**Phase: filing search (Week 8).** The baseline is done. There is no agent yet,
+but `edgar_facts/` can look up reported figures with their sources, and
+`filing_search/` can find passages in the filings for a question.
 
 The baseline phase produced baseline memos with a third-party prompt library
 ([InvestSkill](https://github.com/yennanliu/InvestSkill)), reviewed them, and
@@ -19,6 +20,7 @@ later be built and evaluated against that spec.
 | Data packs checked against the 10-K, gaps recorded | Writing the memo spec |
 | 16 baseline outputs (4 skills × 4 tickers) | |
 | `edgar_facts` library and MCP server | |
+| `filing_search`: splitting, question rewriting and reranking, scored on three question sets | |
 
 See [docs/design.md](docs/design.md) for the design decisions and trade-offs.
 
@@ -34,8 +36,10 @@ See [docs/design.md](docs/design.md) for the design decisions and trade-offs.
 ## Layout
 
 ```
-data/filings/<TICKER>/       10-K text and metadata (inputs, from fetch-edgar.js;
-                               raw .htm is gitignored, see .gitignore)
+data/filings/<TICKER>/       text and metadata of the 10-K (from fetch-edgar.js), and
+                               of the 10-Qs filed after it and the latest earnings
+                               release (from scripts/fetch_filings.py);
+                               raw .htm is gitignored, see .gitignore
 data/fundamentals/<TICKER>/  XBRL data pack, .md and .json (inputs, from fetch-fundamentals.js)
 baseline/<TICKER>/           InvestSkill outputs, one file per skill:
                                stock-eval.md (main baseline), 10k-digest.md,
@@ -45,9 +49,16 @@ notes/edgartools-benchmark.md  EdgarTools' MCP server vs the hand-checked number
 spec/memo-spec.md            the memo spec
 edgar_facts/                 looks up reported figures, each with its source
 mcp_server.py                offers edgar_facts to an AI agent as a tool
-tests/                       checks edgar_facts against the values in notes/
-scripts/fetch.sh             fetches all inputs for one ticker
-docs/design.md               design decisions and trade-offs
+filing_search/               finds passages in the filings for a question
+filing_search/glossary.toml  finance terms added to a question before searching
+evals/filing_questions.json  15 test questions for filing_search, with answers
+evals/filing_questions_holdout.json  20 more, drafts, used to choose the defaults
+evals/filing_questions_mes.json  the project owner's own 8 questions
+notes/filing-search.md       how well each kind of search did, and why it missed
+tests/                       tests for edgar_facts, filing_search and the scripts
+scripts/fetch.sh             fetches the 10-K and data pack for one ticker
+scripts/fetch_filings.py     fetches the 10-Qs and earnings release
+docs/design.md               design decisions, trade-offs and lessons learned
 CLAUDE.md                    working rules for Claude Code in this repo
 ```
 
@@ -56,7 +67,7 @@ CLAUDE.md                    working rules for Claude Code in this repo
 You need:
 
 - **Node 18+** for the fetch scripts. Node 16 does not work.
-- **Python 3.12.** Run `pipenv install --dev` for `edgar_facts` and its tests.
+- **Python 3.12.** Run `pipenv install --dev` for `edgar_facts`, `filing_search` and their tests.
 - **The InvestSkill clone** at `../InvestSkill`, next to this repo. It is read-only: never edit it or write into it.
 - **The InvestSkill Claude Code plugin** `us-stock-analysis`, installed at local scope (this repo only). It is enabled in `.claude/settings.local.json`, which is gitignored, so after cloning install and enable the plugin yourself.
 - **`EDGAR_USER_AGENT`** and **`EDGAR_IDENTITY`** set in your shell, for the fetch scripts and for `edgar_facts`. Both hold the name and contact email the SEC requires. Never write their values into any file in this repo.
@@ -75,6 +86,13 @@ scripts/fetch.sh AAPL
 This writes the latest 10-K to `data/filings/AAPL/` and the data pack to
 `data/fundamentals/AAPL/`. The script passes absolute `--out` paths, so
 nothing is written into `../InvestSkill`.
+
+```bash
+python scripts/fetch_filings.py AAPL
+```
+
+This adds the 10-Qs filed after the 10-K and the latest earnings release, up to
+2026-12-16. AAPL and MU had no newer 10-Q by then.
 
 ### 2. Fill in the price
 
@@ -125,10 +143,49 @@ can be looked up, and [docs/design.md](docs/design.md) §3.11 explains XBRL and
 the choices behind it.
 
 ```bash
-pytest                  # offline, about a second
+pytest                  # offline, about 10 seconds
 pytest -m integration   # the same values, live from the SEC
 python mcp_server.py    # the MCP server, for an AI agent to connect to
 ```
+
+### 6. Search the filings
+
+Build the indexes once, and again whenever the filings or the splitting code
+change. The first run downloads a small embedding model (67 MB). It runs on
+your computer, with no API key.
+
+```bash
+python -m filing_search.build
+```
+
+```bash
+python -m filing_search NVDA "How much of revenue came from networking?"
+```
+
+Each passage comes with a citation, such as
+`[10-Q 2026-09-30, Part I Item 2, l.2327-2361]`. Add `--only-10k` to leave out
+10-Qs and earnings releases. A search always returns something, even when the
+filings have no answer, so read the passage before using it.
+
+The first line shows what was searched. Filing terms are added to your question,
+such as "net charge-offs" for "write off"; `--no-rewrite` turns that off.
+
+A second model then rereads the best 50 passages and reorders them. This takes
+about 5 seconds, on top of a few to start up, and finds more answers. For a fast search, turn it off with
+`--reranker none`, or use `--reranker small` (about half a second). The first
+search downloads the model (570 MB, once) and says so.
+
+```bash
+python -m filing_search COF "How much did it write off?" --reranker none
+```
+
+```bash
+python -m filing_search.score   # score every kind of search, about 20 minutes
+pytest -m model                 # tests that need the real models
+```
+
+The results are in [notes/filing-search.md](notes/filing-search.md), and
+[docs/design.md](docs/design.md) §3.12 explains the choices. Its section 4 lists the lessons learned.
 
 ## Rules
 
