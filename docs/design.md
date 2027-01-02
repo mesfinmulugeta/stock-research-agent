@@ -354,6 +354,9 @@ the library independently.
 margin rise?". For that, the agent needs the right passage out of thousands,
 because whole filings don't fit in a prompt.
 
+For the modules and workflows, with diagrams, see [filing-search.md](filing-search.md).
+This section gives the reasons behind them.
+
 **How it works.** Each filing is cut into passages. An embedding model turns each
 passage into a list of numbers, so that similar meanings lie close together. A
 question gets the same treatment, and the search returns the closest passages.
