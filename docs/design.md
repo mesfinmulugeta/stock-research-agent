@@ -373,6 +373,8 @@ question gets the same treatment, and the search returns the closest passages.
 | A line with company, form, period and section before each structured passage | A passage rarely says whose it is or when | It uses some of the 512 tokens. Added text never counts as finding an answer |
 | One index per company | A question is about one company, and others can't crowd it out | No search across companies |
 | LlamaIndex, with a stand-in LLM | Handles storage, search and filters. The stand-in makes sure no paid model is called | A large dependency for what is used |
+| Any number of 10-Ks per company. A 10-Q or release counts its fiscal year from the latest 10-K year end before it | Next year's 10-K can be added beside this one, and each citation shows its year | Two years of near-identical text compete for the same places. There is no filter by year yet |
+| Refuse the same accession number twice, or two filings with the same form and period | Their passages would be counted twice, or their citations couldn't be told apart | You have to remove one by hand |
 | An index stores a fingerprint of its passages | A search refuses an index that no longer matches the filings or code | Loading takes a moment longer |
 
 **Questions are embedded as plain text.** We use the integration's separate method

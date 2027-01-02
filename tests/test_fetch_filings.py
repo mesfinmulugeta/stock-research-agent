@@ -1,5 +1,6 @@
 """The offline parts of scripts/fetch_filings.py: text and filing selection."""
 
+import json
 from datetime import date
 from types import SimpleNamespace
 
@@ -8,6 +9,7 @@ import pytest
 from scripts.fetch_filings import (
     html_to_text,
     latest_earnings_8k,
+    latest_10k_filed,
     newer_10qs,
     release_period_end,
 )
@@ -66,3 +68,17 @@ def test_release_period_end_is_the_quarter_not_the_announcement():
     assert release_period_end(text, date(2026, 10, 29)) == date(2026, 9, 26)
     with pytest.raises(ValueError):
         release_period_end("Results for the third quarter.", date(2026, 10, 29))
+
+
+def test_10qs_follow_the_latest_10k_filed_by_the_cutoff(tmp_path):
+    def save(year, filed):
+        (tmp_path / f"X_{year}_10-K.json").write_text(json.dumps({"filed": filed}))
+
+    with pytest.raises(LookupError, match="No 10-K"):
+        latest_10k_filed(tmp_path, AS_OF)
+    save(2026, "2026-02-25")
+    assert latest_10k_filed(tmp_path, AS_OF) == date(2026, 2, 25)
+    # Neither an older 10-K nor one after the cutoff changes which 10-Qs are saved.
+    save(2025, "2025-02-26")
+    save(2027, "2027-02-24")
+    assert latest_10k_filed(tmp_path, AS_OF) == date(2026, 2, 25)
