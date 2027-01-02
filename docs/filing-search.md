@@ -177,7 +177,7 @@ The off switches:
 | `--no-rewrite` | `rewrite=False` | Step 2 is skipped |
 | `--reranker none` | `reranker=None` | Step 5 is skipped, and step 4 returns only `top_k` passages. Fast |
 | `--reranker small` | `reranker="small"` | Step 5 uses a smaller, faster model |
-| `--only-10k` | `only_10k=True` | Step 4 leaves out 10-Qs and earnings releases |
+| `--only-10k` | `only_10k=True` | Step 4 leaves out 10-Qs and earnings releases. Every 10-K stays, whatever its year |
 
 ```bash
 python -m filing_search COF "How much did it write off?" --no-rewrite --reranker none --only-10k
@@ -238,8 +238,12 @@ flowchart TB
 1. Put its `.txt` and `.json` in `data/filings/<TICKER>/`.
    `scripts/fetch_filings.py` does this for 10-Qs and earnings releases, but only
    for filings made by its `AS_OF` date, 2026-12-16.
-2. Keep exactly one 10-K per company. `documents.load` works out fiscal years
-   from it, and fails if there are two.
+2. A company needs at least one 10-K and can have several. `documents.load` works
+   out fiscal years from them. For a 10-Q or release, it counts from the latest
+   10-K year end before it. The year is in `Source.fiscal_year` and in every 10-K
+   citation.
+   `documents.load` refuses the same accession number twice, two filings with the
+   same form and period, and a `.json` it can't read. The error names the files.
 3. Rebuild with `python -m filing_search.build`, then run `pytest`. The splitter
    tests run on every filing in the folder.
 
@@ -316,6 +320,7 @@ that the passage holds the answer.
 |---|---|
 | `tests/test_filing_search_split.py` | `documents.py`, both splitters, `tokens.py` and citations |
 | `tests/test_filing_search_index.py` | `index.py` and `api.py`, including refused indexes |
+| `tests/test_filing_search_years.py` | A company with several 10-Ks, and files that are refused |
 | `tests/test_filing_search_rewrite.py` | `rewrite.py` and the glossary |
 | `tests/test_filing_search_rerank.py` | `rerank.py` and the default reranker |
 | `tests/test_filing_search_score.py` | What counts as a hit |
