@@ -45,6 +45,8 @@ Next: the verifier (spec/memo-spec.md, section 5), then the agent.
 - evals/filing_questions_holdout.json is a draft until I have checked it.
 - evals/filing_questions_mes.json holds my own questions. Never tune to them.
 - Tests: `pytest` uses a fake embedding; `pytest -m model` uses the real one.
+- How the modules fit together: docs/filing-search.md. Update it when a module,
+  function or workflow it names changes.
 - No LLM and no API key. Background and decisions: docs/design.md section 3.12.
 
 ## InvestSkill (third-party, MIT license)
@@ -87,6 +89,7 @@ AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
 - scripts/fetch.sh             fetches the 10-K and data pack for one ticker
 - scripts/fetch_filings.py     fetches the 10-Qs and earnings release
 - filing_search/               finds passages in the filings for a question
+- docs/filing-search.md        how filing_search works: modules and workflows
 - notes/filing-search.md       search results, and why it missed
 - evals/filing_questions.json  test questions for filing search; the _holdout
                                file has the ones that decide defaults

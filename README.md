@@ -54,6 +54,7 @@ filing_search/glossary.toml  finance terms added to a question before searching
 evals/filing_questions.json  15 test questions for filing_search, with answers
 evals/filing_questions_holdout.json  20 more, drafts, used to choose the defaults
 evals/filing_questions_mes.json  the project owner's own 8 questions
+docs/filing-search.md        how filing_search works: its parts and workflows, with diagrams
 notes/filing-search.md       how well each kind of search did, and why it missed
 tests/                       tests for edgar_facts, filing_search and the scripts
 scripts/fetch.sh             fetches the 10-K and data pack for one ticker
@@ -184,6 +185,7 @@ python -m filing_search.score   # score every kind of search, about 20 minutes
 pytest -m model                 # tests that need the real models
 ```
 
+[docs/filing-search.md](docs/filing-search.md) shows how the parts work together.
 The results are in [notes/filing-search.md](notes/filing-search.md), and
 [docs/design.md](docs/design.md) §3.12 explains the choices. Its section 4 lists the lessons learned.
 
