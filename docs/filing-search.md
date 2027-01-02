@@ -40,7 +40,7 @@ So the best-ranked passage isn't always the one you need. Read before using.
 
 ## The parts
 
-Solid arrows are data passed along. Building happens once, and again when the
+Arrows show what is passed along. Building happens once, and again when the
 filings or the splitting change. Searching happens for every question.
 
 ```mermaid
@@ -109,7 +109,7 @@ python -m filing_search.build
 ```
 
 ```mermaid
-flowchart LR
+flowchart TB
     files[("data/filings")] --> load["documents.load"]
     load --> label["documents.sections"]
     label --> split["split<br/>structured or naive"]
@@ -147,11 +147,11 @@ results[0].passage.citation   # '[10-K FY2025, Item 8, l.6774-6776]'
 ```mermaid
 flowchart TB
     ask["Question and ticker"] --> api["search_filings"]
-    api --> rw["rewrite<br/>skip: --no-rewrite"]
+    api --> rw["rewrite<br/>turn off with<br/>--no-rewrite"]
     rw --> load["index.load<br/>checks the fingerprint"]
     load --> embed["Embed the question"]
-    embed --> near["50 closest passages<br/>10-Ks only: --only-10k"]
-    near --> rr["CrossEncoder.scores<br/>skip: --reranker none"]
+    embed --> near["50 closest passages<br/>10-Ks only with<br/>--only-10k"]
+    near --> rr["CrossEncoder.scores<br/>turn off with<br/>--reranker none"]
     rr --> sort["Sort by new score"]
     sort --> out["Best 5 results<br/>with citations"]
 ```
@@ -193,7 +193,7 @@ This scores one question set in about 3 minutes. Without `--set` it scores all
 three, in about 20. Add `--save FILE` to keep every detail.
 
 ```mermaid
-flowchart LR
+flowchart TB
     sets[("evals/<br/>question sets")] --> run["score.run"]
     variants["VARIANTS<br/>15 kinds of search"] --> run
     run --> search["search_filings"]
