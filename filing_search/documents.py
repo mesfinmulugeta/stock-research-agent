@@ -27,15 +27,15 @@ class Document:
 
 
 def load(ticker: str) -> list[Document]:
-    """A company's saved filings, oldest period first."""
+    """A company's saved filings, oldest period first. There may be several 10-Ks."""
     folder = FILINGS / ticker
-    metadata = {p: json.loads(p.read_text()) for p in sorted(folder.glob("*.json"))}
-    [annual] = [m for m in metadata.values() if m["form"] == "10-K"]
-    year_end = date.fromisoformat(annual["period_end"])
-    documents = [
-        Document(_source(path, m, year_end), _lines(path.with_suffix(".txt")))
-        for path, m in metadata.items()
-    ]
+    metadata = {p: _metadata(p) for p in sorted(folder.glob("*.json"))}
+    year_ends = sorted(m["period_end"] for m in metadata.values() if m["form"] == "10-K")
+    if not year_ends:
+        raise ValueError(f"No 10-K for {ticker} in {folder}. Fiscal years come from it.")
+    sources = {path: _source(path, m, year_ends) for path, m in metadata.items()}
+    _refuse_duplicates(sources)
+    documents = [Document(s, _lines(p.with_suffix(".txt"))) for p, s in sources.items()]
     return sorted(documents, key=lambda d: (d.source.period_end, d.source.filed))
 
 
@@ -48,19 +48,46 @@ def _lines(path: Path) -> tuple[str, ...]:
     return tuple(path.read_text(encoding="utf-8").split("\n"))
 
 
-def _source(path: Path, metadata: dict, year_end: date) -> Source:
-    period_end = date.fromisoformat(metadata["period_end"])
-    # A period up to a year (or 53 weeks) after the 10-K's is the next fiscal year.
+def _metadata(path: Path) -> dict:
+    """A filing's .json, with its dates read."""
+    try:
+        metadata = json.loads(path.read_text())
+        dates = {k: date.fromisoformat(metadata[k]) for k in ("period_end", "filed")}
+        return {k: metadata[k] for k in ("ticker", "form", "accession")} | dates
+    except (KeyError, TypeError, ValueError) as error:
+        raise ValueError(f"Can't read the metadata in {path}: {error!r}") from error
+
+
+def _source(path: Path, metadata: dict, year_ends: list[date]) -> Source:
+    period_end = metadata["period_end"]
+    # Count from the latest year end up to this period, which for a 10-K is its
+    # own. A filing from before the first 10-K counts from that one.
+    year_end = max((y for y in year_ends if y <= period_end), default=year_ends[0])
+    # A period up to a year (or 53 weeks) after a 10-K's is the next fiscal year.
     years_later = math.ceil((period_end - year_end).days / 371)
     return Source(
         ticker=metadata["ticker"],
         form=metadata["form"],
         fiscal_year=year_end.year + years_later,
         period_end=period_end,
-        filed=date.fromisoformat(metadata["filed"]),
+        filed=metadata["filed"],
         accession=metadata["accession"],
         file=str(path.with_suffix(".txt").relative_to(ROOT)),
     )
+
+
+def _refuse_duplicates(sources: dict[Path, Source]) -> None:
+    """No filing may be there twice, and no two may have the same citation."""
+    seen: dict[tuple[str, str], Path] = {}
+    for path, s in sources.items():
+        period = f"FY{s.fiscal_year}" if s.form == "10-K" else str(s.period_end)
+        for what in (("accession", s.accession), (s.form, period)):
+            if what in seen:
+                raise ValueError(
+                    f"Two filings with the same {' '.join(what)}: {seen[what]} and "
+                    f"{path}. Remove one, with its .txt."
+                )
+            seen[what] = path
 
 
 # --- Sections ----------------------------------------------------------------

@@ -91,8 +91,8 @@ nothing is written into `../InvestSkill`.
 python scripts/fetch_filings.py AAPL
 ```
 
-This adds the 10-Qs filed after the 10-K and the latest earnings release, up to
-2026-12-16. AAPL and MU had no newer 10-Q by then.
+This adds the 10-Qs filed after the latest 10-K and the latest earnings release, up
+to 2026-12-16. AAPL and MU had no newer 10-Q by then.
 
 ### 2. Fill in the price
 

@@ -69,7 +69,8 @@ The agent itself must never load the plugin (setting_sources=[]).
 AAPL (steady), NVDA (growth), MU (cyclical), COF (financial)
 
 ## Layout
-- data/filings/<TICKER>/       inputs: the 10-K (from fetch-edgar.js), newer
+- data/filings/<TICKER>/       inputs: 10-Ks (from fetch-edgar.js; one per
+                               company now, more are allowed), newer
                                10-Qs and the latest earnings release (from
                                scripts/fetch_filings.py)
 - data/fundamentals/<TICKER>/  data pack from fetch-fundamentals.js (inputs)

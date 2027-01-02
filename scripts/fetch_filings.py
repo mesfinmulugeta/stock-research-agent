@@ -1,10 +1,10 @@
-"""Fetches the filings that are newer than a company's 10-K in data/.
+"""Fetches the filings that are newer than a company's latest 10-K in data/.
 
     python scripts/fetch_filings.py NVDA            # or several tickers
 
 For each ticker it saves, in data/filings/<TICKER>/:
 
-- every 10-Q filed after the 10-K already there;
+- every 10-Q filed after the latest 10-K already there (by AS_OF);
 - the latest earnings press release (exhibit 99.1 of an Item 2.02 8-K).
 
 Only filings made by AS_OF, the project's price date, are used, so running it
@@ -115,6 +115,17 @@ def newer_10qs(filings: list[Any], after: date, as_of: date) -> list[Any]:
     return sorted(kept, key=lambda f: f.filing_date)
 
 
+def latest_10k_filed(folder: Path, as_of: date) -> date:
+    """When the newest saved 10-K filed by `as_of` was filed."""
+    filed = [
+        date.fromisoformat(json.loads(p.read_text())["filed"])
+        for p in folder.glob("*_10-K.json")
+    ]
+    if not (kept := [d for d in filed if d <= as_of]):
+        raise LookupError(f"No 10-K filed by {as_of} in {folder}. Run scripts/fetch.sh")
+    return max(kept)
+
+
 def latest_earnings_8k(filings: list[Any], as_of: date) -> Any:
     """The newest 8-K filed by `as_of` that reports results (Item 2.02)."""
     kept = [
@@ -194,8 +205,7 @@ def fetch(ticker: str) -> list[Path]:
     """Download one company's newer 10-Qs and its latest earnings release."""
     from edgar import Company  # Imported here so the tests don't load it.
 
-    [ten_k] = (FILINGS / ticker).glob("*_10-K.json")
-    ten_k_filed = date.fromisoformat(json.loads(ten_k.read_text())["filed"])
+    ten_k_filed = latest_10k_filed(FILINGS / ticker, AS_OF)
     filings = list(Company(ticker).get_filings(form=["10-Q", "8-K"], amendments=False))
 
     saved = []
